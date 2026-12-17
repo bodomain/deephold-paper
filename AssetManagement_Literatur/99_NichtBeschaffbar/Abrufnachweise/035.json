@@ -1,0 +1,24 @@
+{
+  "doi": "10.1093/rfs/hhab081",
+  "rank": 35,
+  "status": "Erfolg",
+  "path": "11_FundFlows_Anlegerverhalten/2022_BenDavid_What_Do_Mutual_Fund_Investors_Really_Care.pdf",
+  "route": "OA",
+  "version": "Working Paper",
+  "attempts": [
+    {
+      "url": "https://www.aeaweb.org/conference/2020/preliminary/paper/Att8B6GH",
+      "discovery_source": "American Economic Association Annual Meeting",
+      "outcome": "PDF geprüft"
+    }
+  ],
+  "next_step": "",
+  "resolver": "https://doi.org/10.1093/rfs/hhab081",
+  "oa_index": "Geprüft",
+  "reason": "",
+  "url": "https://www.aeaweb.org/conference/2020/preliminary/paper/Att8B6GH",
+  "pages": 37,
+  "sha256": "477e50aa0e850fcf9ad7df47c76c4996e778d201ed22a100378c19bebb3f0a22",
+  "followup_pdf": true,
+  "title_index_followup": "OpenAlex HTTP 429 trotz erneutem Versuch"
+}

@@ -1,0 +1,28 @@
+{
+  "doi": "10.1093/rfs/hhs105",
+  "rank": 67,
+  "status": "Erfolg",
+  "path": "11_FundFlows_Anlegerverhalten/2012_Evans_Institutional_Investors_and_Mutual_Fund_Gover.pdf",
+  "route": "Repositorium",
+  "version": "Working Paper",
+  "attempts": [
+    {
+      "url": "https://doi.org/10.2139/ssrn.1907149",
+      "outcome": "HTTP 403"
+    },
+    {
+      "url": "https://citeseerx.ist.psu.edu/document?doi=ac16e0de6300d8eb830ed511e9700b8593c9d66b&repid=rep1&type=pdf",
+      "discovery_source": "Repositorium CiteSeerX Penn State",
+      "outcome": "PDF geprüft"
+    }
+  ],
+  "next_step": "",
+  "resolver": "https://doi.org/10.1093/rfs/hhs105",
+  "oa_index": "Geprüft",
+  "reason": "",
+  "url": "https://web.archive.org/web/20240420001923/https://citeseerx.ist.psu.edu/document?repid=rep1&type=pdf&doi=ac16e0de6300d8eb830ed511e9700b8593c9d66b",
+  "pages": 55,
+  "sha256": "2a8da6996028d928584a1a70f9fe669bd698fb5356c6698a91a42c2ae2f2dbdd",
+  "followup_pdf": true,
+  "title_index_followup": "Abrufkandidaten: 0"
+}

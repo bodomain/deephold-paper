@@ -1,0 +1,44 @@
+{
+  "doi": "10.1016/j.jbankfin.2004.06.035",
+  "rank": 156,
+  "status": "Erfolg",
+  "path": "15_ESG_ActiveOwnership/2005_Bauer_International_evidence_on_ethical_mutual_fund.pdf",
+  "route": "Repositorium",
+  "version": "Fassung laut Repositorium",
+  "attempts": [
+    {
+      "url": "https://doi.org/10.1016/j.jbankfin.2004.06.035",
+      "outcome": "Öffentlicher Hinweis ohne bestätigte offene Verlagslizenz"
+    },
+    {
+      "url": "https://cris.maastrichtuniversity.nl/en/publications/11868ffb-98cd-473f-a355-ccf088ca0399",
+      "outcome": "HTTP 403"
+    },
+    {
+      "url": "https://papers.ssrn.com/sol3/Delivery.cfm?abstractid=297882",
+      "outcome": "HTTP 403"
+    },
+    {
+      "url": "https://doi.org/10.2139/ssrn.297882",
+      "outcome": "HTTP 403"
+    },
+    {
+      "url": "https://cris.maastrichtuniversity.nl/en/publications/aaec6a85-3b45-4f82-beb1-848ef874ce29",
+      "outcome": "HTTP 403"
+    },
+    {
+      "url": "https://cris.maastrichtuniversity.nl/ws/portalfiles/portal/907808/guid-26fc9091-58bf-47b9-a87f-8549b5725443-ASSET1.0.pdf",
+      "discovery_source": "Repositorium Maastricht University",
+      "outcome": "PDF geprüft"
+    }
+  ],
+  "next_step": "",
+  "resolver": "https://doi.org/10.1016/j.jbankfin.2004.06.035",
+  "oa_index": "Geprüft",
+  "reason": "",
+  "url": "https://cris.maastrichtuniversity.nl/ws/portalfiles/portal/907808/guid-26fc9091-58bf-47b9-a87f-8549b5725443-ASSET1.0.pdf",
+  "pages": 18,
+  "sha256": "df441e93229141245949ca0ce0af3cd4fdd5ad9f13acc5ba67fcb9367cd89417",
+  "followup_pdf": true,
+  "title_index_followup": "Abrufkandidaten: 1"
+}

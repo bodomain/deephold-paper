@@ -1,0 +1,137 @@
+{
+  "journal": "Financial Review",
+  "provider": "Wiley",
+  "clusters": "A AND C",
+  "query": "(\"alpha\" OR \"excess return\" OR \"abnormal return\" OR \"risk-adjusted return\" OR \"performance evaluation\" OR \"performance attribution\" OR \"performance persistence\" OR \"benchmark\" OR \"tracking error\" OR \"information ratio\" OR \"Sharpe ratio\") AND (\"mutual fund\" OR \"active management\" OR \"active investing\" OR \"fund performance\" OR \"fund flows\" OR \"flow-performance\" OR \"redemption risk\" OR \"investor behavior\" OR \"institutional investors\" OR \"fund governance\" OR \"managerial incentives\")",
+  "window": "All years searched; selection focus 2000-2026",
+  "page_limit": 20,
+  "articles": [
+    {
+      "context": "ORIGINAL ARTICLE Full Access full Sentimental mutual fund flows George J. Jiang, H. Zafer Yüksel, Financial ReviewVolume 54, Issue 4First published: 16 April 2019 Abstract",
+      "doi": "10.1111/fire.12201",
+      "title": "Sentimental mutual fund flows",
+      "url": "https://onlinelibrary-wiley-com.ub-proxy.fernuni-hagen.de/doi/10.1111/fire.12201"
+    },
+    {
+      "context": "ORIGINAL ARTICLE Full Access full Fund names versus family names: Implications for mutual fund flows Aymen Karoui, Sadok El Ghoul, Financial ReviewVolume 57, Issue 3First published: 23 March 2022 Abstract",
+      "doi": "10.1111/fire.12298",
+      "title": "Fund names versus family names: Implications for mutual fund flows",
+      "url": "https://onlinelibrary-wiley-com.ub-proxy.fernuni-hagen.de/doi/10.1111/fire.12298"
+    },
+    {
+      "context": "ORIGINAL ARTICLE Full Access full What determines fund performance persistence? International evidence Miguel A. Ferreira, Aneel Keswani, António F. Miguel, Sofia B. Ramos, Financial ReviewVolume 54, Issue 4First published: 07 May 2019 Abstract",
+      "doi": "10.1111/fire.12202",
+      "title": "What determines fund performance persistence? International evidence",
+      "url": "https://onlinelibrary-wiley-com.ub-proxy.fernuni-hagen.de/doi/10.1111/fire.12202"
+    },
+    {
+      "context": "ORIGINAL ARTICLE Full Access full The effect of investor service costs on mutual fund performance George J. Jiang, Tong Yao, Gulnara R. Zaynutdinova, Financial ReviewVolume 58, Issue 1First published: 13 November 2022 Abstract",
+      "doi": "10.1111/fire.12316",
+      "title": "The effect of investor service costs on mutual fund performance",
+      "url": "https://onlinelibrary-wiley-com.ub-proxy.fernuni-hagen.de/doi/10.1111/fire.12316"
+    },
+    {
+      "context": "Full Access full Investors Do Respond to Poor Mutual Fund Performance: Evidence from Inflows and Outflows George D. Cashman, Daniel N. Deli, Federico Nardari, Sriram Villupuram, Financial ReviewVolume 47, Issue 4First published: 13 September 2012 Abstract",
+      "doi": "10.1111/j.1540-6288.2012.00346.x",
+      "title": "Investors Do Respond to Poor Mutual Fund Performance: Evidence from Inflows and Outflows",
+      "url": "https://onlinelibrary-wiley-com.ub-proxy.fernuni-hagen.de/doi/10.1111/j.1540-6288.2012.00346.x"
+    },
+    {
+      "context": "ORIGINAL ARTICLE Open Access oa Exposure to Left-Tail Risk, Risk Appetite, and Mutual Fund Flows Ali K. Malik, Financial ReviewVolume 61, Issue 3First published: 05 December 2025 Abstract",
+      "doi": "10.1111/fire.70043",
+      "title": "Exposure to Left-Tail Risk, Risk Appetite, and Mutual Fund Flows",
+      "url": "https://onlinelibrary-wiley-com.ub-proxy.fernuni-hagen.de/doi/10.1111/fire.70043"
+    },
+    {
+      "context": "ORIGINAL ARTICLE Full Access full Effect of high-frequency trading on mutual fund performance Nan Qin, Vijay Singal, Financial ReviewVolume 58, Issue 2First published: 07 December 2022 Abstract",
+      "doi": "10.1111/fire.12331",
+      "title": "Effect of high-frequency trading on mutual fund performance",
+      "url": "https://onlinelibrary-wiley-com.ub-proxy.fernuni-hagen.de/doi/10.1111/fire.12331"
+    },
+    {
+      "context": "Full Access full Active management, fund size, and bond mutual fund returns James Philpot, Douglas Hearth, James N. Rimbey, Craig T. Schulman, Financial ReviewVolume 33, Issue 2First published: 09 March 2005 Abstract",
+      "doi": "10.1111/j.1540-6288.1998.tb01372.x",
+      "title": "Active management, fund size, and bond mutual fund returns",
+      "url": "https://onlinelibrary-wiley-com.ub-proxy.fernuni-hagen.de/doi/10.1111/j.1540-6288.1998.tb01372.x"
+    },
+    {
+      "context": "ORIGINAL ARTICLE Open Access oa Bond mutual fund performance: Evidence from the skill ratio and false discovery rate Lifa Huang, Wayne Y. Lee, Craig G. Rennie, Financial ReviewVolume 60, Issue 3First published: 13 February 2025 Abstract",
+      "doi": "10.1111/fire.12432",
+      "title": "Bond mutual fund performance: Evidence from the skill ratio and false discovery rate",
+      "url": "https://onlinelibrary-wiley-com.ub-proxy.fernuni-hagen.de/doi/10.1111/fire.12432"
+    },
+    {
+      "context": "Full Access full The Performance Persistence of Closed-End Funds Martina K. Bers, Jeff Madura, Financial ReviewVolume 35, Issue 3First published: 09 March 2005 Abstract",
+      "doi": "10.1111/j.1540-6288.2000.tb01420.x",
+      "title": "The Performance Persistence of Closed-End Funds",
+      "url": "https://onlinelibrary-wiley-com.ub-proxy.fernuni-hagen.de/doi/10.1111/j.1540-6288.2000.tb01420.x"
+    },
+    {
+      "context": "no AN ANALYSIS OF MUTUAL FUND PERFORMANCE: DIVERSIFICATION VERSUS SELECTION AND TIMING Edward A. Moses, John M. Cheney, E. Theodore Veit, Financial ReviewVolume 16, Issue 4First published: April 1981",
+      "doi": "10.1111/j.1540-6288.1981.tb01703.x",
+      "title": "AN ANALYSIS OF MUTUAL FUND PERFORMANCE: DIVERSIFICATION VERSUS SELECTION AND TIMING",
+      "url": "https://onlinelibrary-wiley-com.ub-proxy.fernuni-hagen.de/doi/10.1111/j.1540-6288.1981.tb01703.x"
+    },
+    {
+      "context": "ORIGINAL ARTICLE Full Access full Are mutual fund investors loss averse? Evidence from China Jie Jiang, David G. Shrider, Huangwen Ting, Yanran Wu, Financial ReviewVolume 56, Issue 2First published: 22 September 2020 Abstract",
+      "doi": "10.1111/fire.12252",
+      "title": "Are mutual fund investors loss averse? Evidence from China",
+      "url": "https://onlinelibrary-wiley-com.ub-proxy.fernuni-hagen.de/doi/10.1111/fire.12252"
+    },
+    {
+      "context": "Original Article Full Access full Relative Liquidity, Fund Flows and Short-Term Demand: Evidence from Exchange-Traded Funds Markus S. Broman, Pauline Shum, Financial ReviewVolume 53, Issue 1First published: 11 January 2018 Abstract",
+      "doi": "10.1111/fire.12159",
+      "title": "Relative Liquidity, Fund Flows and Short-Term Demand: Evidence from Exchange-Traded Funds",
+      "url": "https://onlinelibrary-wiley-com.ub-proxy.fernuni-hagen.de/doi/10.1111/fire.12159"
+    },
+    {
+      "context": "Full Access full Optimal Number of Stock Holdings in Mutual Fund Portfolios Based on Market Performance Hany A. Shawky, David M. Smith, Financial ReviewVolume 40, Issue 4First published: 11 October 2005 Abstract",
+      "doi": "10.1111/j.1540-6288.2005.00120.x",
+      "title": "Optimal Number of Stock Holdings in Mutual Fund Portfolios Based on Market Performance",
+      "url": "https://onlinelibrary-wiley-com.ub-proxy.fernuni-hagen.de/doi/10.1111/j.1540-6288.2005.00120.x"
+    },
+    {
+      "context": "Full Access full International mutual fund selectivity and market timing during up and down market conditions G. Wenchi Kao, Louis T. W. Cheng, Kam C. Chan, Financial ReviewVolume 33, Issue 2First published: 09 March 2005 Abstract",
+      "doi": "10.1111/j.1540-6288.1998.tb01373.x",
+      "title": "International mutual fund selectivity and market timing during up and down market conditions",
+      "url": "https://onlinelibrary-wiley-com.ub-proxy.fernuni-hagen.de/doi/10.1111/j.1540-6288.1998.tb01373.x"
+    },
+    {
+      "context": "Original Article Full Access full High-Frequency Trading and the Execution Costs of Institutional Investors Jonathan Brogaard, Terrence Hendershott, Stefan Hunt, Carla Ysusi, Financial ReviewVolume 49, Issue 2First published: 07 April 2014Collections: Computerized and High‐Frequency Trading Abstract",
+      "doi": "10.1111/fire.12039",
+      "title": "High-Frequency Trading and the Execution Costs of Institutional Investors",
+      "url": "https://onlinelibrary-wiley-com.ub-proxy.fernuni-hagen.de/doi/10.1111/fire.12039"
+    },
+    {
+      "context": "ORIGINAL ARTICLE Full Access full Disagreement between hedge funds and other institutional investors and the cross-section of expected stock returns Mustafa O. Caglayan, Umut Celiker, Gokhan Sonaer, Financial ReviewVolume 57, Issue 3First published: 08 June 2022 Abstract",
+      "doi": "10.1111/fire.12308",
+      "title": "Disagreement between hedge funds and other institutional investors and the cross-section of expected stock returns",
+      "url": "https://onlinelibrary-wiley-com.ub-proxy.fernuni-hagen.de/doi/10.1111/fire.12308"
+    },
+    {
+      "context": "Original Article Full Access full What Style Liquidity Timing Skills Do Mutual Fund Managers Possess? Tarik Bazgour, Laurent Bodson, Danielle Sougné, Financial ReviewVolume 52, Issue 4First published: 08 October 2017 Abstract",
+      "doi": "10.1111/fire.12117",
+      "title": "What Style Liquidity Timing Skills Do Mutual Fund Managers Possess?",
+      "url": "https://onlinelibrary-wiley-com.ub-proxy.fernuni-hagen.de/doi/10.1111/fire.12117"
+    },
+    {
+      "context": "Full Access full The Emergence of Corporate Governance from Wall St. to Main St.: Outside Directors, Board Diversity, Earnings Management, and Managerial Incentives to Bear Risk M. Andrew Fields, Phyllis Y. Keys, Financial ReviewVolume 38, Issue 1First published: 04 February 2003 Abstract",
+      "doi": "10.1111/1540-6288.00032",
+      "title": "The Emergence of Corporate Governance from Wall St. to Main St.: Outside Directors, Board Diversity, Earnings Management, and Managerial Incentives to Bear Risk",
+      "url": "https://onlinelibrary-wiley-com.ub-proxy.fernuni-hagen.de/doi/10.1111/1540-6288.00032"
+    },
+    {
+      "context": "Full Access full The relationship between mutual fund fees and expenses and their effects on performance Wilfred L. Dellva, Gerard T. Olson, Financial ReviewVolume 33, Issue 1First published: 09 March 2005 Abstract",
+      "doi": "10.1111/j.1540-6288.1998.tb01609.x",
+      "title": "The relationship between mutual fund fees and expenses and their effects on performance",
+      "url": "https://onlinelibrary-wiley-com.ub-proxy.fernuni-hagen.de/doi/10.1111/j.1540-6288.1998.tb01609.x"
+    }
+  ],
+  "http": 200,
+  "title": "Financial Review",
+  "total": "313",
+  "url": "https://onlinelibrary-wiley-com.ub-proxy.fernuni-hagen.de/action/doSearch?SeriesKey=15406288&AllField=%28%22alpha%22+OR+%22excess+return%22+OR+%22abnormal+return%22+OR+%22risk-adjusted+return%22+OR+%22performance+evaluation%22+OR+%22performance+attribution%22+OR+%22performance+persistence%22+OR+%22benchmark%22+OR+%22tracking+error%22+OR+%22information+ratio%22+OR+%22Sharpe+ratio%22%29+AND+%28%22mutual+fund%22+OR+%22active+management%22+OR+%22active+investing%22+OR+%22fund+performance%22+OR+%22fund+flows%22+OR+%22flow-performance%22+OR+%22redemption+risk%22+OR+%22investor+behavior%22+OR+%22institutional+investors%22+OR+%22fund+governance%22+OR+%22managerial+incentives%22%29&pageSize=20",
+  "returned": 20,
+  "checked_at": "2026-11-22T11:40:36+0100",
+  "search_id": "ef53268fc708c8cf"
+}

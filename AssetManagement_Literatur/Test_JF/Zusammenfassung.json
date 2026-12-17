@@ -1,0 +1,19 @@
+{
+  "reported_hits_with_overlap": 2626,
+  "retrieved_rows": 125,
+  "unique_retrieved_dois": 78,
+  "selected": 10,
+  "downloads": 10,
+  "not_available": 0,
+  "primary_clusters": {
+    "Alpha/Excess Return": 1,
+    "Skill/Timing": 4,
+    "Performance Evaluation": 5
+  },
+  "themes_multiple": {
+    "Alpha/Excess Return": 8,
+    "Skill/Timing": 6,
+    "Performance Evaluation": 6
+  },
+  "all_selected_in_search_results": true
+}

@@ -1,0 +1,113 @@
+{
+  "journal": "Review of Finance",
+  "provider": "Crossref (Verlagsmetadaten)",
+  "clusters": "A AND C",
+  "query": "(\"alpha\" OR \"excess return\" OR \"abnormal return\" OR \"risk-adjusted return\" OR \"performance evaluation\" OR \"performance attribution\" OR \"performance persistence\" OR \"benchmark\" OR \"tracking error\" OR \"information ratio\" OR \"Sharpe ratio\") AND (\"mutual fund\" OR \"active management\" OR \"active investing\" OR \"fund performance\" OR \"fund flows\" OR \"flow-performance\" OR \"redemption risk\" OR \"investor behavior\" OR \"institutional investors\" OR \"fund governance\" OR \"managerial incentives\") [Crossref: kompakte Relevanzabfrage und lokaler Boolescher Filter]",
+  "submitted_query": "alpha mutual fund",
+  "exact_filter": "(\"alpha\" OR \"excess return\" OR \"abnormal return\" OR \"risk-adjusted return\" OR \"performance evaluation\" OR \"performance attribution\" OR \"performance persistence\" OR \"benchmark\" OR \"tracking error\" OR \"information ratio\" OR \"Sharpe ratio\") AND (\"mutual fund\" OR \"active management\" OR \"active investing\" OR \"fund performance\" OR \"fund flows\" OR \"flow-performance\" OR \"redemption risk\" OR \"investor behavior\" OR \"institutional investors\" OR \"fund governance\" OR \"managerial incentives\")",
+  "page_limit": 35,
+  "window": "2000–2026",
+  "articles": [
+    {
+      "title": "Improved Forecasting of Mutual Fund Alphas and Betas",
+      "doi": "10.1093/rof/rfm018",
+      "url": "https://doi.org/10.1093/rof/rfm018",
+      "year": 2007,
+      "matched_terms": [
+        "alpha",
+        "risk-adjusted return",
+        "mutual fund"
+      ],
+      "container": "Review of Finance"
+    },
+    {
+      "title": "How Much Does Size Erode Mutual Fund Performance? A Regression Discontinuity Approach",
+      "doi": "10.1093/rof/rfab016",
+      "url": "https://doi.org/10.1093/rof/rfab016",
+      "year": 2021,
+      "matched_terms": [
+        "performance persistence",
+        "mutual fund",
+        "fund performance"
+      ],
+      "container": "Review of Finance"
+    },
+    {
+      "title": "Low Carbon Mutual Funds",
+      "doi": "10.1093/rof/rfad015",
+      "url": "https://doi.org/10.1093/rof/rfad015",
+      "year": 2023,
+      "matched_terms": [
+        "risk-adjusted return",
+        "mutual fund"
+      ],
+      "container": "Review of Finance"
+    },
+    {
+      "title": "How Rational and Competitive Is the Market for Mutual Funds?",
+      "doi": "10.1093/rof/rfz011",
+      "url": "https://doi.org/10.1093/rof/rfz011",
+      "year": 2019,
+      "matched_terms": [
+        "alpha",
+        "mutual fund"
+      ],
+      "container": "Review of Finance"
+    },
+    {
+      "title": "The Persistence of Fee Dispersion among Mutual Funds",
+      "doi": "10.1093/rof/rfaa023",
+      "url": "https://doi.org/10.1093/rof/rfaa023",
+      "year": 2020,
+      "matched_terms": [
+        "alpha",
+        "mutual fund",
+        "fund performance"
+      ],
+      "container": "Review of Finance"
+    },
+    {
+      "title": "Private Equity Fund Returns and Performance Persistence",
+      "doi": "10.1093/rof/rfu045",
+      "url": "https://doi.org/10.1093/rof/rfu045",
+      "year": 2014,
+      "matched_terms": [
+        "abnormal return",
+        "performance persistence",
+        "fund performance"
+      ],
+      "container": "Review of Finance"
+    },
+    {
+      "title": "Fund Flows, Manager Changes, and Performance Persistence",
+      "doi": "10.1093/rof/rfx017",
+      "url": "https://doi.org/10.1093/rof/rfx017",
+      "year": 2017,
+      "matched_terms": [
+        "performance persistence",
+        "benchmark",
+        "mutual fund",
+        "fund flows"
+      ],
+      "container": "Review of Finance"
+    },
+    {
+      "title": "Hedge Fund Replication: A Model Combination Approach",
+      "doi": "10.1093/rof/rfw037",
+      "url": "https://doi.org/10.1093/rof/rfw037",
+      "year": 2016,
+      "matched_terms": [
+        "tracking error",
+        "institutional investors"
+      ],
+      "container": "Review of Finance"
+    }
+  ],
+  "url": "https://api.crossref.org/journals/1572-3097/works?filter=from-pub-date%3A2000-01-01%2Cuntil-pub-date%3A2026-11-22%2Ctype%3Ajournal-article&rows=35&select=DOI%2Ctitle%2Cauthor%2Cpublished%2Ccontainer-title%2Cabstract%2CURL%2CISSN%2Ctype&query.bibliographic=alpha+mutual+fund",
+  "http": 200,
+  "index_total": 41,
+  "examined": 35,
+  "returned": 8,
+  "checked_at": "2026-11-22T16:53:23+0100",
+  "search_id": "f75d1bff1ec9027c"
+}

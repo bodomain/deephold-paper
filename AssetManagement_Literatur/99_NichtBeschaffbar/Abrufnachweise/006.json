@@ -1,0 +1,30 @@
+{
+  "doi": "10.1093/rfs/hhx105",
+  "rank": 6,
+  "status": "Erfolg",
+  "path": "09_Fonds_Skill_Timing_Alpha/2018_Ibert_Are_Mutual_Fund_Managers_Paid_for_Investment.pdf",
+  "route": "Repositorium",
+  "version": "NBER Working Paper w23373",
+  "attempts": [
+    {
+      "url": "https://doi.org/10.1093/rfs/hhx105",
+      "outcome": "Öffentlicher Hinweis ohne bestätigte offene Verlagslizenz"
+    },
+    {
+      "url": "https://doi.org/10.2139/ssrn.2914596",
+      "outcome": "HTTP 403"
+    },
+    {
+      "url": "https://www.nber.org/system/files/working_papers/w23373/w23373.pdf",
+      "discovery_source": "https://data.nber.org/nber_paper_chapter_metadata/tsv/ref.tsv",
+      "outcome": "PDF geprüft"
+    }
+  ],
+  "next_step": "",
+  "resolver": "https://doi.org/10.1093/rfs/hhx105",
+  "oa_index": "Geprüft",
+  "reason": "",
+  "url": "https://www.nber.org/system/files/working_papers/w23373/w23373.pdf",
+  "pages": 64,
+  "sha256": "dc2bf2be78097d6196834f2c8f69a0e76965d62c86dc85201992352b9f6fd5bf"
+}

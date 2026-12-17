@@ -1,0 +1,24 @@
+{
+  "doi": "10.3905/jpm.2022.1.389",
+  "rank": 39,
+  "status": "Erfolg",
+  "path": "10_PerformanceEvaluation_Attribution/2022_Chi_Performance_Evaluation_Factor_Models_and_Portfo.pdf",
+  "route": "OA",
+  "version": "Working Paper",
+  "attempts": [
+    {
+      "url": "https://cirforum.org/cirf2022/forum_files/papers/CIRF-348.pdf",
+      "discovery_source": "China International Risk Forum",
+      "outcome": "PDF geprüft"
+    }
+  ],
+  "next_step": "",
+  "resolver": "https://doi.org/10.3905/jpm.2022.1.389",
+  "oa_index": "Geprüft",
+  "reason": "",
+  "url": "https://cirforum.org/cirf2022/forum_files/papers/CIRF-348.pdf",
+  "pages": 36,
+  "sha256": "56ea043187cef8b8e4b3bacd65d8dbbbee69f221c036976ce4249d0241328492",
+  "followup_pdf": true,
+  "title_index_followup": "Abrufkandidaten: 0"
+}

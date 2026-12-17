@@ -1,0 +1,40 @@
+{
+  "doi": "10.1016/j.jfineco.2020.11.001",
+  "rank": 112,
+  "status": "Erfolg",
+  "path": "15_ESG_ActiveOwnership/2021_Pedersen_Responsible_investing_The_ESG_efficient_fr.pdf",
+  "route": "Repositorium",
+  "version": "Verlagsfassung",
+  "attempts": [
+    {
+      "url": "https://www.sciencedirect.com/science/article/pii/S0304405X20302853/pdf",
+      "outcome": "HTTP 403"
+    },
+    {
+      "url": "https://doi.org/10.2139/ssrn.3466417",
+      "outcome": "HTTP 403"
+    },
+    {
+      "url": "https://research.cbs.dk/en/publications/2d599127-724e-4bf6-9723-072c27901105",
+      "outcome": "HTTP 403"
+    },
+    {
+      "url": "https://research.cbs.dk/en/publications/3f723d2f-d1bf-412e-af1a-3e204acd3b33",
+      "outcome": "Kein anhand von Titel, Autor und PDF-Struktur bestätigter Volltext"
+    },
+    {
+      "url": "https://research-api.cbs.dk/ws/portalfiles/portal/68795021/Heje_Pedersen_Fitzgibbons_Pomorski_Resposible_Investing_PublishersVersion.pdf",
+      "discovery_source": "Repositorium Copenhagen Business School",
+      "outcome": "PDF geprüft"
+    }
+  ],
+  "next_step": "",
+  "resolver": "https://doi.org/10.1016/j.jfineco.2020.11.001",
+  "oa_index": "Geprüft",
+  "reason": "",
+  "url": "https://research-api.cbs.dk/ws/portalfiles/portal/68795021/Heje_Pedersen_Fitzgibbons_Pomorski_Resposible_Investing_PublishersVersion.pdf",
+  "pages": 27,
+  "sha256": "e9e5b922a590fb3bce331a400301340b442e25f3a94ea215925eb1d69f3ecb55",
+  "followup_pdf": true,
+  "title_index_followup": "Abrufkandidaten: 1"
+}

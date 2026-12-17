@@ -1,0 +1,19 @@
+{
+  "doi": "10.1111/fire.12299",
+  "rank": 137,
+  "status": "Teilweise",
+  "path": "",
+  "route": "",
+  "version": "",
+  "attempts": [
+    {
+      "url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/fire.12299",
+      "outcome": "HTTP 403"
+    }
+  ],
+  "next_step": "Manuell über FernUni prüfen",
+  "resolver": "https://doi.org/10.1111/fire.12299",
+  "oa_index": "Geprüft",
+  "reason": "Kein geprüfter frei abrufbarer Volltext. Lizenzierte Fassung manuell prüfen.",
+  "title_index_followup": "Abrufkandidaten: 1"
+}

@@ -1,0 +1,18 @@
+{
+  "journal": "Journal of Fixed Income",
+  "provider": "Crossref (Verlagsmetadaten)",
+  "clusters": "C AND D",
+  "query": "(\"mutual fund\" OR \"active management\" OR \"active investing\" OR \"fund performance\" OR \"fund flows\" OR \"flow-performance\" OR \"redemption risk\" OR \"investor behavior\" OR \"institutional investors\" OR \"fund governance\" OR \"managerial incentives\") AND (\"hedge fund\" OR \"bond fund\" OR \"fixed income\" OR \"equity fund\" OR \"alternative investments\" OR \"multi-asset\" OR \"ESG\" OR \"sustainable investing\" OR \"quantitative active\" OR \"smart beta\") [Crossref: kompakte Relevanzabfrage und lokaler Boolescher Filter]",
+  "submitted_query": "ESG sustainable mutual fund",
+  "exact_filter": "(\"mutual fund\" OR \"active management\" OR \"active investing\" OR \"fund performance\" OR \"fund flows\" OR \"flow-performance\" OR \"redemption risk\" OR \"investor behavior\" OR \"institutional investors\" OR \"fund governance\" OR \"managerial incentives\") AND (\"hedge fund\" OR \"bond fund\" OR \"fixed income\" OR \"equity fund\" OR \"alternative investments\" OR \"multi-asset\" OR \"ESG\" OR \"sustainable investing\" OR \"quantitative active\" OR \"smart beta\")",
+  "page_limit": 35,
+  "window": "2000–2026",
+  "articles": [],
+  "url": "https://api.crossref.org/journals/1059-8596/works?filter=from-pub-date%3A2000-01-01%2Cuntil-pub-date%3A2026-11-22%2Ctype%3Ajournal-article&rows=35&select=DOI%2Ctitle%2Cauthor%2Cpublished%2Ccontainer-title%2Cabstract%2CURL%2CISSN%2Ctype&query.bibliographic=ESG+sustainable+mutual+fund",
+  "http": 200,
+  "index_total": 16,
+  "examined": 16,
+  "returned": 0,
+  "checked_at": "2026-11-22T16:54:12+0100",
+  "search_id": "32268504aba2561f"
+}

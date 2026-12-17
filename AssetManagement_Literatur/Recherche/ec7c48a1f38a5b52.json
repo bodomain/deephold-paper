@@ -1,0 +1,137 @@
+{
+  "journal": "Journal of Finance",
+  "provider": "Wiley",
+  "clusters": "B AND C",
+  "query": "(\"manager skill\" OR \"managerial ability\" OR \"market timing\" OR \"security selection\" OR \"stock picking\" OR \"investment skill\" OR \"superior performance\" OR \"active share\") AND (\"mutual fund\" OR \"active management\" OR \"active investing\" OR \"fund performance\" OR \"fund flows\" OR \"flow-performance\" OR \"redemption risk\" OR \"investor behavior\" OR \"institutional investors\" OR \"fund governance\" OR \"managerial incentives\")",
+  "window": "All years searched; selection focus 2000-2026",
+  "page_limit": 20,
+  "articles": [
+    {
+      "context": "Shorter Paper Full Access full Evaluating Mutual Fund Performance S. P. Kothari, Jerold B. Warner, The Journal of FinanceVolume 56, Issue 5First published: 17 December 2002 Abstract",
+      "doi": "10.1111/0022-1082.00397",
+      "title": "Evaluating Mutual Fund Performance",
+      "url": "https://onlinelibrary-wiley-com.ub-proxy.fernuni-hagen.de/doi/10.1111/0022-1082.00397"
+    },
+    {
+      "context": "Article Full Access full Mutual Fund Performance: An Empirical Decomposition into Stock-Picking Talent, Style, Transactions Costs, and Expenses Russ Wermers, The Journal of FinanceVolume 55, Issue 4First published: 17 December 2002 Abstract",
+      "doi": "10.1111/0022-1082.00263",
+      "title": "Mutual Fund Performance: An Empirical Decomposition into Stock-Picking Talent, Style, Transactions Costs, and Expenses",
+      "url": "https://onlinelibrary-wiley-com.ub-proxy.fernuni-hagen.de/doi/10.1111/0022-1082.00263"
+    },
+    {
+      "context": "Full Access full Role of Managerial Incentives and Discretion in Hedge Fund Performance VIKAS AGARWAL, NAVEEN D. DANIEL, NARAYAN Y. NAIK, The Journal of FinanceVolume 64, Issue 5First published: 28 September 2009 Abstract",
+      "doi": "10.1111/j.1540-6261.2009.01499.x",
+      "title": "Role of Managerial Incentives and Discretion in Hedge Fund Performance",
+      "url": "https://onlinelibrary-wiley-com.ub-proxy.fernuni-hagen.de/doi/10.1111/j.1540-6261.2009.01499.x"
+    },
+    {
+      "context": "Article Full Access full Costly Search and Mutual Fund Flows Erik R. Sirri, Peter Tufano, The Journal of FinanceVolume 53, Issue 5First published: 17 December 2002 Abstract",
+      "doi": "10.1111/0022-1082.00066",
+      "title": "Costly Search and Mutual Fund Flows",
+      "url": "https://onlinelibrary-wiley-com.ub-proxy.fernuni-hagen.de/doi/10.1111/0022-1082.00066"
+    },
+    {
+      "context": "ARTICLE Full Access full Mutual Fund Flows and Cross-Fund Learning within Families DAVID P. BROWN, YOUCHANG WU, The Journal of FinanceVolume 71, Issue 1First published: 05 March 2015 Abstract",
+      "doi": "10.1111/jofi.12263",
+      "title": "Mutual Fund Flows and Cross-Fund Learning within Families",
+      "url": "https://onlinelibrary-wiley-com.ub-proxy.fernuni-hagen.de/doi/10.1111/jofi.12263"
+    },
+    {
+      "context": "Article Free Access free On Persistence in Mutual Fund Performance Mark M. Carhart, The Journal of FinanceVolume 52, Issue 1First published: 18 April 2012 Abstract",
+      "doi": "10.1111/j.1540-6261.1997.tb03808.x",
+      "title": "On Persistence in Mutual Fund Performance",
+      "url": "https://onlinelibrary-wiley-com.ub-proxy.fernuni-hagen.de/doi/10.1111/j.1540-6261.1997.tb03808.x"
+    },
+    {
+      "context": "ARTICLE Full Access full Time-Varying Fund Manager Skill MARCIN KACPERCZYK, STIJN VAN NIEUWERBURGH, LAURA VELDKAMP, The Journal of FinanceVolume 69, Issue 4First published: 26 July 2013 Abstract",
+      "doi": "10.1111/jofi.12084",
+      "title": "Time-Varying Fund Manager Skill",
+      "url": "https://onlinelibrary-wiley-com.ub-proxy.fernuni-hagen.de/doi/10.1111/jofi.12084"
+    },
+    {
+      "context": "ARTICLE Full Access full Mutual Fund Performance and the Incentive to Generate Alpha DIANE DEL GUERCIO, JONATHAN REUTER, The Journal of FinanceVolume 69, Issue 4First published: 19 March 2013 Abstract",
+      "doi": "10.1111/jofi.12048",
+      "title": "Mutual Fund Performance and the Incentive to Generate Alpha",
+      "url": "https://onlinelibrary-wiley-com.ub-proxy.fernuni-hagen.de/doi/10.1111/jofi.12048"
+    },
+    {
+      "context": "ARTICLE Full Access full Does Herding Behavior Reveal Skill? An Analysis of Mutual Fund Performance HAO JIANG, MICHELA VERARDO, The Journal of FinanceVolume 73, Issue 5First published: 19 June 2018 Abstract",
+      "doi": "10.1111/jofi.12699",
+      "title": "Does Herding Behavior Reveal Skill? An Analysis of Mutual Fund Performance",
+      "url": "https://onlinelibrary-wiley-com.ub-proxy.fernuni-hagen.de/doi/10.1111/jofi.12699"
+    },
+    {
+      "context": "ARTICLE Full Access full Mandatory Portfolio Disclosure, Stock Liquidity, and Mutual Fund Performance VIKAS AGARWAL, KEVIN A. MULLALLY, YUEHUA TANG, BAOZHONG YANG, The Journal of FinanceVolume 70, Issue 6First published: 27 January 2015 Abstract",
+      "doi": "10.1111/jofi.12245",
+      "title": "Mandatory Portfolio Disclosure, Stock Liquidity, and Mutual Fund Performance",
+      "url": "https://onlinelibrary-wiley-com.ub-proxy.fernuni-hagen.de/doi/10.1111/jofi.12245"
+    },
+    {
+      "context": "Full Access full Which Money Is Smart? Mutual Fund Buys and Sells of Individual and Institutional Investors ANEEL KESWANI, DAVID STOLIN, The Journal of FinanceVolume 63, Issue 1First published: 10 January 2008 Abstract",
+      "doi": "10.1111/j.1540-6261.2008.01311.x",
+      "title": "Which Money Is Smart? Mutual Fund Buys and Sells of Individual and Institutional Investors",
+      "url": "https://onlinelibrary-wiley-com.ub-proxy.fernuni-hagen.de/doi/10.1111/j.1540-6261.2008.01311.x"
+    },
+    {
+      "context": "Article Full Access full Measuring Mutual Fund Performance with Characteristic-Based Benchmarks KENT DANIEL, MARK GRINBLATT, SHERIDAN TITMAN, RUSS WERMERS, The Journal of FinanceVolume 52, Issue 3First published: 18 April 2012 Abstract",
+      "doi": "10.1111/j.1540-6261.1997.tb02724.x",
+      "title": "Measuring Mutual Fund Performance with Characteristic-Based Benchmarks",
+      "url": "https://onlinelibrary-wiley-com.ub-proxy.fernuni-hagen.de/doi/10.1111/j.1540-6261.1997.tb02724.x"
+    },
+    {
+      "context": "Article no Mutual Fund Performance Evaluation: A Comparison of Benchmarks and Benchmark Comparisons BRUCE N. LEHMANN, DAVID M. MODEST, The Journal of FinanceVolume 42, Issue 2First published: June 1987 Abstract",
+      "doi": "10.1111/j.1540-6261.1987.tb02566.x",
+      "title": "Mutual Fund Performance Evaluation: A Comparison of Benchmarks and Benchmark Comparisons",
+      "url": "https://onlinelibrary-wiley-com.ub-proxy.fernuni-hagen.de/doi/10.1111/j.1540-6261.1987.tb02566.x"
+    },
+    {
+      "context": "Shorter Paper Full Access full Truth in Mutual Fund Advertising: Evidence on Future Performance and Fund Flows Prem C. Jain, Joanna Shuang Wu, The Journal of FinanceVolume 55, Issue 2First published: 17 December 2002 Abstract",
+      "doi": "10.1111/0022-1082.00232",
+      "title": "Truth in Mutual Fund Advertising: Evidence on Future Performance and Fund Flows",
+      "url": "https://onlinelibrary-wiley-com.ub-proxy.fernuni-hagen.de/doi/10.1111/0022-1082.00232"
+    },
+    {
+      "context": "Full Access full Changing Names with Style: Mutual Fund Name Changes and Their Effects on Fund Flows MICHAEL J. COOPER, HUSEYIN GULEN, P. RAGHAVENDRA RAU, The Journal of FinanceVolume 60, Issue 6First published: 10 November 2005 Abstract",
+      "doi": "10.1111/j.1540-6261.2005.00818.x",
+      "title": "Changing Names with Style: Mutual Fund Name Changes and Their Effects on Fund Flows",
+      "url": "https://onlinelibrary-wiley-com.ub-proxy.fernuni-hagen.de/doi/10.1111/j.1540-6261.2005.00818.x"
+    },
+    {
+      "context": "Full Access full Participation Costs and the Sensitivity of Fund Flows to Past Performance JENNIFER HUANG, KELSEY D. WEI, HONG YAN, The Journal of FinanceVolume 62, Issue 3First published: 08 May 2007 Abstract",
+      "doi": "10.1111/j.1540-6261.2007.01236.x",
+      "title": "Participation Costs and the Sensitivity of Fund Flows to Past Performance",
+      "url": "https://onlinelibrary-wiley-com.ub-proxy.fernuni-hagen.de/doi/10.1111/j.1540-6261.2007.01236.x"
+    },
+    {
+      "context": "Article no Of Tournaments and Temptations: An Analysis of Managerial Incentives in the Mutual Fund Industry KEITH C. BROWN, W. V. HARLOW, LAURA T. STARKS, The Journal of FinanceVolume 51, Issue 1First published: March 1996 Abstract",
+      "doi": "10.1111/j.1540-6261.1996.tb05203.x",
+      "title": "Of Tournaments and Temptations: An Analysis of Managerial Incentives in the Mutual Fund Industry",
+      "url": "https://onlinelibrary-wiley-com.ub-proxy.fernuni-hagen.de/doi/10.1111/j.1540-6261.1996.tb05203.x"
+    },
+    {
+      "context": "Article no FRENCH MUTUAL FUND PERFORMANCE: EVALUATION OF INTERNATIONALLY-DIVERSIFIED PORTFOLIOS John G. McDonald, The Journal of FinanceVolume 28, Issue 5First published: December 1973",
+      "doi": "10.1111/j.1540-6261.1973.tb01448.x",
+      "title": "FRENCH MUTUAL FUND PERFORMANCE: EVALUATION OF INTERNATIONALLY-DIVERSIFIED PORTFOLIOS",
+      "url": "https://onlinelibrary-wiley-com.ub-proxy.fernuni-hagen.de/doi/10.1111/j.1540-6261.1973.tb01448.x"
+    },
+    {
+      "context": "Full Access full False Discoveries in Mutual Fund Performance: Measuring Luck in Estimated Alphas LAURENT BARRAS, OLIVIER SCAILLET, RUSS WERMERS, The Journal of FinanceVolume 65, Issue 1First published: 13 January 2010 Abstract",
+      "doi": "10.1111/j.1540-6261.2009.01527.x",
+      "title": "False Discoveries in Mutual Fund Performance: Measuring Luck in Estimated Alphas",
+      "url": "https://onlinelibrary-wiley-com.ub-proxy.fernuni-hagen.de/doi/10.1111/j.1540-6261.2009.01527.x"
+    },
+    {
+      "context": "Full Access full Mutual Fund Tax Clienteles CLEMENS SIALM, LAURA STARKS, The Journal of FinanceVolume 67, Issue 4First published: 19 July 2012 Abstract",
+      "doi": "10.1111/j.1540-6261.2012.01751.x",
+      "title": "Mutual Fund Tax Clienteles",
+      "url": "https://onlinelibrary-wiley-com.ub-proxy.fernuni-hagen.de/doi/10.1111/j.1540-6261.2012.01751.x"
+    }
+  ],
+  "http": 200,
+  "title": "The Journal of Finance",
+  "total": "349",
+  "url": "https://onlinelibrary-wiley-com.ub-proxy.fernuni-hagen.de/action/doSearch?SeriesKey=15406261&AllField=%28%22manager+skill%22+OR+%22managerial+ability%22+OR+%22market+timing%22+OR+%22security+selection%22+OR+%22stock+picking%22+OR+%22investment+skill%22+OR+%22superior+performance%22+OR+%22active+share%22%29+AND+%28%22mutual+fund%22+OR+%22active+management%22+OR+%22active+investing%22+OR+%22fund+performance%22+OR+%22fund+flows%22+OR+%22flow-performance%22+OR+%22redemption+risk%22+OR+%22investor+behavior%22+OR+%22institutional+investors%22+OR+%22fund+governance%22+OR+%22managerial+incentives%22%29&pageSize=20",
+  "returned": 20,
+  "checked_at": "2026-11-22T11:38:20+0100",
+  "search_id": "ec7c48a1f38a5b52"
+}

@@ -1,0 +1,32 @@
+{
+  "doi": "10.1017/s0022109010000426",
+  "rank": 151,
+  "status": "Erfolg",
+  "path": "09_Fonds_Skill_Timing_Alpha/2010_Baker_Can_Mutual_Fund_Managers_Pick_Stocks_Evidence.pdf",
+  "route": "Repositorium",
+  "version": "Working Paper",
+  "attempts": [
+    {
+      "url": "https://doi.org/10.2139/ssrn.570381",
+      "outcome": "HTTP 403"
+    },
+    {
+      "url": "https://finance.wharton.upenn.edu/~jwachter/research/BakerLitovWachterWurgler.pdf",
+      "discovery_source": "Autorenseite University of Pennsylvania",
+      "outcome": "404 Client Error: Not Found for url: https://www.wharton.upenn.edu:443/404"
+    },
+    {
+      "url": "https://archive.nyu.edu/bitstream/2451/26649/2/S-AM-05-02.pdf",
+      "discovery_source": "Repositorium NYU",
+      "outcome": "PDF geprüft"
+    }
+  ],
+  "next_step": "",
+  "resolver": "https://doi.org/10.1017/s0022109010000426",
+  "oa_index": "Geprüft",
+  "reason": "",
+  "url": "https://archive.nyu.edu/bitstream/2451/26649/2/S-AM-05-02.pdf",
+  "pages": 31,
+  "sha256": "0b4a52b7244104bb057fdb95e5c6ac9a9a071913e3dbcbcc1097121ba5b17e1d",
+  "followup_pdf": true
+}

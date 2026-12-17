@@ -1,0 +1,37 @@
+{
+  "doi": "10.1111/0022-1082.00319",
+  "rank": 115,
+  "status": "Erfolg",
+  "path": "10_PerformanceEvaluation_Attribution/2001_Baks_Should_Investors_Avoid_All_Actively_Managed_Mu.pdf",
+  "route": "OA",
+  "version": "Working Paper",
+  "attempts": [
+    {
+      "url": "https://repository.upenn.edu/bitstreams/80a5511d-82e4-4037-ade6-fcf0acb54d37/download",
+      "outcome": "Kein anhand von Titel, Autor und PDF-Struktur bestätigter Volltext"
+    },
+    {
+      "url": "https://repository.upenn.edu/cgi/viewcontent.cgi?article=1133&amp;amp;context=fnce_papers",
+      "outcome": "Kein anhand von Titel, Autor und PDF-Struktur bestätigter Volltext"
+    },
+    {
+      "url": "https://finance.wharton.upenn.edu/~jwachter/research/BaksMetrickWachter2001jf.pdf",
+      "discovery_source": "Autorenseite University of Pennsylvania",
+      "outcome": "404 Client Error: Not Found for url: https://www.wharton.upenn.edu:443/404"
+    },
+    {
+      "url": "https://rodneywhitecenter.wharton.upenn.edu/wp-content/uploads/2014/04/9918.pdf",
+      "discovery_source": "Wharton Rodney L. White Center for Financial Research",
+      "outcome": "PDF geprüft"
+    }
+  ],
+  "next_step": "",
+  "resolver": "https://doi.org/10.1111/0022-1082.00319",
+  "oa_index": "Geprüft",
+  "reason": "",
+  "url": "https://rodneywhitecenter.wharton.upenn.edu/wp-content/uploads/2014/04/9918.pdf",
+  "pages": 58,
+  "sha256": "99d6ca0a2441d09d0dfd1ae5d2815cdd90087cf20bc9317fbc60d76e47e8aa7d",
+  "followup_pdf": true,
+  "title_index_followup": "OpenAlex HTTP 429 trotz erneutem Versuch"
+}

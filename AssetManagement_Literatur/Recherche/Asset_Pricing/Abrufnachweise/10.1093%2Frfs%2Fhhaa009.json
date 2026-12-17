@@ -1,0 +1,19 @@
+{
+  "DOI": "10.1093/rfs/hhaa009",
+  "Titel": "Empirical Asset Pricing via Machine Learning",
+  "Autoren": "Shihao Gu | Bryan Kelly | Dacheng Xiu",
+  "Jahr": "2020",
+  "Journal": "Review of Financial Studies",
+  "Assetklassen": "Aktien",
+  "DOI_Link": "https://doi.org/10.1093/rfs/hhaa009",
+  "FernUni_EZB": "https://ezb.ur.de/detail.phtml?jour_id=3652&bibid=FUH",
+  "Status": "Erfolg",
+  "Dateiname_Pfad": "16_ML_AI_Portfolio/2020_Gu_Empirical_Asset_Pricing_via_Machine_Learning.pdf",
+  "Datei_Quelle": "https://www.nber.org/system/files/working_papers/w25398/w25398.pdf",
+  "Fassung": "NBER Working Paper w25398",
+  "SHA256": "cf4ebd0a103c7714235c8e464e060c96f9f7332c4e82b2219f2560767d928c66",
+  "Seiten_PDF": 80,
+  "Recherchequellen": "https://www.nber.org/research/data/nber-working-papers-and-chapters-metadata",
+  "Versuche": "PDF geprüft: https://www.nber.org/system/files/working_papers/w25398/w25398.pdf",
+  "Abrufnachweis": "Recherche/Asset_Pricing/Abrufnachweise/10.1093%2Frfs%2Fhhaa009.json"
+}

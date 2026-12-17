@@ -1,0 +1,138 @@
+{
+  "journal": "Financial Analysts Journal",
+  "provider": "taylor",
+  "clusters": "B AND C",
+  "query": "(\"manager skill\" OR \"managerial ability\" OR \"market timing\" OR \"security selection\" OR \"stock picking\" OR \"investment skill\" OR \"superior performance\" OR \"active share\") AND (\"mutual fund\" OR \"active management\" OR \"active investing\" OR \"fund performance\" OR \"fund flows\" OR \"flow-performance\" OR \"redemption risk\" OR \"investor behavior\" OR \"institutional investors\" OR \"fund governance\" OR \"managerial incentives\")",
+  "window": "All years searched; selection focus 2000-2026",
+  "page_limit": 20,
+  "articles": [
+    {
+      "context": "Active Share and Mutual Fund PerformanceFull AccessAntti PetajistoFinancial Analysts Journal, Volume 69, 2013 - Issue 4Research Article | Published online: 28 Dec 2018 | Views: 2190 | Citations: 173AbstractSummaryFull Text",
+      "doi": "10.2469/faj.v69.n4.7",
+      "title": "Active Share and Mutual Fund Performance",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/abs/10.2469/faj.v69.n4.7"
+    },
+    {
+      "context": "Maximum Drawdown as Predictor of Mutual Fund Performance and FlowsFull AccessTimothy Riley CFA & Qing YanFinancial Analysts Journal, Volume 78, 2022 - Issue 4Research Article | Published online: 23 Aug 2022 | Views: 5699 | Citations: 21AbstractFull Text",
+      "doi": "10.1080/0015198X.2022.2100232",
+      "title": "Maximum Drawdown as Predictor of Mutual Fund Performance and Flows",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/full/10.1080/0015198X.2022.2100232"
+    },
+    {
+      "context": "Mutual Fund Performance and Manager StyleFull AccessJames L. DavisFinancial Analysts Journal, Volume 57, 2001 - Issue 1Research Article | Published online: 02 Jan 2019 | Views: 605 | Citations: 91AbstractSummaryFull Text",
+      "doi": "10.2469/faj.v57.n1.2416",
+      "title": "Mutual Fund Performance and Manager Style",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/abs/10.2469/faj.v57.n1.2416"
+    },
+    {
+      "context": "Mutual Fund Performance: Does Fund Size Matter?Full AccessDaniel C. Indro, Christine X. Jiang, Michael Y. Hu & Wayne Y. LeeFinancial Analysts Journal, Volume 55, 1999 - Issue 3Research Article | Published online: 02 Jan 2019 | Views: 1090 | Citations: 173AbstractFull Text",
+      "doi": "10.2469/faj.v55.n3.2274",
+      "title": "Mutual Fund Performance: Does Fund Size Matter?",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/abs/10.2469/faj.v55.n3.2274"
+    },
+    {
+      "context": "Managerial Multitasking in the Mutual Fund IndustryFull AccessVikas Agarwal, Linlin Ma & Kevin MullallyFinancial Analysts Journal, Volume 79, 2023 - Issue 2Research Article | Published online: 17 Apr 2023 | Views: 1865 | Citations: 14AbstractFull Text",
+      "doi": "10.1080/0015198X.2023.2182600",
+      "title": "Managerial Multitasking in the Mutual Fund Industry",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/full/10.1080/0015198X.2023.2182600"
+    },
+    {
+      "context": "Factor Exposure Variation and Mutual Fund PerformanceFull AccessManuel Ammann, Sebastian Fischer & Florian WeigertFinancial Analysts Journal, Volume 76, 2020 - Issue 4Research Article | Published online: 08 Oct 2020 | Views: 1690 | Citations: 1AbstractFull Text",
+      "doi": "10.1080/0015198X.2020.1809224",
+      "title": "Factor Exposure Variation and Mutual Fund Performance",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/full/10.1080/0015198X.2020.1809224"
+    },
+    {
+      "context": "Mutual Fund Performance and Market CapitalizationFull AccessGerald P. Madden, Kenneth P. Nunn Jr. & Alan WiemannFinancial Analysts Journal, Volume 42, 1986 - Issue 4Research Article | Published online: 31 Dec 2018 | Views: 17 | Citations: 4Full Text",
+      "doi": "10.2469/faj.v42.n4.67",
+      "title": "Mutual Fund Performance and Market Capitalization",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/abs/10.2469/faj.v42.n4.67"
+    },
+    {
+      "context": "A Reexamination of the Market-Timing and Security-Selection Performance of Mutual FundsFull AccessZakri Y. Bello & Vahan JanjigianFinancial Analysts Journal, Volume 53, 1997 - Issue 5Research Article | Published online: 02 Jan 2019 | Views: 239 | Citations: 38AbstractFull Text",
+      "doi": "10.2469/faj.v53.n5.2114",
+      "title": "A Reexamination of the Market-Timing and Security-Selection Performance of Mutual Funds",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/abs/10.2469/faj.v53.n5.2114"
+    },
+    {
+      "context": "On Studies of Mutual Fund Performance, 1962–1991Full AccessRichard A. IppolitoFinancial Analysts Journal, Volume 49, 1993 - Issue 1Research Article | Published online: 31 Dec 2018 | Views: 47 | Citations: 71Full Text",
+      "doi": "10.2469/faj.v49.n1.42",
+      "title": "On Studies of Mutual Fund Performance, 1962–1991",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/abs/10.2469/faj.v49.n1.42"
+    },
+    {
+      "context": "Active Share and the Three Pillars of Active Management: Skill, Conviction, and OpportunityFull AccessMartijn CremersFinancial Analysts Journal, Volume 73, 2017 - Issue 2Research Article | Published online: 26 Dec 2018 | Views: 949 | Citations: 34AbstractFull Text",
+      "doi": "10.2469/faj.v73.n2.4",
+      "title": "Active Share and the Three Pillars of Active Management: Skill, Conviction, and Opportunity",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/abs/10.2469/faj.v73.n2.4"
+    },
+    {
+      "context": "Should Mutual Fund Investors Time Volatility?Full AccessFeifei Wang CFA, Xuemin (Sterling) Yan & Lingling ZhengFinancial Analysts Journal, Volume 77, 2021 - Issue 1Research Article | Published online: 11 Nov 2020 | Views: 2190 | Citations: 4AbstractFull Text",
+      "doi": "10.1080/0015198X.2020.1822705",
+      "title": "Should Mutual Fund Investors Time Volatility?",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/full/10.1080/0015198X.2020.1822705"
+    },
+    {
+      "context": "Active Share and the Predictability of the Performance of Separate AccountsFull AccessK. J. Martijn Cremers, Jon A. Fulkerson & Timothy B. Riley CFAFinancial Analysts Journal, Volume 78, 2022 - Issue 1Research Article | Published online: 03 Feb 2022 | Views: 2765 | Citations: 11AbstractFull Text",
+      "doi": "10.1080/0015198X.2021.1984826",
+      "title": "Active Share and the Predictability of the Performance of Separate Accounts",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/full/10.1080/0015198X.2021.1984826"
+    },
+    {
+      "context": "Measurement and Forecasting of Mutual Fund Performance: Choosing an Investment StrategyFull AccessJ. Peter WilliamsonFinancial Analysts Journal, Volume 28, 1972 - Issue 6Research Article | Published online: 31 Dec 2018 | Views: 24 | Citations: 15Full Text",
+      "doi": "10.2469/faj.v28.n6.78",
+      "title": "Measurement and Forecasting of Mutual Fund Performance: Choosing an Investment Strategy",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/abs/10.2469/faj.v28.n6.78"
+    },
+    {
+      "context": "Shedding Light on “Invisible” Costs: Trading Costs and Mutual Fund PerformanceFull AccessRoger Edelen, Richard Evans & Gregory KadlecFinancial Analysts Journal, Volume 69, 2013 - Issue 1Research Article | Published online: 28 Dec 2018 | Views: 539 | Citations: 83AbstractSummaryFull Text",
+      "doi": "10.2469/faj.v69.n1.6",
+      "title": "Shedding Light on “Invisible” Costs: Trading Costs and Mutual Fund Performance",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/abs/10.2469/faj.v69.n1.6"
+    },
+    {
+      "context": "Deactivating Active ShareFull AccessAndrea Frazzini, Jacques Friedman & Lukasz PomorskiFinancial Analysts Journal, Volume 72, 2016 - Issue 2Research Article | Published online: 27 Dec 2018 | Views: 460 | Citations: 56AbstractSummaryFull Text",
+      "doi": "10.2469/faj.v72.n2.2",
+      "title": "Deactivating Active Share",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/abs/10.2469/faj.v72.n2.2"
+    },
+    {
+      "context": "When Is Stock Picking Likely to Be Successful? Evidence from Mutual FundsFull AccessYing Duan, Gang Hu CFA & R. David McLean CFAFinancial Analysts Journal, Volume 65, 2009 - Issue 2Research Article | Published online: 31 Dec 2018 | Views: 271 | Citations: 35AbstractSummaryFull Text",
+      "doi": "10.2469/faj.v65.n2.3",
+      "title": "When Is Stock Picking Likely to Be Successful? Evidence from Mutual Funds",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/abs/10.2469/faj.v65.n2.3"
+    },
+    {
+      "context": "Are All Short-Term Institutional Investors Informed?Full AccessMustafa O. Caglayan, Umut Celiker & Mete Tepe CFAFinancial Analysts Journal, Volume 80, 2024 - Issue 1Research Article | Published online: 16 Oct 2023 | Views: 1158 | Citations: 6AbstractFull Text",
+      "doi": "10.1080/0015198X.2023.2259287",
+      "title": "Are All Short-Term Institutional Investors Informed?",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/full/10.1080/0015198X.2023.2259287"
+    },
+    {
+      "context": "A Sensible Mutual Fund Selection ModelFull AccessHakan Saraoglu & Miranda Lam Detzler CFAFinancial Analysts Journal, Volume 58, 2002 - Issue 3Research Article | Published online: 02 Jan 2019 | Views: 260 | Citations: 24AbstractSummaryFull Text",
+      "doi": "10.2469/faj.v58.n3.2538",
+      "title": "A Sensible Mutual Fund Selection Model",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/abs/10.2469/faj.v58.n3.2538"
+    },
+    {
+      "context": "In Defense of Active InvestingFull AccessCharles D. Ellis CFAFinancial Analysts Journal, Volume 71, 2015 - Issue 4Discussion | Published online: 28 Dec 2018 | Views: 569 | Citations: 7AbstractFull Text",
+      "doi": "10.2469/faj.v71.n4.5",
+      "title": "In Defense of Active Investing",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/full/10.2469/faj.v71.n4.5"
+    },
+    {
+      "context": "The Career Paths of Mutual Fund Managers: The Role of MeritFull AccessGary E. Porter & Jack W. TriftsFinancial Analysts Journal, Volume 70, 2014 - Issue 4Research Article | Published online: 28 Dec 2018 | Views: 179 | Citations: 19AbstractSummaryFull Text",
+      "doi": "10.2469/faj.v70.n4.3",
+      "title": "The Career Paths of Mutual Fund Managers: The Role of Merit",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/abs/10.2469/faj.v70.n4.3"
+    }
+  ],
+  "http": 200,
+  "text_excerpt": "Journals Close Journals Menu Browse all journals Browse all journals A-Z Open access journals Open Select (hybrid) journals Browse all books Explore Taylor & Francis eBooks Publish Find a journal Search calls for papers Journal Suggester Open access publishing Find guidance on Author Services Browse by subject Area Studies Arts Behavioral Sciences Bioscience Built Environment Communication Studies Computer Science Earth Sciences Economics, Finance, Business & Industry Education Engineering & Technology Environment & Agriculture Environment and Sustainability Food Science & Technology Geography Global Development Health and Social Care Humanities Information Science Language & Literature Law Mathematics & Statistics Medicine, Dentistry, Nursing & Allied Health Museum and Heritage Studies Physical Sciences Politics & International Relations Social Sciences Sports and Leisure Tourism, Hospitality and Events Urban Studies Search Close Search Menu Publish Why publish with us? Find a journal Search calls for papers Journal Suggester Step-by-step guide Open access publishing We're here to help Find guidance on Author Services Access provided by FernUniversitaet Login | Register Log in or Register Login Register Cart Add to Cart Search, Browse, or PublishClose Menu Search Close search Journals Browse by subject Social Sciences & Humanities Area Studies Arts Communication Studies Economics, Finance, Business & Industry Education Geography Humanities Language & Literature Law Museum an",
+  "title": "Search results | Taylor & Francis Online",
+  "total": "301",
+  "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/action/doSearch?AllField=%28%22manager+skill%22+OR+%22managerial+ability%22+OR+%22market+timing%22+OR+%22security+selection%22+OR+%22stock+picking%22+OR+%22investment+skill%22+OR+%22superior+performance%22+OR+%22active+share%22%29+AND+%28%22mutual+fund%22+OR+%22active+management%22+OR+%22active+investing%22+OR+%22fund+performance%22+OR+%22fund+flows%22+OR+%22flow-performance%22+OR+%22redemption+risk%22+OR+%22investor+behavior%22+OR+%22institutional+investors%22+OR+%22fund+governance%22+OR+%22managerial+incentives%22%29&SeriesKey=ufaj20&pageSize=20",
+  "returned": 20,
+  "checked_at": "2026-11-22T11:41:19+0100",
+  "search_id": "dd20c32ee8a35838"
+}

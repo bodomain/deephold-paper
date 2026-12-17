@@ -1,0 +1,52 @@
+{
+  "journal": "Journal of Asset Management",
+  "provider": "Crossref (Verlagsmetadaten)",
+  "clusters": "C AND D",
+  "query": "(\"mutual fund\" OR \"active management\" OR \"active investing\" OR \"fund performance\" OR \"fund flows\" OR \"flow-performance\" OR \"redemption risk\" OR \"investor behavior\" OR \"institutional investors\" OR \"fund governance\" OR \"managerial incentives\") AND (\"hedge fund\" OR \"bond fund\" OR \"fixed income\" OR \"equity fund\" OR \"alternative investments\" OR \"multi-asset\" OR \"ESG\" OR \"sustainable investing\" OR \"quantitative active\" OR \"smart beta\") [Crossref: kompakte Relevanzabfrage und lokaler Boolescher Filter]",
+  "submitted_query": "ESG sustainable mutual fund",
+  "exact_filter": "(\"mutual fund\" OR \"active management\" OR \"active investing\" OR \"fund performance\" OR \"fund flows\" OR \"flow-performance\" OR \"redemption risk\" OR \"investor behavior\" OR \"institutional investors\" OR \"fund governance\" OR \"managerial incentives\") AND (\"hedge fund\" OR \"bond fund\" OR \"fixed income\" OR \"equity fund\" OR \"alternative investments\" OR \"multi-asset\" OR \"ESG\" OR \"sustainable investing\" OR \"quantitative active\" OR \"smart beta\")",
+  "page_limit": 35,
+  "window": "2000–2026",
+  "articles": [
+    {
+      "title": "Do ESG fund managers pump and dump the stocks in their portfolios? European evidence",
+      "doi": "10.1057/s41260-024-00351-6",
+      "url": "https://doi.org/10.1057/s41260-024-00351-6",
+      "year": 2024,
+      "matched_terms": [
+        "mutual fund",
+        "ESG"
+      ],
+      "container": "Journal of Asset Management"
+    },
+    {
+      "title": "Puzzle solved? A comprehensive analysis of hedge fund-like mutual funds according to the value-added paradigm",
+      "doi": "10.1057/s41260-022-00261-5",
+      "url": "https://doi.org/10.1057/s41260-022-00261-5",
+      "year": 2022,
+      "matched_terms": [
+        "mutual fund",
+        "hedge fund"
+      ],
+      "container": "Journal of Asset Management"
+    },
+    {
+      "title": "Impact of fund size on hedge fund performance",
+      "doi": "10.1057/palgrave.jam.2240177",
+      "url": "https://doi.org/10.1057/palgrave.jam.2240177",
+      "year": 2005,
+      "matched_terms": [
+        "fund performance",
+        "hedge fund"
+      ],
+      "container": "Journal of Asset Management"
+    }
+  ],
+  "url": "https://api.crossref.org/journals/1470-8272/works?filter=from-pub-date%3A2000-01-01%2Cuntil-pub-date%3A2026-11-22%2Ctype%3Ajournal-article&rows=35&select=DOI%2Ctitle%2Cauthor%2Cpublished%2Ccontainer-title%2Cabstract%2CURL%2CISSN%2Ctype&query.bibliographic=ESG+sustainable+mutual+fund",
+  "http": 200,
+  "index_total": 117,
+  "examined": 35,
+  "returned": 3,
+  "checked_at": "2026-11-22T16:53:50+0100",
+  "search_id": "c64c001877b109c9"
+}

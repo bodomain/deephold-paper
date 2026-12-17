@@ -1,0 +1,26 @@
+{
+  "doi": "10.1111/jofi.12232",
+  "rank": 60,
+  "status": "Erfolg",
+  "path": "11_FundFlows_Anlegerverhalten/2015_SIALM_Defined_Contribution_Pension_Plans_Sticky_or.pdf",
+  "route": "Repositorium",
+  "version": "NBER Working Paper w19569",
+  "attempts": [
+    {
+      "url": "https://doi.org/10.2139/ssrn.2090096",
+      "outcome": "HTTP 403"
+    },
+    {
+      "url": "https://www.nber.org/system/files/working_papers/w19569/w19569.pdf",
+      "discovery_source": "https://data.nber.org/nber_paper_chapter_metadata/tsv/ref.tsv",
+      "outcome": "PDF geprüft"
+    }
+  ],
+  "next_step": "",
+  "resolver": "https://doi.org/10.1111/jofi.12232",
+  "oa_index": "Geprüft",
+  "reason": "",
+  "url": "https://www.nber.org/system/files/working_papers/w19569/w19569.pdf",
+  "pages": 55,
+  "sha256": "6b8f53af9f5a9e097ed58be4667ec301dde5c79c7721d2f7ae13b7053db33300"
+}

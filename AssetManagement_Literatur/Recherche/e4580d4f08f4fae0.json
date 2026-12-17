@@ -1,0 +1,41 @@
+{
+  "journal": "Journal of Financial and Quantitative Analysis",
+  "provider": "Crossref (Verlagsmetadaten)",
+  "clusters": "A AND E",
+  "query": "(\"alpha\" OR \"excess return\" OR \"abnormal return\" OR \"risk-adjusted return\" OR \"performance evaluation\" OR \"performance attribution\" OR \"performance persistence\" OR \"benchmark\" OR \"tracking error\" OR \"information ratio\" OR \"Sharpe ratio\") AND (\"behavioral finance\" OR \"overconfidence\" OR \"sentiment\" OR \"herding\" OR \"reaching for yield\" OR \"machine learning\" OR \"artificial intelligence\" OR \"big data\" OR \"text analysis\" OR \"portfolio optimization\") [Crossref: kompakte Relevanzabfrage und lokaler Boolescher Filter]",
+  "submitted_query": "machine learning alpha portfolio management",
+  "exact_filter": "(\"alpha\" OR \"excess return\" OR \"abnormal return\" OR \"risk-adjusted return\" OR \"performance evaluation\" OR \"performance attribution\" OR \"performance persistence\" OR \"benchmark\" OR \"tracking error\" OR \"information ratio\" OR \"Sharpe ratio\") AND (\"behavioral finance\" OR \"overconfidence\" OR \"sentiment\" OR \"herding\" OR \"reaching for yield\" OR \"machine learning\" OR \"artificial intelligence\" OR \"big data\" OR \"text analysis\" OR \"portfolio optimization\")",
+  "page_limit": 35,
+  "window": "2000–2026",
+  "articles": [
+    {
+      "title": "Estimating Stock Market Betas via Machine Learning",
+      "doi": "10.1017/s0022109024000036",
+      "url": "https://doi.org/10.1017/s0022109024000036",
+      "year": 2024,
+      "matched_terms": [
+        "benchmark",
+        "machine learning"
+      ],
+      "container": "Journal of Financial and Quantitative Analysis"
+    },
+    {
+      "title": "How Can Innovation Screening Be Improved? A Machine Learning Analysis with Economic Consequences for Firm Performance",
+      "doi": "10.1017/s0022109025000213",
+      "url": "https://doi.org/10.1017/s0022109025000213",
+      "year": 2025,
+      "matched_terms": [
+        "benchmark",
+        "machine learning"
+      ],
+      "container": "Journal of Financial and Quantitative Analysis"
+    }
+  ],
+  "url": "https://api.crossref.org/journals/0022-1090/works?filter=from-pub-date%3A2000-01-01%2Cuntil-pub-date%3A2026-11-22%2Ctype%3Ajournal-article&rows=35&select=DOI%2Ctitle%2Cauthor%2Cpublished%2Ccontainer-title%2Cabstract%2CURL%2CISSN%2Ctype&query.bibliographic=machine+learning+alpha+portfolio+management",
+  "http": 200,
+  "index_total": 78,
+  "examined": 35,
+  "returned": 2,
+  "checked_at": "2026-11-22T16:54:00+0100",
+  "search_id": "e4580d4f08f4fae0"
+}

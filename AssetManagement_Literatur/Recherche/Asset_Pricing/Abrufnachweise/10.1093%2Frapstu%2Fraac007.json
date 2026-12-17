@@ -1,0 +1,19 @@
+{
+  "DOI": "10.1093/rapstu/raac007",
+  "Titel": "The Cross-Section of Cryptocurrency Returns",
+  "Autoren": "Nicola Borri | Kirill Shakhnov",
+  "Jahr": "2022",
+  "Journal": "Review of Asset Pricing Studies",
+  "Assetklassen": "Krypto",
+  "DOI_Link": "https://doi.org/10.1093/rapstu/raac007",
+  "FernUni_EZB": "https://ezb.ur.de/detail.phtml?jour_id=149907&bibid=FUH",
+  "Status": "Einzelabruf offen",
+  "Dateiname_Pfad": "",
+  "Datei_Quelle": "",
+  "Fassung": "",
+  "SHA256": "",
+  "Seiten_PDF": "",
+  "Recherchequellen": "Rimini Centre for Economic Analysis",
+  "Versuche": "HTTPSConnectionPool(host='rcea.org', port=443): Max retries exceeded with url: /wp-content/uploads/2021/05/Borri.pdf (Caused by SSLError(SSLError(1, '[SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert: https://rcea.org/wp-content/uploads/2021/05/Borri.pdf",
+  "Abrufnachweis": "Recherche/Asset_Pricing/Abrufnachweise/10.1093%2Frapstu%2Fraac007.json"
+}

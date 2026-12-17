@@ -1,0 +1,18 @@
+{
+  "journal": "Journal of Portfolio Management",
+  "provider": "Crossref (Verlagsmetadaten)",
+  "clusters": "B AND D",
+  "query": "(\"manager skill\" OR \"managerial ability\" OR \"market timing\" OR \"security selection\" OR \"stock picking\" OR \"investment skill\" OR \"superior performance\" OR \"active share\") AND (\"hedge fund\" OR \"bond fund\" OR \"fixed income\" OR \"equity fund\" OR \"alternative investments\" OR \"multi-asset\" OR \"ESG\" OR \"sustainable investing\" OR \"quantitative active\" OR \"smart beta\") [Crossref: kompakte Relevanzabfrage und lokaler Boolescher Filter]",
+  "submitted_query": "market timing hedge fund",
+  "exact_filter": "(\"manager skill\" OR \"managerial ability\" OR \"market timing\" OR \"security selection\" OR \"stock picking\" OR \"investment skill\" OR \"superior performance\" OR \"active share\") AND (\"hedge fund\" OR \"bond fund\" OR \"fixed income\" OR \"equity fund\" OR \"alternative investments\" OR \"multi-asset\" OR \"ESG\" OR \"sustainable investing\" OR \"quantitative active\" OR \"smart beta\")",
+  "page_limit": 35,
+  "window": "2000–2026",
+  "articles": [],
+  "url": "https://api.crossref.org/journals/0095-4918/works?filter=from-pub-date%3A2000-01-01%2Cuntil-pub-date%3A2026-11-22%2Ctype%3Ajournal-article&rows=35&select=DOI%2Ctitle%2Cauthor%2Cpublished%2Ccontainer-title%2Cabstract%2CURL%2CISSN%2Ctype&query.bibliographic=market+timing+hedge+fund",
+  "http": 200,
+  "index_total": 262,
+  "examined": 35,
+  "returned": 0,
+  "checked_at": "2026-11-22T16:53:26+0100",
+  "search_id": "dd119ef5bf654b20"
+}

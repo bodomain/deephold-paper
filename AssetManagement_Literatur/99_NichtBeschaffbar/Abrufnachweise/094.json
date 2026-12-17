@@ -1,0 +1,28 @@
+{
+  "doi": "10.1111/j.1540-6261.2007.01236.x",
+  "rank": 94,
+  "status": "Erfolg",
+  "path": "11_FundFlows_Anlegerverhalten/2007_HUANG_Participation_Costs_and_the_Sensitivity_of_Fu.pdf",
+  "route": "OA",
+  "version": "Working Paper",
+  "attempts": [
+    {
+      "url": "https://doi.org/10.2139/ssrn.567050",
+      "outcome": "HTTP 403"
+    },
+    {
+      "url": "https://www.cicfconf.org/past/cicf2005/paper/20050115022105.PDF",
+      "discovery_source": "China International Conference in Finance",
+      "outcome": "PDF geprüft"
+    }
+  ],
+  "next_step": "",
+  "resolver": "https://doi.org/10.1111/j.1540-6261.2007.01236.x",
+  "oa_index": "Geprüft",
+  "reason": "",
+  "url": "https://www.cicfconf.org/past/cicf2005/paper/20050115022105.PDF",
+  "pages": 51,
+  "sha256": "cfb556e6b634a08ed27974b35f8ff8ed1db32a23b08f8491bad0be4265bd0577",
+  "followup_pdf": true,
+  "title_index_followup": "Abrufkandidaten: 0"
+}

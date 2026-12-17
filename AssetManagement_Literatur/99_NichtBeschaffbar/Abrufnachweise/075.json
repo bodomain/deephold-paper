@@ -1,0 +1,28 @@
+{
+  "doi": "10.1016/j.jfineco.2010.03.016",
+  "rank": 75,
+  "status": "Erfolg",
+  "path": "13_FixedIncome_Fonds_Liquiditaet/2010_Chen_Payoff_complementarities_and_financial_fragili.pdf",
+  "route": "OA",
+  "version": "Working Paper",
+  "attempts": [
+    {
+      "url": "https://doi.org/10.2139/ssrn.966661",
+      "outcome": "HTTP 403"
+    },
+    {
+      "url": "https://people.duke.edu/~qc2/BA532/2008%20%20WP%20Chen%20Goldstein%20and%20Jiang.pdf",
+      "discovery_source": "Autorenseite Duke University",
+      "outcome": "PDF geprüft"
+    }
+  ],
+  "next_step": "",
+  "resolver": "https://doi.org/10.1016/j.jfineco.2010.03.016",
+  "oa_index": "Geprüft",
+  "reason": "",
+  "url": "https://people.duke.edu/~qc2/BA532/2008%20%20WP%20Chen%20Goldstein%20and%20Jiang.pdf",
+  "pages": 58,
+  "sha256": "bf67641ed361797d622bbec2f21e3c55d924226cc3991884838a866428c11b5c",
+  "followup_pdf": true,
+  "title_index_followup": "OpenAlex HTTP 429 trotz erneutem Versuch"
+}

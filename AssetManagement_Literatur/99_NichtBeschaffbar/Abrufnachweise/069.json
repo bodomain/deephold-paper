@@ -1,0 +1,24 @@
+{
+  "doi": "10.1016/j.jfineco.2010.11.003",
+  "rank": 69,
+  "status": "Teilweise",
+  "path": "",
+  "route": "",
+  "version": "",
+  "attempts": [
+    {
+      "url": "https://papers.ssrn.com/sol3/Delivery.cfm/SSRN_ID1779984_code263873.pdf?abstractid=1779984&mirid=1",
+      "outcome": "HTTP 403"
+    },
+    {
+      "url": "https://citeseerx.ist.psu.edu/document?doi=6dccd9b23d6e505c30a013590926f74194dd97ad&repid=rep1&type=pdf",
+      "discovery_source": "Repositorium CiteSeerX Penn State",
+      "outcome": "404 Client Error: NOT FOUND for url: https://web.archive.org/web/20251230112235/https://citeseerx.ist.psu.edu//document?doi=6dccd9b23d6e505c30a013590926f74194dd97ad&repid=rep1&type=pdf"
+    }
+  ],
+  "next_step": "Manuell über FernUni prüfen",
+  "resolver": "https://doi.org/10.1016/j.jfineco.2010.11.003",
+  "oa_index": "Geprüft",
+  "reason": "Kein geprüfter frei abrufbarer Volltext. Lizenzierte Fassung manuell prüfen.",
+  "title_index_followup": "Abrufkandidaten: 0"
+}

@@ -1,0 +1,28 @@
+{
+  "doi": "10.1016/j.jfineco.2011.02.001",
+  "rank": 71,
+  "status": "Erfolg",
+  "path": "13_FixedIncome_Fonds_Liquiditaet/2011_Cici_Missing_the_marks_Dispersion_in_corporate_bond.pdf",
+  "route": "Repositorium",
+  "version": "CFR Working Paper",
+  "attempts": [
+    {
+      "url": "https://doi.org/10.2139/ssrn.1104508",
+      "outcome": "HTTP 403"
+    },
+    {
+      "url": "https://www.econstor.eu/bitstream/10419/43705/1/642401845.pdf",
+      "discovery_source": "Repositorium EconStor",
+      "outcome": "PDF geprüft"
+    }
+  ],
+  "next_step": "",
+  "resolver": "https://doi.org/10.1016/j.jfineco.2011.02.001",
+  "oa_index": "Geprüft",
+  "reason": "",
+  "url": "https://www.econstor.eu/bitstream/10419/43705/1/642401845.pdf",
+  "pages": 59,
+  "sha256": "97007f350598559fd8684ae3b991cfd75edfd0297086b06611e5f03972521d9f",
+  "followup_pdf": true,
+  "title_index_followup": "Abrufkandidaten: 0"
+}

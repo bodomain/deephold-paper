@@ -1,0 +1,31 @@
+{
+  "doi": "10.1093/rof/rfac064",
+  "rank": 38,
+  "status": "Erfolg",
+  "path": "15_ESG_ActiveOwnership/2022_Brandon_Do_Responsible_Investors_Invest_Responsibly.pdf",
+  "route": "Repositorium",
+  "version": "Working Paper",
+  "attempts": [
+    {
+      "url": "https://doi.org/10.1093/rof/rfac064",
+      "outcome": "Öffentlicher Hinweis ohne bestätigte offene Verlagslizenz"
+    },
+    {
+      "url": "https://www.ecgi.global/sites/default/files/working_papers/documents/responsiblefinal.pdf",
+      "outcome": "Kein anhand von Titel, Autor und PDF-Struktur bestätigter Volltext"
+    },
+    {
+      "url": "https://www.ecgi.global/sites/default/files/2026-10/fin-712-2020_do_responsible_investors_invest_responsibly.pdf",
+      "discovery_source": "Repositorium ECGI",
+      "outcome": "PDF geprüft"
+    }
+  ],
+  "next_step": "",
+  "resolver": "https://doi.org/10.1093/rof/rfac064",
+  "oa_index": "Geprüft",
+  "reason": "",
+  "url": "https://www.ecgi.global/sites/default/files/2026-10/fin-712-2020_do_responsible_investors_invest_responsibly.pdf",
+  "pages": 58,
+  "sha256": "e7d514b490fd2555608b8d397599b7339060ad5e63f390ccddd165672a3f6b97",
+  "followup_pdf": true
+}

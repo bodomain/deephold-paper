@@ -1,0 +1,21 @@
+{
+  "doi": "10.1093/rfs/hhy014",
+  "rank": 47,
+  "status": "Erfolg",
+  "path": "10_PerformanceEvaluation_Attribution/2018_Harvey_Detecting_Repeatable_Performance.pdf",
+  "route": "Repositorium",
+  "version": "Fassung laut Quelle",
+  "attempts": [
+    {
+      "url": "https://people.duke.edu/~charvey/Research/Published_Papers/P132_Detecting_repeatable_performance.pdf",
+      "outcome": "PDF geprüft"
+    }
+  ],
+  "next_step": "",
+  "resolver": "https://doi.org/10.1093/rfs/hhy014",
+  "oa_index": "Geprüft",
+  "url": "https://people.duke.edu/~charvey/Research/Published_Papers/P132_Detecting_repeatable_performance.pdf",
+  "license": null,
+  "pages": 54,
+  "sha256": "a4584ead29f1b6c92246eedf5682c6a3ab276b576bfe6b7ac6c05f44bbe08421"
+}

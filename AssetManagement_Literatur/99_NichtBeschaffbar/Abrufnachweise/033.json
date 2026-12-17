@@ -1,0 +1,22 @@
+{
+  "doi": "10.1111/jofi.13381",
+  "rank": 33,
+  "status": "Erfolg",
+  "path": "13_FixedIncome_Fonds_Liquiditaet/2024_SIALM_Currency_Management_by_International_FixedInc.pdf",
+  "route": "Repositorium",
+  "version": "NBER Working Paper w29082",
+  "attempts": [
+    {
+      "url": "https://www.nber.org/system/files/working_papers/w29082/w29082.pdf",
+      "discovery_source": "https://data.nber.org/nber_paper_chapter_metadata/tsv/ref.tsv",
+      "outcome": "PDF geprüft"
+    }
+  ],
+  "next_step": "",
+  "resolver": "https://doi.org/10.1111/jofi.13381",
+  "oa_index": "Geprüft",
+  "reason": "",
+  "url": "https://www.nber.org/system/files/working_papers/w29082/w29082.pdf",
+  "pages": 62,
+  "sha256": "eb0304b3d0b9f5ce90902f35e5b4f942ba477ef70e5553ec5aae6c4fda860736"
+}

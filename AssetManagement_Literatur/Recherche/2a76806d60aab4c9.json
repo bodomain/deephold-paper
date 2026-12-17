@@ -1,0 +1,41 @@
+{
+  "journal": "Journal of Portfolio Management",
+  "provider": "Crossref (Verlagsmetadaten)",
+  "clusters": "A AND E",
+  "query": "(\"alpha\" OR \"excess return\" OR \"abnormal return\" OR \"risk-adjusted return\" OR \"performance evaluation\" OR \"performance attribution\" OR \"performance persistence\" OR \"benchmark\" OR \"tracking error\" OR \"information ratio\" OR \"Sharpe ratio\") AND (\"behavioral finance\" OR \"overconfidence\" OR \"sentiment\" OR \"herding\" OR \"reaching for yield\" OR \"machine learning\" OR \"artificial intelligence\" OR \"big data\" OR \"text analysis\" OR \"portfolio optimization\") [Crossref: kompakte Relevanzabfrage und lokaler Boolescher Filter]",
+  "submitted_query": "machine learning alpha portfolio management",
+  "exact_filter": "(\"alpha\" OR \"excess return\" OR \"abnormal return\" OR \"risk-adjusted return\" OR \"performance evaluation\" OR \"performance attribution\" OR \"performance persistence\" OR \"benchmark\" OR \"tracking error\" OR \"information ratio\" OR \"Sharpe ratio\") AND (\"behavioral finance\" OR \"overconfidence\" OR \"sentiment\" OR \"herding\" OR \"reaching for yield\" OR \"machine learning\" OR \"artificial intelligence\" OR \"big data\" OR \"text analysis\" OR \"portfolio optimization\")",
+  "page_limit": 35,
+  "window": "2000–2026",
+  "articles": [
+    {
+      "title": "Seeking Alpha? <i>It’s a Bad Guideline for Portfolio Optimization</i>",
+      "doi": "10.3905/jpm.2016.42.5.107",
+      "url": "https://doi.org/10.3905/jpm.2016.42.5.107",
+      "year": 2016,
+      "matched_terms": [
+        "alpha",
+        "portfolio optimization"
+      ],
+      "container": "The Journal of Portfolio Management"
+    },
+    {
+      "title": "Fund of Funds, Portable Alpha, and Portfolio Optimization",
+      "doi": "10.3905/jpm.2009.35.3.079",
+      "url": "https://doi.org/10.3905/jpm.2009.35.3.079",
+      "year": 2009,
+      "matched_terms": [
+        "alpha",
+        "portfolio optimization"
+      ],
+      "container": "The Journal of Portfolio Management"
+    }
+  ],
+  "url": "https://api.crossref.org/journals/0095-4918/works?filter=from-pub-date%3A2000-01-01%2Cuntil-pub-date%3A2026-11-22%2Ctype%3Ajournal-article&rows=35&select=DOI%2Ctitle%2Cauthor%2Cpublished%2Ccontainer-title%2Cabstract%2CURL%2CISSN%2Ctype&query.bibliographic=machine+learning+alpha+portfolio+management",
+  "http": 200,
+  "index_total": 2287,
+  "examined": 35,
+  "returned": 2,
+  "checked_at": "2026-11-22T16:53:50+0100",
+  "search_id": "2a76806d60aab4c9"
+}

@@ -155,3 +155,18 @@ vite.config.ts.timestamp-*
 .nx/cache
 .nx/workspace-data
 .nx/migrate-runs
+
+# Local paper PDFs (including mixed-case extensions)
+*.[pP][dD][fF]
+
+# Python environment and bytecode
+.venv/
+__pycache__/
+*.py[cod]
+
+# Generated search index and local API caches
+/web/data/index.db
+/web/data/index.db-*
+/web/data/crossref_abstract_cache/
+/web/data/openalex_abstract_cache/
+/crossref_esg_behavior_ml_cache/

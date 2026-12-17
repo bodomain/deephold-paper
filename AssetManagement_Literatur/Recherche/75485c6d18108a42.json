@@ -1,0 +1,138 @@
+{
+  "journal": "Quantitative Finance",
+  "provider": "taylor",
+  "clusters": "A AND D",
+  "query": "(\"alpha\" OR \"excess return\" OR \"abnormal return\" OR \"risk-adjusted return\" OR \"performance evaluation\" OR \"performance attribution\" OR \"performance persistence\" OR \"benchmark\" OR \"tracking error\" OR \"information ratio\" OR \"Sharpe ratio\") AND (\"hedge fund\" OR \"bond fund\" OR \"fixed income\" OR \"equity fund\" OR \"alternative investments\" OR \"multi-asset\" OR \"ESG\" OR \"sustainable investing\" OR \"quantitative active\" OR \"smart beta\")",
+  "window": "All years searched; selection focus 2000-2026",
+  "page_limit": 20,
+  "articles": [
+    {
+      "context": "The role of derivatives in hedge fund activismFull AccessJie (Michael) Guo, Jianhua Gang, Nan Hu & Vinay UthamQuantitative Finance, Volume 18, 2018 - Issue 9Research Article | Published online: 23 Apr 2018 | Views: 1182 | Citations: 2AbstractFull Text",
+      "doi": "10.1080/14697688.2018.1444490",
+      "title": "The role of derivatives in hedge fund activism",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/full/10.1080/14697688.2018.1444490"
+    },
+    {
+      "context": "Optimal hedge fund portfolios under liquidation riskFull Access R. Gibson Brandon & S. Gyger Quantitative Finance, Volume 11, 2011 - Issue 1Research Article | Published online: 16 Dec 2010 | Views: 381 | Citations: 2AbstractFull Text",
+      "doi": "10.1080/14697688.2010.506883",
+      "title": "Optimal hedge fund portfolios under liquidation risk",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/full/10.1080/14697688.2010.506883"
+    },
+    {
+      "context": "A stochastic-difference-equation model for hedge-fund returnsFull Access Emanuel Derman , Kun Soo Park & Ward Whitt Quantitative Finance, Volume 10, 2010 - Issue 7Research Article | Published online: 20 Jan 2010 | Views: 284 | Citations: 3AbstractFull Text",
+      "doi": "10.1080/14697680903200739",
+      "title": "A stochastic-difference-equation model for hedge-fund returns",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/full/10.1080/14697680903200739"
+    },
+    {
+      "context": "Generating a target payoff distribution with the cheapest dynamic portfolio: an application to hedge fund replicationFull Access Akihiko Takahashi & Kyo Yamamoto Quantitative Finance, Volume 13, 2013 - Issue 10Research Article | Published online: 26 Jun 2013 | Views: 292 | Citations: 7AbstractFull Text",
+      "doi": "10.1080/14697688.2013.779014",
+      "title": "Generating a target payoff distribution with the cheapest dynamic portfolio: an application to hedge fund replication",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/full/10.1080/14697688.2013.779014"
+    },
+    {
+      "context": "Monitoring systemic risk in the hedge fund sectorFull AccessFrank Hespeler & Giuseppe LoiaconoQuantitative Finance, Volume 17, 2017 - Issue 12Research Article | Published online: 14 Sep 2017 | Views: 605 | Citations: 6AbstractFull Text",
+      "doi": "10.1080/14697688.2017.1357969",
+      "title": "Monitoring systemic risk in the hedge fund sector",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/full/10.1080/14697688.2017.1357969"
+    },
+    {
+      "context": "Optimal portfolio allocations with tracking error volatility and stochastic hedging constraintsFull Access Isabelle Bajeux-Besnainou , Roland Portait & Guillaume Tergny Quantitative Finance, Volume 13, 2013 - Issue 10Research Article | Published online: 16 Aug 2011 | Views: 537 | Citations: 5AbstractFull Text",
+      "doi": "10.1080/14697688.2011.589401",
+      "title": "Optimal portfolio allocations with tracking error volatility and stochastic hedging constraints",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/full/10.1080/14697688.2011.589401"
+    },
+    {
+      "context": "Pricing equity and debt tranches of collateralized funds of hedge fund obligations: An approach based on stochastic time change and Esscher-transformed martingale measureFull AccessGian Luca Tassinari & Corrado CorradiQuantitative Finance, Volume 13, 2013 - Issue 12Research Article | Published online: 18 Mar 2013 | Views: 188 | Citations: 5AbstractFull Text",
+      "doi": "10.1080/14697688.2012.749574",
+      "title": "Pricing equity and debt tranches of collateralized funds of hedge fund obligations: An approach based on stochastic time change and Esscher-transformed martingale measure",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/full/10.1080/14697688.2012.749574"
+    },
+    {
+      "context": "Measuring risk-adjusted returns in alternative investmentsFull Access Hilary Till Quantitative Finance, Volume 2, 2002 - Issue 4Published online: 19 Aug 2006 | Views: 126 | Citations: 5Full Text",
+      "doi": "10.1088/1469-7688/2/4/603",
+      "title": "Measuring risk-adjusted returns in alternative investments",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/abs/10.1088/1469-7688/2/4/603"
+    },
+    {
+      "context": "Multi-asset spread option pricing and hedgingFull Access Minqiang Li , Jieyun Zhou & Shi-Jie Deng Quantitative Finance, Volume 10, 2010 - Issue 3Research Article | Published online: 29 Apr 2009 | Views: 777 | Citations: 36AbstractFull Text",
+      "doi": "10.1080/14697680802626323",
+      "title": "Multi-asset spread option pricing and hedging",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/full/10.1080/14697680802626323"
+    },
+    {
+      "context": "Multi-asset minority gamesFull Access G. Bianconi , A. De Martino , F. F. Ferreira & M. Marsili Quantitative Finance, Volume 8, 2008 - Issue 3Research Article | Published online: 28 Mar 2008 | Views: 187 | Citations: 16Full Text",
+      "doi": "10.1080/14697680701253039",
+      "title": "Multi-asset minority games",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/full/10.1080/14697680701253039"
+    },
+    {
+      "context": "Sparse index clones via the sorted ℓ1-NormFull AccessPhilipp J. Kremer, Damian Brzyski, Małgorzata Bogdan & Sandra PaterliniQuantitative Finance, Volume 22, 2022 - Issue 2Research Article | Published online: 15 Sep 2021 | Views: 784 | Citations: 17AbstractFull Text",
+      "doi": "10.1080/14697688.2021.1962539",
+      "title": "Sparse index clones via the sorted ℓ1-Norm",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/full/10.1080/14697688.2021.1962539"
+    },
+    {
+      "context": "A multi-dimensional local average lattice method for multi-asset modelsFull Access Kyoung-Sook Moon & Hongjoong Kim Quantitative Finance, Volume 13, 2013 - Issue 6Research Article | Published online: 15 Feb 2013 | Views: 245 | Citations: 4AbstractFull Text",
+      "doi": "10.1080/14697688.2012.744086",
+      "title": "A multi-dimensional local average lattice method for multi-asset models",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/full/10.1080/14697688.2012.744086"
+    },
+    {
+      "context": "A mean/variance approach to long-term fixed-income portfolio allocation Full Access Gilles Zumbach Quantitative Finance, Volume 13, 2013 - Issue 9Research Article | Published online: 26 Jun 2013 | Views: 374 | Citations: 2AbstractFull Text",
+      "doi": "10.1080/14697688.2013.766759",
+      "title": "A mean/variance approach to long-term fixed-income portfolio allocation",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/full/10.1080/14697688.2013.766759"
+    },
+    {
+      "context": "A practical guide to robust portfolio optimizationFull AccessC. Yin, R. Perchet & F. SoupéQuantitative Finance, Volume 21, 2021 - Issue 6Research Article | Published online: 03 Feb 2021 | Views: 2880 | Citations: 31AbstractFull Text",
+      "doi": "10.1080/14697688.2020.1849780",
+      "title": "A practical guide to robust portfolio optimization",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/full/10.1080/14697688.2020.1849780"
+    },
+    {
+      "context": "A comprehensive structural model for defaultable fixed-income bondsFull Access Rossella Agliardi Quantitative Finance, Volume 11, 2011 - Issue 5Research Article | Published online: 10 Feb 2010 | Views: 370 | Citations: 14AbstractFull Text",
+      "doi": "10.1080/14697680903222451",
+      "title": "A comprehensive structural model for defaultable fixed-income bonds",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/full/10.1080/14697680903222451"
+    },
+    {
+      "context": "Performance evaluation of balanced pension plansFull Access Laura Andreu & Laurens Swinkels Quantitative Finance, Volume 12, 2012 - Issue 5Research Article | Published online: 29 Sep 2010 | Views: 226 | Citations: 2AbstractFull Text",
+      "doi": "10.1080/14697681003762289",
+      "title": "Performance evaluation of balanced pension plans",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/full/10.1080/14697681003762289"
+    },
+    {
+      "context": "Maximizing an equity portfolio excess growth rate: a new form of smart beta strategy?Full AccessJean-Michel Maeso & Lionel MartelliniQuantitative Finance, Volume 20, 2020 - Issue 7Research Article | Published online: 07 Apr 2020 | Views: 482 | Citations: 2AbstractFull Text",
+      "doi": "10.1080/14697688.2020.1729398",
+      "title": "Maximizing an equity portfolio excess growth rate: a new form of smart beta strategy?",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/full/10.1080/14697688.2020.1729398"
+    },
+    {
+      "context": "FuNVol: multi-asset implied volatility market simulator using functional principal components and neural SDEsFull AccessVedant Choudhary, Sebastian Jaimungal & Maxime BergeronQuantitative Finance, Volume 24, 2024 - Issue 8Research Article | Published online: 26 Sep 2024 | Views: 391 | Citations: 4AbstractFull Text",
+      "doi": "10.1080/14697688.2024.2396977",
+      "title": "FuNVol: multi-asset implied volatility market simulator using functional principal components and neural SDEs",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/full/10.1080/14697688.2024.2396977"
+    },
+    {
+      "context": "Introduction to Risk Parity and BudgetingFull AccessBernd SchererQuantitative Finance, Volume 14, 2014 - Issue 5Book Review | Published online: 25 Feb 2014 | Views: 1240 | Citations: 2Full Text",
+      "doi": "10.1080/14697688.2013.870668",
+      "title": "Introduction to Risk Parity and Budgeting",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/full/10.1080/14697688.2013.870668"
+    },
+    {
+      "context": "Statistical arbitrage in the US equities marketFull Access Marco Avellaneda & Jeong-Hyun Lee Quantitative Finance, Volume 10, 2010 - Issue 7Research Article | Published online: 04 Jan 2010 | Views: 7693 | Citations: 259AbstractFull Text",
+      "doi": "10.1080/14697680903124632",
+      "title": "Statistical arbitrage in the US equities market",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/full/10.1080/14697680903124632"
+    }
+  ],
+  "http": 200,
+  "text_excerpt": "Journals Close Journals Menu Browse all journals Browse all journals A-Z Open access journals Open Select (hybrid) journals Browse all books Explore Taylor & Francis eBooks Publish Find a journal Search calls for papers Journal Suggester Open access publishing Find guidance on Author Services Browse by subject Area Studies Arts Behavioral Sciences Bioscience Built Environment Communication Studies Computer Science Earth Sciences Economics, Finance, Business & Industry Education Engineering & Technology Environment & Agriculture Environment and Sustainability Food Science & Technology Geography Global Development Health and Social Care Humanities Information Science Language & Literature Law Mathematics & Statistics Medicine, Dentistry, Nursing & Allied Health Museum and Heritage Studies Physical Sciences Politics & International Relations Social Sciences Sports and Leisure Tourism, Hospitality and Events Urban Studies Search Close Search Menu Publish Why publish with us? Find a journal Search calls for papers Journal Suggester Step-by-step guide Open access publishing We're here to help Find guidance on Author Services Access provided by FernUniversitaet Login | Register Log in or Register Login Register Cart Add to Cart Search, Browse, or PublishClose Menu Search Close search Journals Browse by subject Social Sciences & Humanities Area Studies Arts Communication Studies Economics, Finance, Business & Industry Education Geography Humanities Language & Literature Law Museum an",
+  "title": "Search results | Taylor & Francis Online",
+  "total": "345",
+  "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/action/doSearch?AllField=%28%22alpha%22+OR+%22excess+return%22+OR+%22abnormal+return%22+OR+%22risk-adjusted+return%22+OR+%22performance+evaluation%22+OR+%22performance+attribution%22+OR+%22performance+persistence%22+OR+%22benchmark%22+OR+%22tracking+error%22+OR+%22information+ratio%22+OR+%22Sharpe+ratio%22%29+AND+%28%22hedge+fund%22+OR+%22bond+fund%22+OR+%22fixed+income%22+OR+%22equity+fund%22+OR+%22alternative+investments%22+OR+%22multi-asset%22+OR+%22ESG%22+OR+%22sustainable+investing%22+OR+%22quantitative+active%22+OR+%22smart+beta%22%29&SeriesKey=rquf20&pageSize=20",
+  "returned": 20,
+  "checked_at": "2026-11-22T11:41:57+0100",
+  "search_id": "75485c6d18108a42"
+}

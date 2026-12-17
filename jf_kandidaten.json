@@ -1,0 +1,297 @@
+[
+  {
+    "nr": 1,
+    "title": "Luck versus Skill in the Cross-Section of Mutual Fund Returns",
+    "authors": [
+      "Eugene F. Fama",
+      "Kenneth R. French"
+    ],
+    "year": 2010,
+    "volume": "65",
+    "issue": "5",
+    "pages": "1915-1947",
+    "doi": "10.1111/j.1540-6261.2010.01598.x",
+    "filename": "2010_Fama_Luck_versus_Skill.pdf",
+    "themes": [
+      "Alpha/Excess Return",
+      "Skill/Timing"
+    ],
+    "primary_cluster": "Alpha/Excess Return",
+    "abstract": "Die Studie trennt bei aktiv verwalteten US-Aktienfonds Zufall von dauerhaftem Alpha mithilfe von Bootstrap-Simulationen. Nach Kosten finden sich nur wenige Fonds mit ausreichend hoher erwarteter Überrendite; vor den in der Kostenquote ausgewiesenen Gebühren zeigen sich sowohl überlegene als auch unterlegene Fonds an den Rändern der Verteilung.",
+    "selection_reason": "Zentrale direkte Untersuchung der Frage, ob aktives Management nach Kosten Alpha erzeugt.",
+    "journal": "The Journal of Finance",
+    "doi_url": "https://doi.org/10.1111/j.1540-6261.2010.01598.x",
+    "source_url": "https://onlinelibrary.wiley.com/doi/10.1111/j.1540-6261.2010.01598.x",
+    "publisher_pdf_url": "https://onlinelibrary.wiley.com/doi/pdf/10.1111/j.1540-6261.2010.01598.x",
+    "verified_metadata": true,
+    "abstract_language": "de",
+    "abstract_type": "Eigene Paraphrase des Abstracts der veröffentlichten Fassung",
+    "download_status": "Erfolg"
+  },
+  {
+    "nr": 2,
+    "title": "Can Mutual Fund “Stars” Really Pick Stocks? New Evidence from a Bootstrap Analysis",
+    "authors": [
+      "Robert Kosowski",
+      "Allan Timmermann",
+      "Russ Wermers",
+      "Hal White"
+    ],
+    "year": 2006,
+    "volume": "61",
+    "issue": "6",
+    "pages": "2551-2595",
+    "doi": "10.1111/j.1540-6261.2006.01015.x",
+    "filename": "2006_Kosowski_Mutual_Fund_Stars.pdf",
+    "themes": [
+      "Alpha/Excess Return",
+      "Skill/Timing"
+    ],
+    "primary_cluster": "Skill/Timing",
+    "abstract": "Ein Bootstrap-Verfahren untersucht die Performance US-amerikanischer Aktienfonds von 1975 bis 2002 und berücksichtigt heterogene Risiken sowie nicht normal verteilte Alpha-Schätzungen. Die Autoren finden eine beachtliche Minderheit von Managern, deren Aktienauswahl die Kosten mehr als ausgleicht und deren überlegene Alphas fortbestehen.",
+    "selection_reason": "Direkter empirischer Gegenpol zu Fama/French und Ausgangspunkt der Skill-versus-Luck-Debatte.",
+    "journal": "The Journal of Finance",
+    "doi_url": "https://doi.org/10.1111/j.1540-6261.2006.01015.x",
+    "source_url": "https://onlinelibrary.wiley.com/doi/10.1111/j.1540-6261.2006.01015.x",
+    "publisher_pdf_url": "https://onlinelibrary.wiley.com/doi/pdf/10.1111/j.1540-6261.2006.01015.x",
+    "verified_metadata": true,
+    "abstract_language": "de",
+    "abstract_type": "Eigene Paraphrase des Abstracts der veröffentlichten Fassung",
+    "download_status": "Erfolg"
+  },
+  {
+    "nr": 3,
+    "title": "False Discoveries in Mutual Fund Performance: Measuring Luck in Estimated Alphas",
+    "authors": [
+      "Laurent Barras",
+      "Olivier Scaillet",
+      "Russ Wermers"
+    ],
+    "year": 2010,
+    "volume": "65",
+    "issue": "1",
+    "pages": "179-216",
+    "doi": "10.1111/j.1540-6261.2009.01527.x",
+    "filename": "2010_Barras_False_Discoveries.pdf",
+    "themes": [
+      "Alpha/Excess Return",
+      "Performance Evaluation"
+    ],
+    "primary_cluster": "Performance Evaluation",
+    "abstract": "Die Autoren korrigieren signifikante Alpha-Schätzungen um zufällige Entdeckungen und unterscheiden Fonds mit negativem, keinem und positivem tatsächlichem Alpha. Etwa drei Viertel der untersuchten Fonds weisen nach Kosten kein Alpha auf; der Anteil fähiger Fonds fällt bis 2006 auf nahezu null. Die Korrektur verbessert zugleich die Identifikation seltener Fonds mit anhaltender Performance.",
+    "selection_reason": "Unverzichtbar für die Bewertung vieler gleichzeitig getesteter Fonds und die Vermeidung falscher Skill-Zuschreibungen.",
+    "journal": "The Journal of Finance",
+    "doi_url": "https://doi.org/10.1111/j.1540-6261.2009.01527.x",
+    "source_url": "https://onlinelibrary.wiley.com/doi/10.1111/j.1540-6261.2009.01527.x",
+    "publisher_pdf_url": "https://onlinelibrary.wiley.com/doi/pdf/10.1111/j.1540-6261.2009.01527.x",
+    "verified_metadata": true,
+    "abstract_language": "de",
+    "abstract_type": "Eigene Paraphrase des Abstracts der veröffentlichten Fassung",
+    "download_status": "Erfolg"
+  },
+  {
+    "nr": 4,
+    "title": "Luck versus Skill in the Cross Section of Mutual Fund Returns: Reexamining the Evidence",
+    "authors": [
+      "Campbell R. Harvey",
+      "Yan Liu"
+    ],
+    "year": 2022,
+    "volume": "77",
+    "issue": "3",
+    "pages": "1921-1966",
+    "doi": "10.1111/jofi.13123",
+    "filename": "2022_Harvey_Luck_versus_Skill_Reexamining.pdf",
+    "themes": [
+      "Performance Evaluation",
+      "Alpha/Excess Return"
+    ],
+    "primary_cluster": "Performance Evaluation",
+    "abstract": "Die Studie erklärt, warum die Bootstrap-Analysen von Kosowski et al. und Fama/French zu unterschiedlichen Ergebnissen kommen. In Simulationen verwirft das erste Verfahren die Nullhypothese fehlenden Alphas zu häufig, während das zweite wegen unzureichender Stichprobenziehung tatsächliche Überrenditen übersehen kann. Angepasste Verfahren verbessern die statistischen Eigenschaften der Performance-Tests.",
+    "selection_reason": "Aktuelle methodische Neubewertung zweier Kernergebnisse der Auswahl; verhindert eine einseitige Interpretation älterer Studien.",
+    "access_hint": "Wiley kennzeichnet den Artikel als Open Access; Download muss vom Hauptagenten separat verifiziert werden.",
+    "journal": "The Journal of Finance",
+    "doi_url": "https://doi.org/10.1111/jofi.13123",
+    "source_url": "https://onlinelibrary.wiley.com/doi/10.1111/jofi.13123",
+    "publisher_pdf_url": "https://onlinelibrary.wiley.com/doi/pdf/10.1111/jofi.13123",
+    "verified_metadata": true,
+    "abstract_language": "de",
+    "abstract_type": "Eigene Paraphrase des Abstracts der veröffentlichten Fassung",
+    "download_status": "Erfolg"
+  },
+  {
+    "nr": 5,
+    "title": "Time-Varying Fund Manager Skill",
+    "authors": [
+      "Marcin Kacperczyk",
+      "Stijn van Nieuwerburgh",
+      "Laura Veldkamp"
+    ],
+    "year": 2014,
+    "volume": "69",
+    "issue": "4",
+    "pages": "1455-1484",
+    "doi": "10.1111/jofi.12084",
+    "filename": "2014_Kacperczyk_Time_Varying_Skill.pdf",
+    "themes": [
+      "Skill/Timing",
+      "Alpha/Excess Return"
+    ],
+    "primary_cluster": "Skill/Timing",
+    "abstract": "Die Arbeit zeigt, dass dieselben fähigen Fondsmanager in Aufschwüngen vor allem durch Aktienauswahl und in Rezessionen durch Markttiming überzeugen. Ein konjunkturabhängiges Fähigkeitsmaß gewichtet diese beiden Leistungen entsprechend und sagt zukünftige Fondsperformance besser voraus als isolierte Picking- oder Timing-Maße.",
+    "selection_reason": "Erweitert konstante Skill-Messungen um den Konjunkturzustand und verbindet Timing, Picking und Prognosekraft.",
+    "journal": "The Journal of Finance",
+    "doi_url": "https://doi.org/10.1111/jofi.12084",
+    "source_url": "https://onlinelibrary.wiley.com/doi/10.1111/jofi.12084",
+    "publisher_pdf_url": "https://onlinelibrary.wiley.com/doi/pdf/10.1111/jofi.12084",
+    "verified_metadata": true,
+    "abstract_language": "de",
+    "abstract_type": "Eigene Paraphrase des Abstracts der veröffentlichten Fassung",
+    "download_status": "Erfolg"
+  },
+  {
+    "nr": 6,
+    "title": "Mutual Fund Performance: An Empirical Decomposition into Stock-Picking Talent, Style, Transactions Costs, and Expenses",
+    "authors": [
+      "Russ Wermers"
+    ],
+    "year": 2000,
+    "volume": "55",
+    "issue": "4",
+    "pages": "1655-1695",
+    "doi": "10.1111/0022-1082.00263",
+    "filename": "2000_Wermers_Performance_Decomposition.pdf",
+    "themes": [
+      "Performance Evaluation",
+      "Alpha/Excess Return"
+    ],
+    "primary_cluster": "Performance Evaluation",
+    "abstract": "Die Studie zerlegt Fondsperformance anhand von Renditen und Portfoliobeständen in Aktienauswahl, Stil und Kostenkomponenten. Die gehaltenen Aktien schlagen den Markt im Mittel um 1,3 Prozentpunkte jährlich, während die Nettorendite der Fonds etwa einen Prozentpunkt zurückliegt. Nichtaktienbestände, Gebühren und Transaktionskosten erklären die Differenz.",
+    "selection_reason": "Grundlegende empirische Attribution des Werts aktiven Managements und der Lücke zwischen Brutto- und Anlegerperformance.",
+    "journal": "The Journal of Finance",
+    "doi_url": "https://doi.org/10.1111/0022-1082.00263",
+    "source_url": "https://onlinelibrary.wiley.com/doi/10.1111/0022-1082.00263",
+    "publisher_pdf_url": "https://onlinelibrary.wiley.com/doi/pdf/10.1111/0022-1082.00263",
+    "verified_metadata": true,
+    "abstract_language": "de",
+    "abstract_type": "Eigene Paraphrase des Abstracts der veröffentlichten Fassung",
+    "download_status": "Erfolg"
+  },
+  {
+    "nr": 7,
+    "title": "Judging Fund Managers by the Company They Keep",
+    "authors": [
+      "Randolph B. Cohen",
+      "Joshua D. Coval",
+      "Ľuboš Pástor"
+    ],
+    "year": 2005,
+    "volume": "60",
+    "issue": "3",
+    "pages": "1057-1096",
+    "doi": "10.1111/j.1540-6261.2005.00756.x",
+    "filename": "2005_Cohen_Judging_Fund_Managers.pdf",
+    "themes": [
+      "Performance Evaluation",
+      "Skill/Timing"
+    ],
+    "primary_cluster": "Performance Evaluation",
+    "abstract": "Die Autoren bewerten Manager anhand der Ähnlichkeit ihrer Anlageentscheidungen mit denen bereits erfolgreicher Manager. Das Verfahren verbindet historische Renditen und Bestände vieler Fonds und eignet sich zur Rangfolge von Managern. In US-Aktienfonds enthält es zusätzliche Informationen über zukünftige Renditen gegenüber herkömmlichen Performance-Maßen.",
+    "selection_reason": "Substanzieller alternativer Ansatz zur Identifikation von Skill anhand tatsächlicher Anlageentscheidungen.",
+    "journal": "The Journal of Finance",
+    "doi_url": "https://doi.org/10.1111/j.1540-6261.2005.00756.x",
+    "source_url": "https://onlinelibrary.wiley.com/doi/10.1111/j.1540-6261.2005.00756.x",
+    "publisher_pdf_url": "https://onlinelibrary.wiley.com/doi/pdf/10.1111/j.1540-6261.2005.00756.x",
+    "verified_metadata": true,
+    "abstract_language": "de",
+    "abstract_type": "Eigene Paraphrase des Abstracts der veröffentlichten Fassung",
+    "download_status": "Erfolg"
+  },
+  {
+    "nr": 8,
+    "title": "On the Industry Concentration of Actively Managed Equity Mutual Funds",
+    "authors": [
+      "Marcin Kacperczyk",
+      "Clemens Sialm",
+      "Lu Zheng"
+    ],
+    "year": 2005,
+    "volume": "60",
+    "issue": "4",
+    "pages": "1983-2011",
+    "doi": "10.1111/j.1540-6261.2005.00785.x",
+    "filename": "2005_Kacperczyk_Industry_Concentration.pdf",
+    "themes": [
+      "Skill/Timing",
+      "Alpha/Excess Return"
+    ],
+    "primary_cluster": "Skill/Timing",
+    "abstract": "Die Studie untersucht den Zusammenhang zwischen Branchenkonzentration und Performance aktiv verwalteter US-Fonds von 1984 bis 1999. Stärker konzentrierte Fonds schneiden im Mittel auch nach Kontrolle von Risiko und Anlagestil besser ab. Die Ergebnisse sind mit Informationsvorteilen und höherer Anlagefähigkeit spezialisierter Manager vereinbar.",
+    "selection_reason": "Verknüpft aktive Portfoliopositionierung unmittelbar mit risikobereinigter Performance und möglichem Informationsvorsprung.",
+    "journal": "The Journal of Finance",
+    "doi_url": "https://doi.org/10.1111/j.1540-6261.2005.00785.x",
+    "source_url": "https://onlinelibrary.wiley.com/doi/10.1111/j.1540-6261.2005.00785.x",
+    "publisher_pdf_url": "https://onlinelibrary.wiley.com/doi/pdf/10.1111/j.1540-6261.2005.00785.x",
+    "verified_metadata": true,
+    "abstract_language": "de",
+    "abstract_type": "Eigene Paraphrase des Abstracts der veröffentlichten Fassung",
+    "download_status": "Erfolg"
+  },
+  {
+    "nr": 9,
+    "title": "On the Timing Ability of Mutual Fund Managers",
+    "authors": [
+      "Nicolas P. B. Bollen",
+      "Jeffrey A. Busse"
+    ],
+    "year": 2001,
+    "volume": "56",
+    "issue": "3",
+    "pages": "1075-1094",
+    "doi": "10.1111/0022-1082.00356",
+    "filename": "2001_Bollen_Timing_Ability.pdf",
+    "themes": [
+      "Skill/Timing",
+      "Performance Evaluation"
+    ],
+    "primary_cluster": "Skill/Timing",
+    "abstract": "Tests mit täglichen Fondsrenditen finden häufiger Hinweise auf Markttiming-Fähigkeit als Tests mit Monatsdaten und besitzen höhere Teststärke. Vergleiche mit synthetischen Fonds sollen Scheinergebnisse begrenzen. Die Befunde legen nahe, dass ältere Analysen die Timing-Fähigkeit aktiver Fondsmanager unterschätzt haben könnten.",
+    "selection_reason": "Direkte Timing-Untersuchung mit klarer methodischer Konsequenz für die Frequenz von Performancedaten.",
+    "journal": "The Journal of Finance",
+    "doi_url": "https://doi.org/10.1111/0022-1082.00356",
+    "source_url": "https://onlinelibrary.wiley.com/doi/10.1111/0022-1082.00356",
+    "publisher_pdf_url": "https://onlinelibrary.wiley.com/doi/pdf/10.1111/0022-1082.00356",
+    "verified_metadata": true,
+    "abstract_language": "de",
+    "abstract_type": "Eigene Paraphrase des Abstracts der veröffentlichten Fassung",
+    "download_status": "Erfolg"
+  },
+  {
+    "nr": 10,
+    "title": "On Persistence in Mutual Fund Performance",
+    "authors": [
+      "Mark M. Carhart"
+    ],
+    "year": 1997,
+    "volume": "52",
+    "issue": "1",
+    "pages": "57-82",
+    "doi": "10.1111/j.1540-6261.1997.tb03808.x",
+    "filename": "1997_Carhart_Performance_Persistence.pdf",
+    "themes": [
+      "Performance Evaluation",
+      "Alpha/Excess Return"
+    ],
+    "primary_cluster": "Performance Evaluation",
+    "abstract": "In einer Stichprobe ohne Survivorship Bias erklären gemeinsame Renditefaktoren und Fondskosten fast die gesamte Persistenz der durchschnittlichen und risikobereinigten Aktienfondsrenditen. Kurzfristige Gewinnerpersistenz hängt wesentlich mit Aktienmomentum zusammen; unerklärte Persistenz konzentriert sich auf besonders schlechte Fonds. Die Untersuchung liefert wenig Unterstützung für überlegene Aktienauswahlfähigkeiten.",
+    "selection_reason": "Einzige Ausnahme vor 2000: foundational für Vier-Faktoren-Alpha, Momentumkontrolle und die Interpretation von Performance-Persistenz.",
+    "journal": "The Journal of Finance",
+    "doi_url": "https://doi.org/10.1111/j.1540-6261.1997.tb03808.x",
+    "source_url": "https://onlinelibrary.wiley.com/doi/10.1111/j.1540-6261.1997.tb03808.x",
+    "publisher_pdf_url": "https://onlinelibrary.wiley.com/doi/pdf/10.1111/j.1540-6261.1997.tb03808.x",
+    "verified_metadata": true,
+    "abstract_language": "de",
+    "abstract_type": "Eigene Paraphrase des Abstracts der veröffentlichten Fassung",
+    "download_status": "Erfolg"
+  }
+]

@@ -1,0 +1,31 @@
+{
+  "doi": "10.1093/rfs/hhv044",
+  "rank": 57,
+  "status": "Erfolg",
+  "path": "15_ESG_ActiveOwnership/2015_Dimson_Active_Ownership.pdf",
+  "route": "Repositorium",
+  "version": "Working Paper",
+  "attempts": [
+    {
+      "url": "https://doi.org/10.1093/rfs/hhv044",
+      "outcome": "Öffentlicher Hinweis ohne bestätigte offene Verlagslizenz"
+    },
+    {
+      "url": "https://doi.org/10.2139/ssrn.2154724",
+      "outcome": "HTTP 403"
+    },
+    {
+      "url": "https://www.ecgi.global/sites/default/files/Read%20the%20paper%20by%C2%A0Elroy%20Dimson%20%28U.%20Cambridge%29%2C%20O%C4%9Fuzhan%20Karaka%C5%9F%20%28U.%20Cambridge%29%2C%20Xi%20Li%20%28LSE%29.pdf",
+      "discovery_source": "Repositorium ECGI",
+      "outcome": "PDF geprüft"
+    }
+  ],
+  "next_step": "",
+  "resolver": "https://doi.org/10.1093/rfs/hhv044",
+  "oa_index": "Geprüft",
+  "reason": "",
+  "url": "https://www.ecgi.global/sites/default/files/Read%20the%20paper%20by%C2%A0Elroy%20Dimson%20%28U.%20Cambridge%29%2C%20O%C4%9Fuzhan%20Karaka%C5%9F%20%28U.%20Cambridge%29%2C%20Xi%20Li%20%28LSE%29.pdf",
+  "pages": 73,
+  "sha256": "cbb17f50df9a8a5b905d068e365ad6d03553a96d572fe7cd761536ad7b4c88ef",
+  "followup_pdf": true
+}

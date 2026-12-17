@@ -1,0 +1,28 @@
+{
+  "doi": "10.1016/j.jfineco.2010.05.001",
+  "rank": 76,
+  "status": "Erfolg",
+  "path": "14_HedgeFunds_PrivateEquity_Alternative/2010_Sadka_Liquidity_risk_and_the_cross_section_of_hedge.pdf",
+  "route": "Repositorium",
+  "version": "Working Paper",
+  "attempts": [
+    {
+      "url": "https://doi.org/10.2139/ssrn.1982112",
+      "outcome": "HTTP 403"
+    },
+    {
+      "url": "https://archive.fdic.gov/view/fdic/11978/fdic_11978_DS1.pdf",
+      "discovery_source": "Repositorium FDIC",
+      "outcome": "PDF geprüft"
+    }
+  ],
+  "next_step": "",
+  "resolver": "https://doi.org/10.1016/j.jfineco.2010.05.001",
+  "oa_index": "Geprüft",
+  "reason": "",
+  "url": "https://archive.fdic.gov/view/fdic/11978/fdic_11978_DS1.pdf",
+  "pages": 36,
+  "sha256": "aa4f0f3c9394ea7c65b84ced6ab9987ccb0acd9cc48bae92711169ae78a6ea9a",
+  "followup_pdf": true,
+  "title_index_followup": "Abrufkandidaten: 0"
+}

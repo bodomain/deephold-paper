@@ -1,0 +1,64 @@
+{
+  "journal": "Journal of Financial Research",
+  "provider": "Crossref (Verlagsmetadaten)",
+  "clusters": "C AND D",
+  "query": "(\"mutual fund\" OR \"active management\" OR \"active investing\" OR \"fund performance\" OR \"fund flows\" OR \"flow-performance\" OR \"redemption risk\" OR \"investor behavior\" OR \"institutional investors\" OR \"fund governance\" OR \"managerial incentives\") AND (\"hedge fund\" OR \"bond fund\" OR \"fixed income\" OR \"equity fund\" OR \"alternative investments\" OR \"multi-asset\" OR \"ESG\" OR \"sustainable investing\" OR \"quantitative active\" OR \"smart beta\") [Crossref: kompakte Relevanzabfrage und lokaler Boolescher Filter]",
+  "submitted_query": "ESG sustainable mutual fund",
+  "exact_filter": "(\"mutual fund\" OR \"active management\" OR \"active investing\" OR \"fund performance\" OR \"fund flows\" OR \"flow-performance\" OR \"redemption risk\" OR \"investor behavior\" OR \"institutional investors\" OR \"fund governance\" OR \"managerial incentives\") AND (\"hedge fund\" OR \"bond fund\" OR \"fixed income\" OR \"equity fund\" OR \"alternative investments\" OR \"multi-asset\" OR \"ESG\" OR \"sustainable investing\" OR \"quantitative active\" OR \"smart beta\")",
+  "page_limit": 35,
+  "window": "2000–2026",
+  "articles": [
+    {
+      "title": "INFLUENCES AND TRENDS IN MUTUAL FUND EXPENSE RATIOS",
+      "doi": "10.1111/j.1475-6803.2001.tb00817.x",
+      "url": "https://doi.org/10.1111/j.1475-6803.2001.tb00817.x",
+      "year": 2001,
+      "matched_terms": [
+        "mutual fund",
+        "bond fund"
+      ],
+      "container": "Journal of Financial Research"
+    },
+    {
+      "title": "Active mutual funds and their passive ETF investments",
+      "doi": "10.1111/jfir.12368",
+      "url": "https://doi.org/10.1111/jfir.12368",
+      "year": 2024,
+      "matched_terms": [
+        "mutual fund",
+        "equity fund"
+      ],
+      "container": "Journal of Financial Research"
+    },
+    {
+      "title": "WINDOW DRESSING IN BOND MUTUAL FUNDS",
+      "doi": "10.1111/j.1475-6803.2006.00181.x",
+      "url": "https://doi.org/10.1111/j.1475-6803.2006.00181.x",
+      "year": 2006,
+      "matched_terms": [
+        "mutual fund",
+        "bond fund"
+      ],
+      "container": "Journal of Financial Research"
+    },
+    {
+      "title": "Performance and diversification benefits of IPO‐focused mutual funds",
+      "doi": "10.1111/jfir.12323",
+      "url": "https://doi.org/10.1111/jfir.12323",
+      "year": 2023,
+      "matched_terms": [
+        "mutual fund",
+        "active management",
+        "equity fund"
+      ],
+      "container": "Journal of Financial Research"
+    }
+  ],
+  "url": "https://api.crossref.org/journals/0270-2592/works?filter=from-pub-date%3A2000-01-01%2Cuntil-pub-date%3A2026-11-22%2Ctype%3Ajournal-article&rows=35&select=DOI%2Ctitle%2Cauthor%2Cpublished%2Ccontainer-title%2Cabstract%2CURL%2CISSN%2Ctype&query.bibliographic=ESG+sustainable+mutual+fund",
+  "http": 200,
+  "index_total": 46,
+  "examined": 35,
+  "returned": 4,
+  "checked_at": "2026-11-22T16:54:00+0100",
+  "search_id": "5ac9665ff4a4e53a"
+}

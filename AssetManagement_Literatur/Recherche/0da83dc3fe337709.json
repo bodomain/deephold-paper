@@ -1,0 +1,137 @@
+{
+  "journal": "Financial Review",
+  "provider": "Wiley",
+  "clusters": "A AND D",
+  "query": "(\"alpha\" OR \"excess return\" OR \"abnormal return\" OR \"risk-adjusted return\" OR \"performance evaluation\" OR \"performance attribution\" OR \"performance persistence\" OR \"benchmark\" OR \"tracking error\" OR \"information ratio\" OR \"Sharpe ratio\") AND (\"hedge fund\" OR \"bond fund\" OR \"fixed income\" OR \"equity fund\" OR \"alternative investments\" OR \"multi-asset\" OR \"ESG\" OR \"sustainable investing\" OR \"quantitative active\" OR \"smart beta\")",
+  "window": "All years searched; selection focus 2000-2026",
+  "page_limit": 20,
+  "articles": [
+    {
+      "context": "ORIGINAL ARTICLE Full Access full Capturing hedge fund risk factor exposures: Hedge fund return replication with ETFs Jun Duanmu, Yongjia Li, Alexey Malakhov, Financial ReviewVolume 55, Issue 3First published: 08 December 2019 Abstract",
+      "doi": "10.1111/fire.12221",
+      "title": "Capturing hedge fund risk factor exposures: Hedge fund return replication with ETFs",
+      "url": "https://onlinelibrary-wiley-com.ub-proxy.fernuni-hagen.de/doi/10.1111/fire.12221"
+    },
+    {
+      "context": "ORIGINAL ARTICLE Full Access full Hedge Fund Activism and Debt Maturity Structure Amanjot Singh, Saikat Sovan Deb, Harminder Singh, Financial ReviewVolume 61, Issue 1First published: 26 August 2025 Abstract",
+      "doi": "10.1111/fire.70021",
+      "title": "Hedge Fund Activism and Debt Maturity Structure",
+      "url": "https://onlinelibrary-wiley-com.ub-proxy.fernuni-hagen.de/doi/10.1111/fire.70021"
+    },
+    {
+      "context": "ORIGINAL ARTICLE Full Access full Did they live happily ever after? The fate of restructured firms after hedge fund activism Wonik Choi, Jongha Lim, Financial ReviewVolume 57, Issue 4First published: 31 August 2022 Abstract",
+      "doi": "10.1111/fire.12319",
+      "title": "Did they live happily ever after? The fate of restructured firms after hedge fund activism",
+      "url": "https://onlinelibrary-wiley-com.ub-proxy.fernuni-hagen.de/doi/10.1111/fire.12319"
+    },
+    {
+      "context": "Original Article Full Access full A Time to Scatter Stones, and a Time to Gather Them: The Annual Cycle in Hedge Fund Risk Taking Olga Kolokolova, Achim Mattes, Financial ReviewVolume 53, Issue 4First published: 02 October 2018 Abstract",
+      "doi": "10.1111/fire.12169",
+      "title": "A Time to Scatter Stones, and a Time to Gather Them: The Annual Cycle in Hedge Fund Risk Taking",
+      "url": "https://onlinelibrary-wiley-com.ub-proxy.fernuni-hagen.de/doi/10.1111/fire.12169"
+    },
+    {
+      "context": "PAPER SUBMITTED FOR REVIEW Full Access full Sell-side analyst recommendation revisions and hedge fund trading before and after regulation fair disclosure Mustafa Onur Caglayan, Umut Celiker, Edward R. Lawrence, Financial ReviewVolume 56, Issue 3First published: 02 June 2021 Abstract",
+      "doi": "10.1111/fire.12273",
+      "title": "Sell-side analyst recommendation revisions and hedge fund trading before and after regulation fair disclosure",
+      "url": "https://onlinelibrary-wiley-com.ub-proxy.fernuni-hagen.de/doi/10.1111/fire.12273"
+    },
+    {
+      "context": "Full Access full The Performance Persistence of Closed-End Funds Martina K. Bers, Jeff Madura, Financial ReviewVolume 35, Issue 3First published: 09 March 2005 Abstract",
+      "doi": "10.1111/j.1540-6288.2000.tb01420.x",
+      "title": "The Performance Persistence of Closed-End Funds",
+      "url": "https://onlinelibrary-wiley-com.ub-proxy.fernuni-hagen.de/doi/10.1111/j.1540-6288.2000.tb01420.x"
+    },
+    {
+      "context": "Original Article Full Access full Computerization of the Equity, Foreign Exchange, Derivatives, and Fixed-Income Markets Laura Cardella, Jia Hao, Ivalina Kalcheva, Yung-Yu Ma, Financial ReviewVolume 49, Issue 2First published: 07 April 2014Collections: Computerized and High‐Frequency Trading Abstract",
+      "doi": "10.1111/fire.12033",
+      "title": "Computerization of the Equity, Foreign Exchange, Derivatives, and Fixed-Income Markets",
+      "url": "https://onlinelibrary-wiley-com.ub-proxy.fernuni-hagen.de/doi/10.1111/fire.12033"
+    },
+    {
+      "context": "Original Article Full Access full ETF Premiums and Liquidity Segmentation Louis R. Piccotti, Financial ReviewVolume 53, Issue 1First published: 11 January 2018 Abstract",
+      "doi": "10.1111/fire.12148",
+      "title": "ETF Premiums and Liquidity Segmentation",
+      "url": "https://onlinelibrary-wiley-com.ub-proxy.fernuni-hagen.de/doi/10.1111/fire.12148"
+    },
+    {
+      "context": "Full Access full Active management, fund size, and bond mutual fund returns James Philpot, Douglas Hearth, James N. Rimbey, Craig T. Schulman, Financial ReviewVolume 33, Issue 2First published: 09 March 2005 Abstract",
+      "doi": "10.1111/j.1540-6288.1998.tb01372.x",
+      "title": "Active management, fund size, and bond mutual fund returns",
+      "url": "https://onlinelibrary-wiley-com.ub-proxy.fernuni-hagen.de/doi/10.1111/j.1540-6288.1998.tb01372.x"
+    },
+    {
+      "context": "Full Access full Do Socially Responsible Index Investors Incur an Opportunity Cost? Ben Branch, Li Cai, Financial ReviewVolume 47, Issue 3First published: 06 July 2012 Abstract",
+      "doi": "10.1111/j.1540-6288.2012.00342.x",
+      "title": "Do Socially Responsible Index Investors Incur an Opportunity Cost?",
+      "url": "https://onlinelibrary-wiley-com.ub-proxy.fernuni-hagen.de/doi/10.1111/j.1540-6288.2012.00342.x"
+    },
+    {
+      "context": "Full Access full Emerging Market Bond Funds: A Comprehensive Analysis Sirapat Polwitoon, Oranee Tawatnuntachai, Financial ReviewVolume 43, Issue 1First published: 25 January 2008 Abstract",
+      "doi": "10.1111/j.1540-6288.2007.00186.x",
+      "title": "Emerging Market Bond Funds: A Comprehensive Analysis",
+      "url": "https://onlinelibrary-wiley-com.ub-proxy.fernuni-hagen.de/doi/10.1111/j.1540-6288.2007.00186.x"
+    },
+    {
+      "context": "Original Article Full Access full Performance of Foreign and Global Mutual Funds: The Role of Security Selection, Region-Shifting, and Style-Shifting Abilities Hui-Ju Tsai, Yangru Wu, Financial ReviewVolume 50, Issue 4First published: 23 October 2015 Abstract",
+      "doi": "10.1111/fire.12076",
+      "title": "Performance of Foreign and Global Mutual Funds: The Role of Security Selection, Region-Shifting, and Style-Shifting Abilities",
+      "url": "https://onlinelibrary-wiley-com.ub-proxy.fernuni-hagen.de/doi/10.1111/fire.12076"
+    },
+    {
+      "context": "Full Access full Performance of Enhanced Index and Quantitative Equity Funds Parvez Ahmed, Sudhir Nanda, Financial ReviewVolume 40, Issue 4First published: 11 October 2005 Abstract",
+      "doi": "10.1111/j.1540-6288.2005.00119.x",
+      "title": "Performance of Enhanced Index and Quantitative Equity Funds",
+      "url": "https://onlinelibrary-wiley-com.ub-proxy.fernuni-hagen.de/doi/10.1111/j.1540-6288.2005.00119.x"
+    },
+    {
+      "context": "ORIGINAL ARTICLE Full Access full Corporate pension funds’ search for yield with private equity investment: Its determinants and consequences Youngkyun Park, Hakjoon Song, Financial ReviewVolume 59, Issue 4First published: 10 May 2024 Abstract",
+      "doi": "10.1111/fire.12396",
+      "title": "Corporate pension funds’ search for yield with private equity investment: Its determinants and consequences",
+      "url": "https://onlinelibrary-wiley-com.ub-proxy.fernuni-hagen.de/doi/10.1111/fire.12396"
+    },
+    {
+      "context": "no Macroeconomic Forces and Mutual Fund Betas Larry J. Lockwood, Financial ReviewVolume 31, Issue 4First published: November 1996 Abstract",
+      "doi": "10.1111/j.1540-6288.1996.tb00895.x",
+      "title": "Macroeconomic Forces and Mutual Fund Betas",
+      "url": "https://onlinelibrary-wiley-com.ub-proxy.fernuni-hagen.de/doi/10.1111/j.1540-6288.1996.tb00895.x"
+    },
+    {
+      "context": "Full Access full Orange County Bankruptcy: Financial Contagion in the Municipal Bond and Bank Equity Markets John M. Halstead, Shantaram Hegde, Linda Schmid Klein, Financial ReviewVolume 39, Issue 2First published: 13 April 2004 Abstract",
+      "doi": "10.1111/j.0732-8516.2004.00077.x",
+      "title": "Orange County Bankruptcy: Financial Contagion in the Municipal Bond and Bank Equity Markets",
+      "url": "https://onlinelibrary-wiley-com.ub-proxy.fernuni-hagen.de/doi/10.1111/j.0732-8516.2004.00077.x"
+    },
+    {
+      "context": "Full Access full Corporate Bond Returns and Volatility Nianyun Cai, Xiaoquan Jiang, Financial ReviewVolume 43, Issue 1First published: 25 January 2008 Abstract",
+      "doi": "10.1111/j.1540-6288.2007.00184.x",
+      "title": "Corporate Bond Returns and Volatility",
+      "url": "https://onlinelibrary-wiley-com.ub-proxy.fernuni-hagen.de/doi/10.1111/j.1540-6288.2007.00184.x"
+    },
+    {
+      "context": "ORIGINAL ARTICLE Full Access full Tax incentives and flow-performance sensitivity: Evidence from national and state municipal bond funds Meredith E. Rhodes, Melissa K. Woodley, Financial ReviewVolume 60, Issue 4First published: 14 April 2025 Abstract",
+      "doi": "10.1111/fire.12445",
+      "title": "Tax incentives and flow-performance sensitivity: Evidence from national and state municipal bond funds",
+      "url": "https://onlinelibrary-wiley-com.ub-proxy.fernuni-hagen.de/doi/10.1111/fire.12445"
+    },
+    {
+      "context": "ORIGINAL ARTICLE Open Access oa Do ESG factors influence firm valuations? Evidence from the field Franck Bancel, Dejan Glavas, G. Andrew Karolyi, Financial ReviewVolume 60, Issue 4First published: 09 April 2025 Abstract",
+      "doi": "10.1111/fire.12444",
+      "title": "Do ESG factors influence firm valuations? Evidence from the field",
+      "url": "https://onlinelibrary-wiley-com.ub-proxy.fernuni-hagen.de/doi/10.1111/fire.12444"
+    },
+    {
+      "context": "Full Access full Tax Calendar Effects in the Municipal Bond Market: Tax-Loss Selling and Cherry Picking by Investors and Market Timing by Fund Managers Haiwei Chen, Jim Estes, Thanh Ngo, Financial ReviewVolume 46, Issue 4First published: 05 October 2011 Abstract",
+      "doi": "10.1111/j.1540-6288.2011.00317.x",
+      "title": "Tax Calendar Effects in the Municipal Bond Market: Tax-Loss Selling and Cherry Picking by Investors and Market Timing by Fund Managers",
+      "url": "https://onlinelibrary-wiley-com.ub-proxy.fernuni-hagen.de/doi/10.1111/j.1540-6288.2011.00317.x"
+    }
+  ],
+  "http": 200,
+  "title": "Financial Review",
+  "total": "131",
+  "url": "https://onlinelibrary-wiley-com.ub-proxy.fernuni-hagen.de/action/doSearch?SeriesKey=15406288&AllField=%28%22alpha%22+OR+%22excess+return%22+OR+%22abnormal+return%22+OR+%22risk-adjusted+return%22+OR+%22performance+evaluation%22+OR+%22performance+attribution%22+OR+%22performance+persistence%22+OR+%22benchmark%22+OR+%22tracking+error%22+OR+%22information+ratio%22+OR+%22Sharpe+ratio%22%29+AND+%28%22hedge+fund%22+OR+%22bond+fund%22+OR+%22fixed+income%22+OR+%22equity+fund%22+OR+%22alternative+investments%22+OR+%22multi-asset%22+OR+%22ESG%22+OR+%22sustainable+investing%22+OR+%22quantitative+active%22+OR+%22smart+beta%22%29&pageSize=20",
+  "returned": 20,
+  "checked_at": "2026-11-22T11:40:53+0100",
+  "search_id": "0da83dc3fe337709"
+}

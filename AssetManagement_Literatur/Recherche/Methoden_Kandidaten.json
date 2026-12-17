@@ -1,0 +1,196 @@
+[
+  {
+    "doi": "10.1111/eufm.12531",
+    "title": "Sustainable Portfolio Construction via Machine Learning: ESG, SDG and Sentiment",
+    "authors": [
+      "Xin Feng",
+      "Hans‐Jörg von Mettenheim",
+      "Georgios Sermpinis",
+      "Charalampos Stasinakis"
+    ],
+    "year": 2025,
+    "journal": "European Financial Management",
+    "volume": "31",
+    "issue": "3",
+    "pages": "1148-1169",
+    "primary_cluster": "16_ML_AI_Portfolio",
+    "asset_classes": [
+      "Aktien",
+      "ESG"
+    ],
+    "source_url": "https://doi.org/10.1111/eufm.12531",
+    "metadata_source": "https://api.crossref.org/works/10.1111/eufm.12531",
+    "candidate_only": true
+  },
+  {
+    "doi": "10.1080/0015198x.2024.2350952",
+    "title": "Predicting Corporate Bond Illiquidity via Machine Learning",
+    "authors": [
+      "Axel Cabrol",
+      "Wolfgang Drobetz",
+      "Tizian Otto",
+      "Tatjana Puhan"
+    ],
+    "year": 2024,
+    "journal": "Financial Analysts Journal",
+    "volume": "80",
+    "issue": "3",
+    "pages": "103-127",
+    "primary_cluster": "16_ML_AI_Portfolio",
+    "asset_classes": [
+      "Unternehmensanleihen"
+    ],
+    "source_url": "https://doi.org/10.1080/0015198x.2024.2350952",
+    "metadata_source": "https://api.crossref.org/works/10.1080/0015198x.2024.2350952",
+    "candidate_only": true
+  },
+  {
+    "doi": "10.1080/0015198x.2025.2529143",
+    "title": "The Disappearing Edge: AI, Machine Learning, and the Future of the Discretionary Portfolio Manager",
+    "authors": [
+      "Frank J. Fabozzi",
+      "Andrew Chin",
+      "Igor Yelnik",
+      "Jim Liew"
+    ],
+    "year": 2025,
+    "journal": "Financial Analysts Journal",
+    "volume": "81",
+    "issue": "4",
+    "pages": "43-51",
+    "primary_cluster": "16_ML_AI_Portfolio",
+    "asset_classes": [
+      "Assetklassenübergreifend"
+    ],
+    "source_url": "https://doi.org/10.1080/0015198x.2025.2529143",
+    "metadata_source": "https://api.crossref.org/works/10.1080/0015198x.2025.2529143",
+    "candidate_only": true
+  },
+  {
+    "doi": "10.1080/20430795.2024.2377551",
+    "title": "Combination of ESG scores and prediction-based returns using long short-term memory neural networks to generate responsible portfolios",
+    "authors": [
+      "Xavier Martínez-Barbero",
+      "Roberto Cervelló-Royo",
+      "Jaume Jordán",
+      "Javier Ribal"
+    ],
+    "year": 2024,
+    "journal": "Journal of Sustainable Finance &amp; Investment",
+    "volume": null,
+    "issue": null,
+    "pages": "1-21",
+    "primary_cluster": "16_ML_AI_Portfolio",
+    "asset_classes": [
+      "Aktien",
+      "ESG"
+    ],
+    "source_url": "https://doi.org/10.1080/20430795.2024.2377551",
+    "metadata_source": "https://api.crossref.org/works/10.1080/20430795.2024.2377551",
+    "candidate_only": true
+  },
+  {
+    "doi": "10.1287/mnsc.2020.3696",
+    "title": "A Cross-Sectional Machine Learning Approach for Hedge Fund Return Prediction and Selection",
+    "authors": [
+      "Wenbo Wu",
+      "Jiaqi Chen",
+      "Zhibin (Ben) Yang",
+      "Michael L. Tindall"
+    ],
+    "year": 2021,
+    "journal": "Management Science",
+    "volume": "67",
+    "issue": "7",
+    "pages": "4577-4601",
+    "primary_cluster": "16_ML_AI_Portfolio",
+    "asset_classes": [
+      "Hedgefonds"
+    ],
+    "source_url": "https://doi.org/10.1287/mnsc.2020.3696",
+    "metadata_source": "https://api.crossref.org/works/10.1287/mnsc.2020.3696",
+    "candidate_only": true
+  },
+  {
+    "doi": "10.1287/mnsc.2016.2644",
+    "title": "Machine Learning and Portfolio Optimization",
+    "authors": [
+      "Gah-Yi Ban",
+      "Noureddine El Karoui",
+      "Andrew E. B. Lim"
+    ],
+    "year": 2018,
+    "journal": "Management Science",
+    "volume": "64",
+    "issue": "3",
+    "pages": "1136-1154",
+    "primary_cluster": "16_ML_AI_Portfolio",
+    "asset_classes": [
+      "Aktien"
+    ],
+    "source_url": "https://doi.org/10.1287/mnsc.2016.2644",
+    "metadata_source": "https://api.crossref.org/works/10.1287/mnsc.2016.2644",
+    "candidate_only": true
+  },
+  {
+    "doi": "10.1080/14697688.2024.2357733",
+    "title": "Neural network approach to portfolio optimization with leverage constraints: a case study on high inflation investment",
+    "authors": [
+      "Chendi Ni",
+      "Yuying Li",
+      "Peter Forsyth"
+    ],
+    "year": 2024,
+    "journal": "Quantitative Finance",
+    "volume": "24",
+    "issue": "6",
+    "pages": "753-777",
+    "primary_cluster": "16_ML_AI_Portfolio",
+    "asset_classes": [
+      "Assetklassenübergreifend"
+    ],
+    "source_url": "https://doi.org/10.1080/14697688.2024.2357733",
+    "metadata_source": "https://api.crossref.org/works/10.1080/14697688.2024.2357733",
+    "candidate_only": true
+  },
+  {
+    "doi": "10.1093/rapstu/raaf005",
+    "title": "Alpha Go Everywhere: Machine Learning and International Stock Returns",
+    "authors": [
+      "Darwin Choi",
+      "Wenxi Jiang",
+      "Chao Zhang"
+    ],
+    "year": 2025,
+    "journal": "The Review of Asset Pricing Studies",
+    "volume": "15",
+    "issue": "3-4",
+    "pages": "288-331",
+    "primary_cluster": "16_ML_AI_Portfolio",
+    "asset_classes": [
+      "Internationale Aktien"
+    ],
+    "source_url": "https://doi.org/10.1093/rapstu/raaf005",
+    "metadata_source": "https://api.crossref.org/works/10.1093/rapstu/raaf005",
+    "candidate_only": true
+  },
+  {
+    "doi": "10.1093/rfs/hhaf087",
+    "title": "Confident Risk Premiums and Investments Using Machine Learning Uncertainties",
+    "authors": [
+      "Rohit Allena"
+    ],
+    "year": 2026,
+    "journal": "The Review of Financial Studies",
+    "volume": "39",
+    "issue": "5",
+    "pages": "1463-1505",
+    "primary_cluster": "16_ML_AI_Portfolio",
+    "asset_classes": [
+      "Aktien"
+    ],
+    "source_url": "https://doi.org/10.1093/rfs/hhaf087",
+    "metadata_source": "https://api.crossref.org/works/10.1093/rfs/hhaf087",
+    "candidate_only": true
+  }
+]

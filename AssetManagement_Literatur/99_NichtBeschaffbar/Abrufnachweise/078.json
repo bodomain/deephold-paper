@@ -1,0 +1,19 @@
+{
+  "doi": "10.1111/j.1540-6261.2010.01579.x",
+  "rank": 78,
+  "status": "Teilweise",
+  "path": "",
+  "route": "",
+  "version": "",
+  "attempts": [
+    {
+      "url": "https://papers.ssrn.com/sol3/Delivery.cfm/SSRN_ID1431044_code408838.pdf?abstractid=1005167&mirid=1",
+      "outcome": "HTTP 403"
+    }
+  ],
+  "next_step": "Manuell über FernUni prüfen",
+  "resolver": "https://doi.org/10.1111/j.1540-6261.2010.01579.x",
+  "oa_index": "Geprüft",
+  "reason": "Kein geprüfter frei abrufbarer Volltext. Lizenzierte Fassung manuell prüfen.",
+  "title_index_followup": "Abrufkandidaten: 0"
+}

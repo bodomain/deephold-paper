@@ -1,0 +1,52 @@
+{
+  "forms": [
+    {
+      "action": "https://link-springer-com.ub-proxy.fernuni-hagen.de/search",
+      "fields": [
+        {
+          "name": "query",
+          "type": "search"
+        }
+      ],
+      "method": "get"
+    },
+    {
+      "action": "https://link-springer-com.ub-proxy.fernuni-hagen.de/journal/41260/saved-research/add",
+      "fields": [
+        {
+          "name": "returnTo",
+          "type": "hidden"
+        },
+        {
+          "name": "journalId",
+          "type": "hidden"
+        },
+        {
+          "name": "_csrf",
+          "type": "hidden"
+        }
+      ],
+      "method": "post"
+    }
+  ],
+  "origin": "https://link-springer-com.ub-proxy.fernuni-hagen.de",
+  "search_links": [
+    {
+      "text": "Saved research",
+      "url": "https://link-springer-com.ub-proxy.fernuni-hagen.de/saved-research"
+    },
+    {
+      "text": "View saved research",
+      "url": "https://link-springer-com.ub-proxy.fernuni-hagen.de/saved-research?tab=journals"
+    },
+    {
+      "text": "Search all Journal of Asset Management articles",
+      "url": "https://link-springer-com.ub-proxy.fernuni-hagen.de/search?new-search=true&query=*&search-within=Journal&sortBy=relevance&facet-journal-id=41260"
+    },
+    {
+      "text": "Open access publishing",
+      "url": "https://www-springernature-com.ub-proxy.fernuni-hagen.de/gp/open-science/about/the-fundamentals-of-open-access-and-open-research"
+    }
+  ],
+  "url": "https://link-springer-com.ub-proxy.fernuni-hagen.de/journal/41260/volumes-and-issues"
+}

@@ -1,0 +1,27 @@
+{
+  "doi": "10.1016/j.jfineco.2006.09.006",
+  "rank": 91,
+  "status": "Erfolg",
+  "path": "09_Fonds_Skill_Timing_Alpha/2007_Jiang_Do_mutual_funds_time_the_market_Evidence_from.pdf",
+  "route": "Repositorium",
+  "version": "Working Paper",
+  "attempts": [
+    {
+      "url": "https://doi.org/10.2139/ssrn.649401",
+      "outcome": "HTTP 403"
+    },
+    {
+      "url": "https://www.cfrn.com.cn/uploads/fileupload/1697/paper/200607061697.pdf",
+      "discovery_source": "Repositorium China Finance Research Network",
+      "outcome": "PDF geprüft"
+    }
+  ],
+  "next_step": "",
+  "resolver": "https://doi.org/10.1016/j.jfineco.2006.09.006",
+  "oa_index": "Geprüft",
+  "reason": "",
+  "url": "https://www.cfrn.com.cn/uploads/fileupload/1697/paper/200607061697.pdf",
+  "pages": 48,
+  "sha256": "d7e7440aa3adf6004e22cff1723d0c24d53d4ed2cd1132bac590310c616ebd5e",
+  "followup_pdf": true
+}

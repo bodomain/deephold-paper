@@ -1,0 +1,22 @@
+{
+  "doi": "10.1016/j.jfineco.2007.07.001",
+  "rank": 85,
+  "status": "Erfolg",
+  "path": "11_FundFlows_Anlegerverhalten/2008_Frazzini_Dumb_money_Mutual_fund_flows_and_the_cross.pdf",
+  "route": "Repositorium",
+  "version": "NBER Working Paper w11526",
+  "attempts": [
+    {
+      "url": "https://www.nber.org/system/files/working_papers/w11526/w11526.pdf",
+      "discovery_source": "https://data.nber.org/nber_paper_chapter_metadata/tsv/ref.tsv",
+      "outcome": "PDF geprüft"
+    }
+  ],
+  "next_step": "",
+  "resolver": "https://doi.org/10.1016/j.jfineco.2007.07.001",
+  "oa_index": "Geprüft",
+  "reason": "",
+  "url": "https://www.nber.org/system/files/working_papers/w11526/w11526.pdf",
+  "pages": 60,
+  "sha256": "80091f8529d283bdfcf19ebba7965f223eadb450d4af275958ae8215294155a0"
+}

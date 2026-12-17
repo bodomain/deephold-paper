@@ -1,0 +1,25 @@
+{
+  "eligible": 26,
+  "searched": 26,
+  "publisher": 9,
+  "metadata_only": 17,
+  "runs": 313,
+  "executed": 258,
+  "failed": 55,
+  "unique_results": 705,
+  "candidates": 148,
+  "candidates_in_scope": 130,
+  "themes": {
+    "09_Fonds_Skill_Timing_Alpha": 6,
+    "09_Fonds_Skill_Timing_Alpha": 28,
+    "10_PerformanceEvaluation_Attribution": 19,
+    "10_PerformanceEvaluation_Attribution": 5,
+    "13_FixedIncome_Fonds_Liquiditaet": 18,
+    "14_HedgeFunds_PrivateEquity_Alternative": 19,
+    "11_FundFlows_Anlegerverhalten": 14,
+    "15_ESG_ActiveOwnership": 16,
+    "12_Behavioral_Biases_Sentiment": 12,
+    "16_ML_AI_Portfolio": 11
+  },
+  "unsearched": []
+}

@@ -1,0 +1,26 @@
+{
+  "doi": "10.1093/rfs/hhr001",
+  "rank": 73,
+  "status": "Erfolg",
+  "path": "09_Fonds_Skill_Timing_Alpha/2011_Huang_Risk_Shifting_and_Mutual_Fund_Performance.pdf",
+  "route": "Repositorium",
+  "version": "NBER Working Paper w14903",
+  "attempts": [
+    {
+      "url": "https://doi.org/10.2139/ssrn.1108734",
+      "outcome": "HTTP 403"
+    },
+    {
+      "url": "https://www.nber.org/system/files/working_papers/w14903/w14903.pdf",
+      "discovery_source": "https://data.nber.org/nber_paper_chapter_metadata/tsv/ref.tsv",
+      "outcome": "PDF geprüft"
+    }
+  ],
+  "next_step": "",
+  "resolver": "https://doi.org/10.1093/rfs/hhr001",
+  "oa_index": "Geprüft",
+  "reason": "",
+  "url": "https://www.nber.org/system/files/working_papers/w14903/w14903.pdf",
+  "pages": 49,
+  "sha256": "e2cdb9ef4b9fb0dc0354e2ac4b0f501ca1f0aa3f1f046caee96e9c2a51494489"
+}

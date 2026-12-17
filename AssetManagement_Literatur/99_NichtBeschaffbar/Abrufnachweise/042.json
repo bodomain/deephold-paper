@@ -1,0 +1,25 @@
+{
+  "doi": "10.1093/rfs/hhab022",
+  "rank": 42,
+  "status": "Erfolg",
+  "path": "13_FixedIncome_Fonds_Liquiditaet/2021_Jin_Swing_Pricing_and_Fragility_in_Open_End_Mutual.pdf",
+  "route": "Repositorium",
+  "version": "publishedVersion",
+  "attempts": [
+    {
+      "url": "https://academic.oup.com/rfs/advance-article-pdf/doi/10.1093/rfs/hhab022/41325574/hhab022.pdf",
+      "outcome": "HTTP 403"
+    },
+    {
+      "url": "https://ora.ox.ac.uk/objects/uuid:eb89b6f5-9a37-4725-a27c-1b2dd0b39150/files/r0r9674353",
+      "outcome": "PDF geprüft"
+    }
+  ],
+  "next_step": "",
+  "resolver": "https://doi.org/10.1093/rfs/hhab022",
+  "oa_index": "Geprüft",
+  "url": "https://ora.ox.ac.uk/objects/uuid:eb89b6f5-9a37-4725-a27c-1b2dd0b39150/files/r0r9674353",
+  "license": "cc-by",
+  "pages": 50,
+  "sha256": "b8a5c4afac815bb195a61755d7af589c16b58dae9f88c21c56bec39ebdf0a2af"
+}

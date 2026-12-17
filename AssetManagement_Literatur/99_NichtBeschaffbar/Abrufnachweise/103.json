@@ -1,0 +1,31 @@
+{
+  "doi": "10.1016/s0304-405x(02)00064-8",
+  "rank": 103,
+  "status": "Teilweise",
+  "path": "",
+  "route": "",
+  "version": "",
+  "attempts": [
+    {
+      "url": "https://repository.upenn.edu/bitstreams/d1b68056-fe5c-4ae7-a2e8-0f11d19748bd/download",
+      "outcome": "Kein anhand von Titel, Autor und PDF-Struktur bestätigter Volltext"
+    },
+    {
+      "url": "https://repository.upenn.edu/cgi/viewcontent.cgi?article=1055&amp;amp;context=fnce_papers",
+      "outcome": "Kein anhand von Titel, Autor und PDF-Struktur bestätigter Volltext"
+    },
+    {
+      "url": "https://doi.org/10.2139/ssrn.261117",
+      "outcome": "HTTP 403"
+    },
+    {
+      "url": "https://repository.upenn.edu/handle/20.500.14332/34470",
+      "outcome": "Kein anhand von Titel, Autor und PDF-Struktur bestätigter Volltext"
+    }
+  ],
+  "next_step": "Manuell über FernUni prüfen",
+  "resolver": "https://doi.org/10.1016/s0304-405x(02)00064-8",
+  "oa_index": "Geprüft",
+  "reason": "Kein geprüfter frei abrufbarer Volltext. Lizenzierte Fassung manuell prüfen.",
+  "title_index_followup": "Abrufkandidaten: 1"
+}

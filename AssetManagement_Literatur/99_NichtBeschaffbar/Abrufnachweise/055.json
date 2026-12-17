@@ -1,0 +1,32 @@
+{
+  "doi": "10.1093/rfs/hhw054",
+  "rank": 55,
+  "status": "Erfolg",
+  "path": "11_FundFlows_Anlegerverhalten/2016_Barber_Which_Factors_Matter_to_Investors_Evidence_f.pdf",
+  "route": "OA",
+  "version": "Autorenfassung",
+  "attempts": [
+    {
+      "url": "https://doi.org/10.2139/ssrn.2408231",
+      "outcome": "HTTP 403"
+    },
+    {
+      "url": "https://escholarship.org/content/qt5866c9t2/qt5866c9t2.pdf?t=ohrd4u",
+      "outcome": "HTTP 403"
+    },
+    {
+      "url": "https://faculty.haas.berkeley.edu/odean/Papers%20current%20versions/Which%20Factors%20Matter.pdf",
+      "discovery_source": "Autorenseite UC Berkeley",
+      "outcome": "PDF geprüft"
+    }
+  ],
+  "next_step": "",
+  "resolver": "https://doi.org/10.1093/rfs/hhw054",
+  "oa_index": "Geprüft",
+  "reason": "",
+  "url": "https://faculty.haas.berkeley.edu/odean/Papers%20current%20versions/Which%20Factors%20Matter.pdf",
+  "pages": 43,
+  "sha256": "0b96542c66f6aec2fec8d6bde91605686fceecfcd356459c1c89092807e3a17a",
+  "followup_pdf": true,
+  "title_index_followup": "Abrufkandidaten: 1"
+}

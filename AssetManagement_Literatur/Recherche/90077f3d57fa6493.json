@@ -1,0 +1,100 @@
+{
+  "journal": "International Review of Financial Analysis",
+  "provider": "Crossref (Verlagsmetadaten)",
+  "clusters": "A AND C",
+  "query": "(\"alpha\" OR \"excess return\" OR \"abnormal return\" OR \"risk-adjusted return\" OR \"performance evaluation\" OR \"performance attribution\" OR \"performance persistence\" OR \"benchmark\" OR \"tracking error\" OR \"information ratio\" OR \"Sharpe ratio\") AND (\"mutual fund\" OR \"active management\" OR \"active investing\" OR \"fund performance\" OR \"fund flows\" OR \"flow-performance\" OR \"redemption risk\" OR \"investor behavior\" OR \"institutional investors\" OR \"fund governance\" OR \"managerial incentives\") [Crossref: Relevanzabfrage und lokaler Boolescher Filter]",
+  "submitted_query": "alpha excess return abnormal return risk-adjusted return performance evaluation performance attribution performance persistence benchmark tracking error information ratio Sharpe ratio mutual fund active management active investing fund performance fund flows flow-performance redemption risk investor behavior institutional investors fund governance managerial incentives",
+  "exact_filter": "(\"alpha\" OR \"excess return\" OR \"abnormal return\" OR \"risk-adjusted return\" OR \"performance evaluation\" OR \"performance attribution\" OR \"performance persistence\" OR \"benchmark\" OR \"tracking error\" OR \"information ratio\" OR \"Sharpe ratio\") AND (\"mutual fund\" OR \"active management\" OR \"active investing\" OR \"fund performance\" OR \"fund flows\" OR \"flow-performance\" OR \"redemption risk\" OR \"investor behavior\" OR \"institutional investors\" OR \"fund governance\" OR \"managerial incentives\")",
+  "page_limit": 35,
+  "window": "2000–2026",
+  "articles": [
+    {
+      "title": "Beyond active share: Boosting fund performance through common holdings with same-benchmark mutual funds",
+      "doi": "10.1016/j.irfa.2024.103095",
+      "url": "https://doi.org/10.1016/j.irfa.2024.103095",
+      "year": 2024,
+      "matched_terms": [
+        "benchmark",
+        "mutual fund",
+        "fund performance"
+      ],
+      "container": "International Review of Financial Analysis"
+    },
+    {
+      "title": "Corrigendum to “Beyond active share: Boosting fund performance through common holdings with same-benchmark mutual funds” [International Review of Financial Analysis (2024) 1–24/103095]",
+      "doi": "10.1016/j.irfa.2024.103401",
+      "url": "https://doi.org/10.1016/j.irfa.2024.103401",
+      "year": 2024,
+      "matched_terms": [
+        "benchmark",
+        "mutual fund",
+        "fund performance"
+      ],
+      "container": "International Review of Financial Analysis"
+    },
+    {
+      "title": "Mutual fund performance persistence: Factor models and portfolio size",
+      "doi": "10.1016/j.irfa.2022.102133",
+      "url": "https://doi.org/10.1016/j.irfa.2022.102133",
+      "year": 2022,
+      "matched_terms": [
+        "performance persistence",
+        "mutual fund",
+        "fund performance"
+      ],
+      "container": "International Review of Financial Analysis"
+    },
+    {
+      "title": "Do machines beat humans? Evidence from mutual fund performance persistence",
+      "doi": "10.1016/j.irfa.2021.101913",
+      "url": "https://doi.org/10.1016/j.irfa.2021.101913",
+      "year": 2021,
+      "matched_terms": [
+        "performance persistence",
+        "mutual fund",
+        "fund performance"
+      ],
+      "container": "International Review of Financial Analysis"
+    },
+    {
+      "title": "Hedge fund performance attribution under various market conditions",
+      "doi": "10.1016/j.irfa.2018.01.006",
+      "url": "https://doi.org/10.1016/j.irfa.2018.01.006",
+      "year": 2018,
+      "matched_terms": [
+        "performance attribution",
+        "fund performance"
+      ],
+      "container": "International Review of Financial Analysis"
+    },
+    {
+      "title": "Investor response to Morningstar's ratings, category information, and alpha in the Japanese mutual fund market",
+      "doi": "10.1016/j.irfa.2023.102758",
+      "url": "https://doi.org/10.1016/j.irfa.2023.102758",
+      "year": 2023,
+      "matched_terms": [
+        "alpha",
+        "mutual fund"
+      ],
+      "container": "International Review of Financial Analysis"
+    },
+    {
+      "title": "Representative investors versus best clienteles: Performance evaluation disagreement in mutual funds",
+      "doi": "10.1016/j.irfa.2024.103498",
+      "url": "https://doi.org/10.1016/j.irfa.2024.103498",
+      "year": 2024,
+      "matched_terms": [
+        "performance evaluation",
+        "mutual fund"
+      ],
+      "container": "International Review of Financial Analysis"
+    }
+  ],
+  "url": "https://api.crossref.org/journals/1057-5219/works?filter=from-pub-date%3A2000-01-01%2Cuntil-pub-date%3A2026-11-22%2Ctype%3Ajournal-article&rows=35&select=DOI%2Ctitle%2Cauthor%2Cpublished%2Ccontainer-title%2Cabstract%2CURL%2CISSN%2Ctype&query.bibliographic=alpha+excess+return+abnormal+return+risk-adjusted+return+performance+evaluation+performance+attribution+performance+persistence+benchmark+tracking+error+information+ratio+Sharpe+ratio+mutual+fund+active+management+active+investing+fund+performance+fund+flows+flow-performance+redemption+risk+investor+behavior+institutional+investors+fund+governance+managerial+incentives",
+  "http": 200,
+  "index_total": 41,
+  "examined": 35,
+  "returned": 7,
+  "checked_at": "2026-11-22T16:52:49+0100",
+  "search_id": "90077f3d57fa6493"
+}

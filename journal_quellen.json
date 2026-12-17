@@ -1,0 +1,548 @@
+{
+  "created_on": "2026-11-22",
+  "scope": "Schritt 1 Journal-Inventur: bibliografische Primärquellen; keine Papersuche, Auswahl oder Archivdownloads",
+  "access_statement": "Publisher-Links, Bezugsmodelle, Archivnachweise und ISSN-Metadaten belegen keine FernUni-Zugangsrechte. FUH-Journal-ID, Ampel und Lizenzjahrgänge sind separat live zu prüfen.",
+  "ezb_public_fetch": "https://ezb.ur.de/searchres.phtml?bibid=FUH&colors=7&lang=de&jq_type1=KT&jq_term1=Journal+of+Finance liefert öffentlich eine Captcha-Seite; keine Umgehung versucht.",
+  "journals": [
+    {
+      "title_requested": "Journal of Finance",
+      "publisher": "Wiley für American Finance Association",
+      "issn_print": "0022-1082",
+      "issn_electronic": "1540-6261",
+      "publisher_journal_url": "https://onlinelibrary.wiley.com/journal/15406261",
+      "publication_status": "laufend",
+      "notes": "",
+      "sources": [
+        {
+          "url": "https://onlinelibrary.wiley.com/journal/15406261",
+          "supports": "Titel, beide ISSNs, offizielle AFA-Zeitschrift",
+          "source_type": "Publisher"
+        },
+        {
+          "url": "https://www.wiley.com/en-us/the-journal-of-finance-p-15406261",
+          "supports": "Verlagsangebot, beide ISSNs",
+          "source_type": "Publisher"
+        }
+      ],
+      "ezb_fuh": {
+        "search_url": "https://ezb.ur.de/searchres.phtml?bibid=FUH&colors=7&lang=de&jq_type1=KT&jq_term1=Journal+of+Finance",
+        "journal_id": null,
+        "licensed_years": null,
+        "status": "Live-Prüfung durch Elternagent erforderlich; öffentlicher Abruf durch Captcha blockiert"
+      },
+      "access_rights_verified": false
+    },
+    {
+      "title_requested": "Review of Financial Studies",
+      "publisher": "Oxford University Press für Society for Financial Studies",
+      "issn_print": "0893-9454",
+      "issn_electronic": "1465-7368",
+      "publisher_journal_url": "https://academic.oup.com/rfs",
+      "publication_status": "laufend",
+      "notes": "",
+      "sources": [
+        {
+          "url": "https://academic.oup.com/rfs",
+          "supports": "Titel, beide ISSNs, Society for Financial Studies",
+          "source_type": "Publisher"
+        }
+      ],
+      "ezb_fuh": {
+        "search_url": "https://ezb.ur.de/searchres.phtml?bibid=FUH&colors=7&lang=de&jq_type1=KT&jq_term1=Review+of+Financial+Studies",
+        "journal_id": null,
+        "licensed_years": null,
+        "status": "Live-Prüfung durch Elternagent erforderlich; öffentlicher Abruf durch Captcha blockiert"
+      },
+      "access_rights_verified": false
+    },
+    {
+      "title_requested": "Journal of Financial Economics",
+      "publisher": "Elsevier",
+      "issn_print": "0304-405X",
+      "issn_electronic": "1879-2774",
+      "publisher_journal_url": "https://www.sciencedirect.com/science/journal/0304405X",
+      "publication_status": "laufend",
+      "notes": "ScienceDirect selbst lieferte im Web-Fetch 403; Verlagsangebot und ISSN-Register bestätigen Zuordnung.",
+      "sources": [
+        {
+          "url": "https://shop.elsevier.com/journals/journal-of-financial-economics/0304-405X",
+          "supports": "Verlagsangebot und Print-ISSN",
+          "source_type": "Publisher"
+        },
+        {
+          "url": "https://publishers.issn.org/resource/ISSN/1879-2774",
+          "supports": "Elektronische ISSN, ScienceDirect-URL, Elsevier",
+          "source_type": "ISSN International Centre"
+        }
+      ],
+      "ezb_fuh": {
+        "search_url": "https://ezb.ur.de/searchres.phtml?bibid=FUH&colors=7&lang=de&jq_type1=KT&jq_term1=Journal+of+Financial+Economics",
+        "journal_id": null,
+        "licensed_years": null,
+        "status": "Live-Prüfung durch Elternagent erforderlich; öffentlicher Abruf durch Captcha blockiert"
+      },
+      "access_rights_verified": false
+    },
+    {
+      "title_requested": "Review of Finance",
+      "publisher": "Oxford University Press",
+      "issn_print": "1572-3097",
+      "issn_electronic": "1875-824X",
+      "publisher_journal_url": "https://academic.oup.com/rof",
+      "publication_status": "laufend",
+      "notes": "Aktuelle OUP-Seite nennt 1875-824X; ältere externe Listen führen teils 1573-692X. Titelgeschichte: ehemals European Finance Review.",
+      "sources": [
+        {
+          "url": "https://academic.oup.com/ROF/issue",
+          "supports": "Beide aktuellen OUP-ISSNs",
+          "source_type": "Publisher"
+        },
+        {
+          "url": "https://academic.oup.com/rof?searchresult=1",
+          "supports": "Journal-Startseite und Online-ISSN",
+          "source_type": "Publisher"
+        }
+      ],
+      "ezb_fuh": {
+        "search_url": "https://ezb.ur.de/searchres.phtml?bibid=FUH&colors=7&lang=de&jq_type1=KT&jq_term1=Review+of+Finance",
+        "journal_id": null,
+        "licensed_years": null,
+        "status": "Live-Prüfung durch Elternagent erforderlich; öffentlicher Abruf durch Captcha blockiert"
+      },
+      "access_rights_verified": false
+    },
+    {
+      "title_requested": "Financial Analysts Journal",
+      "publisher": "Taylor & Francis / Routledge für CFA Institute",
+      "issn_print": "0015-198X",
+      "issn_electronic": "1938-3312",
+      "publisher_journal_url": "https://www.tandfonline.com/journals/ufaj20",
+      "publication_status": "laufend",
+      "notes": "",
+      "sources": [
+        {
+          "url": "https://www.tandfonline.com/journals/ufaj20/about-this-journal",
+          "supports": "Beide ISSNs, CFA-Institute-Zuordnung, Taylor-&-Francis-Plattform",
+          "source_type": "Publisher"
+        }
+      ],
+      "ezb_fuh": {
+        "search_url": "https://ezb.ur.de/searchres.phtml?bibid=FUH&colors=7&lang=de&jq_type1=KT&jq_term1=Financial+Analysts+Journal",
+        "journal_id": null,
+        "licensed_years": null,
+        "status": "Live-Prüfung durch Elternagent erforderlich; öffentlicher Abruf durch Captcha blockiert"
+      },
+      "access_rights_verified": false
+    },
+    {
+      "title_requested": "Journal of Portfolio Management",
+      "publisher": "Portfolio Management Research (PMR), With Intelligence",
+      "issn_print": "0095-4918",
+      "issn_electronic": "2168-8656",
+      "publisher_journal_url": "https://www.pm-research.com/content/iijpormgmt",
+      "publication_status": "laufend",
+      "notes": "Aktuelle operative Publisher-Marke PMR / With Intelligence; historische Bezeichnungen Institutional Investor / Pageant Media nicht als aktueller Publisher verwenden. Direkter Abruf PMR 403; DOI verweist über historische iijournals-Adresse. PMR-URL deshalb live bestätigen.",
+      "sources": [
+        {
+          "url": "https://doi.org/10.3905/jpm",
+          "supports": "Im Suchindex offizielle PMR-Journalseite mit beiden ISSNs",
+          "source_type": "Publisher"
+        },
+        {
+          "url": "https://www.withintelligence.com/about/",
+          "supports": "PMR gehört zum With-Intelligence-Produktportfolio; With Intelligence ist Teil von S&P Global",
+          "source_type": "Publisher"
+        },
+        {
+          "url": "https://portal.issn.org/resource/ISSN/0095-4918",
+          "supports": "Print-ISSN",
+          "source_type": "ISSN International Centre"
+        }
+      ],
+      "ezb_fuh": {
+        "search_url": "https://ezb.ur.de/searchres.phtml?bibid=FUH&colors=7&lang=de&jq_type1=KT&jq_term1=Journal+of+Portfolio+Management",
+        "journal_id": null,
+        "licensed_years": null,
+        "status": "Live-Prüfung durch Elternagent erforderlich; öffentlicher Abruf durch Captcha blockiert"
+      },
+      "access_rights_verified": false
+    },
+    {
+      "title_requested": "Journal of Asset Management",
+      "publisher": "Palgrave Macmillan / Springer Nature",
+      "issn_print": "1470-8272",
+      "issn_electronic": "1479-179X",
+      "publisher_journal_url": "https://link.springer.com/journal/41260",
+      "publication_status": "laufend",
+      "notes": "",
+      "sources": [
+        {
+          "url": "https://link.springer.com/journal/41260",
+          "supports": "Beide ISSNs, Journalplattform",
+          "source_type": "Publisher"
+        }
+      ],
+      "ezb_fuh": {
+        "search_url": "https://ezb.ur.de/searchres.phtml?bibid=FUH&colors=7&lang=de&jq_type1=KT&jq_term1=Journal+of+Asset+Management",
+        "journal_id": null,
+        "licensed_years": null,
+        "status": "Live-Prüfung durch Elternagent erforderlich; öffentlicher Abruf durch Captcha blockiert"
+      },
+      "access_rights_verified": false
+    },
+    {
+      "title_requested": "Financial Markets and Portfolio Management",
+      "publisher": "Springer Nature / Swiss Society for Financial Market Research",
+      "issn_print": "1934-4554",
+      "issn_electronic": "2373-8529",
+      "publisher_journal_url": "https://link.springer.com/journal/11408",
+      "publication_status": "laufend",
+      "notes": "Aktuelle Springer-Metadaten verwenden 1934-4554 / 2373-8529. Ältere Angaben 1555-4961 / 1555-497X können in Katalogen vorkommen.",
+      "sources": [
+        {
+          "url": "https://link.springer.com/journal/11408",
+          "supports": "Aktuelle Print- und elektronische ISSN",
+          "source_type": "Publisher"
+        },
+        {
+          "url": "https://portal.issn.org/resource/ISSN/2373-8529",
+          "supports": "Aktuelle Online-ISSN; frühere/inkorrekte ISSNs kenntlich",
+          "source_type": "ISSN International Centre"
+        }
+      ],
+      "ezb_fuh": {
+        "search_url": "https://ezb.ur.de/searchres.phtml?bibid=FUH&colors=7&lang=de&jq_type1=KT&jq_term1=Financial+Markets+and+Portfolio+Management",
+        "journal_id": null,
+        "licensed_years": null,
+        "status": "Live-Prüfung durch Elternagent erforderlich; öffentlicher Abruf durch Captcha blockiert"
+      },
+      "access_rights_verified": false
+    },
+    {
+      "title_requested": "Journal of Banking & Finance",
+      "publisher": "Elsevier",
+      "issn_print": "0378-4266",
+      "issn_electronic": "1872-6372",
+      "publisher_journal_url": "https://www.sciencedirect.com/science/journal/03784266",
+      "publication_status": "laufend",
+      "notes": "ScienceDirect selbst lieferte im Web-Fetch 403.",
+      "sources": [
+        {
+          "url": "https://shop.elsevier.com/journals/journal-of-banking-and-finance/0378-4266",
+          "supports": "Verlagsangebot und Print-ISSN",
+          "source_type": "Publisher"
+        },
+        {
+          "url": "https://publishers.issn.org/resource/ISSN/1872-6372",
+          "supports": "Elektronische ISSN und ScienceDirect-URL",
+          "source_type": "ISSN International Centre"
+        }
+      ],
+      "ezb_fuh": {
+        "search_url": "https://ezb.ur.de/searchres.phtml?bibid=FUH&colors=7&lang=de&jq_type1=KT&jq_term1=Journal+of+Banking+%26+Finance",
+        "journal_id": null,
+        "licensed_years": null,
+        "status": "Live-Prüfung durch Elternagent erforderlich; öffentlicher Abruf durch Captcha blockiert"
+      },
+      "access_rights_verified": false
+    },
+    {
+      "title_requested": "Journal of Financial and Quantitative Analysis",
+      "publisher": "Cambridge University Press für University of Washington, Foster School of Business",
+      "issn_print": "0022-1090",
+      "issn_electronic": "1756-6916",
+      "publisher_journal_url": "https://www.cambridge.org/core/journals/journal-of-financial-and-quantitative-analysis",
+      "publication_status": "laufend",
+      "notes": "Die Eigentumsangabe wird in Cambridge-Cover-/Back-Matter bestätigt; keine Paperdaten recherchiert.",
+      "sources": [
+        {
+          "url": "https://www.cambridge.org/core/journals/journal-of-financial-and-quantitative-analysis/information/about-this-journal",
+          "supports": "Beide ISSNs und Cambridge-Verlagsplattform",
+          "source_type": "Publisher"
+        }
+      ],
+      "ezb_fuh": {
+        "search_url": "https://ezb.ur.de/searchres.phtml?bibid=FUH&colors=7&lang=de&jq_type1=KT&jq_term1=Journal+of+Financial+and+Quantitative+Analysis",
+        "journal_id": null,
+        "licensed_years": null,
+        "status": "Live-Prüfung durch Elternagent erforderlich; öffentlicher Abruf durch Captcha blockiert"
+      },
+      "access_rights_verified": false
+    },
+    {
+      "title_requested": "Review of Asset Pricing Studies",
+      "publisher": "Oxford University Press für Society for Financial Studies",
+      "issn_print": "2045-9920",
+      "issn_electronic": "2045-9939",
+      "publisher_journal_url": "https://academic.oup.com/raps",
+      "publication_status": "laufend",
+      "notes": "",
+      "sources": [
+        {
+          "url": "https://academic.oup.com/raps?login=false&refer=journalsinsights",
+          "supports": "Beide ISSNs und Herausgabe für SFS",
+          "source_type": "Publisher"
+        },
+        {
+          "url": "https://academic.oup.com/raps/subscribe/SingleIssue",
+          "supports": "Beide ISSNs",
+          "source_type": "Publisher"
+        }
+      ],
+      "ezb_fuh": {
+        "search_url": "https://ezb.ur.de/searchres.phtml?bibid=FUH&colors=7&lang=de&jq_type1=KT&jq_term1=Review+of+Asset+Pricing+Studies",
+        "journal_id": null,
+        "licensed_years": null,
+        "status": "Live-Prüfung durch Elternagent erforderlich; öffentlicher Abruf durch Captcha blockiert"
+      },
+      "access_rights_verified": false
+    },
+    {
+      "title_requested": "Journal of Investment Management",
+      "publisher": "Journal of Investment Management (JOIM)",
+      "issn_print": "1545-9144",
+      "issn_electronic": "1545-9152",
+      "publisher_journal_url": "https://joim.com/",
+      "publication_status": "laufend",
+      "notes": "Aktuelle offizielle Website nennt JOIM selbst; historische Drittquellen mit Stallion Press nicht als aktuellen Verlagsnachweis verwenden.",
+      "sources": [
+        {
+          "url": "https://joim.com/",
+          "supports": "Beide ISSNs und Verlags-/Journalidentität",
+          "source_type": "Publisher"
+        },
+        {
+          "url": "https://joim.com/subscriptions/",
+          "supports": "Institutionelle Bezugsmodelle; keine Aussage zu FernUni-Rechten",
+          "source_type": "Publisher"
+        }
+      ],
+      "ezb_fuh": {
+        "search_url": "https://ezb.ur.de/searchres.phtml?bibid=FUH&colors=7&lang=de&jq_type1=KT&jq_term1=Journal+of+Investment+Management",
+        "journal_id": null,
+        "licensed_years": null,
+        "status": "Live-Prüfung durch Elternagent erforderlich; öffentlicher Abruf durch Captcha blockiert"
+      },
+      "access_rights_verified": false
+    },
+    {
+      "title_requested": "Journal of Empirical Finance",
+      "publisher": "Elsevier",
+      "issn_print": "0927-5398",
+      "issn_electronic": "1879-1727",
+      "publisher_journal_url": "https://www.sciencedirect.com/science/journal/09275398",
+      "publication_status": "laufend",
+      "notes": "ScienceDirect selbst lieferte im Web-Fetch 403.",
+      "sources": [
+        {
+          "url": "https://shop.elsevier.com/journals/journal-of-empirical-finance/0927-5398",
+          "supports": "Verlagsangebot und Print-ISSN",
+          "source_type": "Publisher"
+        },
+        {
+          "url": "https://portal.issn.org/resource/ISSN-L/0927-5398",
+          "supports": "Print-/Online-Zuordnung mit beiden ISSNs",
+          "source_type": "ISSN International Centre"
+        }
+      ],
+      "ezb_fuh": {
+        "search_url": "https://ezb.ur.de/searchres.phtml?bibid=FUH&colors=7&lang=de&jq_type1=KT&jq_term1=Journal+of+Empirical+Finance",
+        "journal_id": null,
+        "licensed_years": null,
+        "status": "Live-Prüfung durch Elternagent erforderlich; öffentlicher Abruf durch Captcha blockiert"
+      },
+      "access_rights_verified": false
+    },
+    {
+      "title_requested": "European Financial Management",
+      "publisher": "Wiley",
+      "issn_print": "1354-7798",
+      "issn_electronic": "1468-036X",
+      "publisher_journal_url": "https://onlinelibrary.wiley.com/journal/1468036x",
+      "publication_status": "laufend",
+      "notes": "",
+      "sources": [
+        {
+          "url": "https://onlinelibrary.wiley.com/journal/1468036x",
+          "supports": "Beide ISSNs und John Wiley & Sons",
+          "source_type": "Publisher"
+        }
+      ],
+      "ezb_fuh": {
+        "search_url": "https://ezb.ur.de/searchres.phtml?bibid=FUH&colors=7&lang=de&jq_type1=KT&jq_term1=European+Financial+Management",
+        "journal_id": null,
+        "licensed_years": null,
+        "status": "Live-Prüfung durch Elternagent erforderlich; öffentlicher Abruf durch Captcha blockiert"
+      },
+      "access_rights_verified": false
+    },
+    {
+      "title_requested": "Journal of Financial Research",
+      "publisher": "Wiley für Southern Finance Association und Southwestern Finance Association",
+      "issn_print": "0270-2592",
+      "issn_electronic": "1475-6803",
+      "publisher_journal_url": "https://onlinelibrary.wiley.com/journal/14756803",
+      "publication_status": "laufend",
+      "notes": "",
+      "sources": [
+        {
+          "url": "https://onlinelibrary.wiley.com/journal/14756803",
+          "supports": "Beide ISSNs und beide Trägerverbände",
+          "source_type": "Publisher"
+        }
+      ],
+      "ezb_fuh": {
+        "search_url": "https://ezb.ur.de/searchres.phtml?bibid=FUH&colors=7&lang=de&jq_type1=KT&jq_term1=Journal+of+Financial+Research",
+        "journal_id": null,
+        "licensed_years": null,
+        "status": "Live-Prüfung durch Elternagent erforderlich; öffentlicher Abruf durch Captcha blockiert"
+      },
+      "access_rights_verified": false
+    },
+    {
+      "title_requested": "Management Science",
+      "publisher": "INFORMS",
+      "issn_print": "0025-1909",
+      "issn_electronic": "1526-5501",
+      "publisher_journal_url": "https://pubsonline.informs.org/journal/mnsc",
+      "publication_status": "laufend",
+      "notes": "INFORMS erklärt ab 1.1.2026 EBSCO als Vertriebspartner für institutionellen Onlinezugang. Das allein belegt keine konkrete FernUni-Lizenz.",
+      "sources": [
+        {
+          "url": "https://pubsonline.informs.org/page/mnsc/prices-and-ordering",
+          "supports": "Beide ISSNs, INFORMS; institutioneller Onlinevertrieb ab 2026 durch EBSCO",
+          "source_type": "Publisher"
+        },
+        {
+          "url": "https://pubsonline.informs.org/journal/mnsc",
+          "supports": "Kanonische Journalhomepage",
+          "source_type": "Publisher"
+        }
+      ],
+      "ezb_fuh": {
+        "search_url": "https://ezb.ur.de/searchres.phtml?bibid=FUH&colors=7&lang=de&jq_type1=KT&jq_term1=Management+Science",
+        "journal_id": null,
+        "licensed_years": null,
+        "status": "Live-Prüfung durch Elternagent erforderlich; öffentlicher Abruf durch Captcha blockiert"
+      },
+      "access_rights_verified": false
+    },
+    {
+      "title_requested": "Review of Economics and Statistics",
+      "publisher": "MIT Press",
+      "issn_print": "0034-6535",
+      "issn_electronic": "1530-9142",
+      "publisher_journal_url": "https://direct.mit.edu/rest",
+      "publication_status": "laufend",
+      "notes": "Kanonische Direct-MIT-Journalhomepage im direkten Web-Fetch 403; MIT-Press-Shop ist erreichbar.",
+      "sources": [
+        {
+          "url": "https://mitpressjournals.mit.edu/shop/journal/?issn=0034-6535",
+          "supports": "Beide ISSNs und MIT-Press-Verlagsangebot",
+          "source_type": "Publisher"
+        }
+      ],
+      "ezb_fuh": {
+        "search_url": "https://ezb.ur.de/searchres.phtml?bibid=FUH&colors=7&lang=de&jq_type1=KT&jq_term1=Review+of+Economics+and+Statistics",
+        "journal_id": null,
+        "licensed_years": null,
+        "status": "Live-Prüfung durch Elternagent erforderlich; öffentlicher Abruf durch Captcha blockiert"
+      },
+      "access_rights_verified": false
+    },
+    {
+      "title_requested": "Journal of Business Economics",
+      "publisher": "Springer Nature / Springer Gabler",
+      "issn_print": "0044-2372",
+      "issn_electronic": "1861-8928",
+      "publisher_journal_url": "https://link.springer.com/journal/11573",
+      "publication_status": "laufend",
+      "notes": "Fortsetzung der Zeitschrift für Betriebswirtschaft seit 2013; keine zweite unabhängige aktuelle Zeitschrift. Gemeinsamer DOI-/Springer-Journalcode 11573.",
+      "sources": [
+        {
+          "url": "https://link.springer.com/journal/11573",
+          "supports": "Beide ISSNs und Journalplattform",
+          "source_type": "Publisher"
+        },
+        {
+          "url": "https://link.springer.com/article/10.1007/s11573-021-01056-7",
+          "supports": "Springer-Editorial bestätigt Umbenennung ZfB zu JBE 2013",
+          "source_type": "Publisher"
+        }
+      ],
+      "ezb_fuh": {
+        "search_url": "https://ezb.ur.de/searchres.phtml?bibid=FUH&colors=7&lang=de&jq_type1=KT&jq_term1=Journal+of+Business+Economics",
+        "journal_id": null,
+        "licensed_years": null,
+        "status": "Live-Prüfung durch Elternagent erforderlich; öffentlicher Abruf durch Captcha blockiert"
+      },
+      "access_rights_verified": false
+    },
+    {
+      "title_requested": "Zeitschrift für Betriebswirtschaft",
+      "publisher": "Springer Gabler (heute Fortsetzung Journal of Business Economics)",
+      "issn_print": "0044-2372",
+      "issn_electronic": "1861-8928",
+      "publisher_journal_url": "https://link.springer.com/journal/11573",
+      "publication_status": "historischer Titel / fortgesetzt als Journal of Business Economics",
+      "notes": "Als historischen Namen / Alias von Journal of Business Economics führen, um Dubletten zu verhindern. ZfB bis 2012, JBE ab 2013.",
+      "sources": [
+        {
+          "url": "https://publishers.issn.org/resource/ISSN/1861-8928",
+          "supports": "Journal of Business Economics mit Paralleltitel Zeitschrift für Betriebswirtschaft; beide ISSNs",
+          "source_type": "ISSN International Centre"
+        },
+        {
+          "url": "https://link.springer.com/article/10.1007/s11573-021-01056-7",
+          "supports": "Titelwechsel 2013",
+          "source_type": "Publisher"
+        }
+      ],
+      "ezb_fuh": {
+        "search_url": "https://ezb.ur.de/searchres.phtml?bibid=FUH&colors=7&lang=de&jq_type1=KT&jq_term1=Zeitschrift+f%C3%BCr+Betriebswirtschaft",
+        "journal_id": null,
+        "licensed_years": null,
+        "status": "Live-Prüfung durch Elternagent erforderlich; öffentlicher Abruf durch Captcha blockiert"
+      },
+      "access_rights_verified": false
+    },
+    {
+      "title_requested": "Schmalenbach Business Review",
+      "publisher": "Springer Nature / Springer International Publishing; Schmalenbach-Gesellschaft",
+      "issn_print": "1439-2917",
+      "issn_electronic": "2194-072X",
+      "publisher_journal_url": "https://link.springer.com/journal/41464/volumes-and-issues",
+      "publication_status": "eingestellt 2020 / aufgegangen in Schmalenbach Journal of Business Research 2021",
+      "notes": "SBR erscheint seit Ende 2020 nicht mehr eigenständig; Nachfolger ab 2021 SBUR (https://link.springer.com/journal/41471). Nicht mit Zeitschrift für Betriebswirtschaft (ZfB/JBE) verwechseln.",
+      "sources": [
+        {
+          "url": "https://link.springer.com/journal/41464/volumes-and-issues",
+          "supports": "Abgeschlossenes Verlagsarchiv bis Volume 72, Oktober 2020",
+          "source_type": "Publisher"
+        },
+        {
+          "url": "https://portal.issn.org/resource/ISSN/2194-072X",
+          "supports": "Elektronische ISSN, Springer, Archivzeitraum 2000-2020",
+          "source_type": "ISSN International Centre"
+        },
+        {
+          "url": "https://www.portico.org/publishers/springer/?sorting=desc",
+          "supports": "Beide ISSNs und Springer-Zuordnung",
+          "source_type": "Langzeitarchiv"
+        },
+        {
+          "url": "https://link.springer.com/article/10.1007/s41471-021-00112-w",
+          "supports": "Primärquelle zur Fusion / Fortsetzung als Schmalenbach Journal of Business Research ab 2021",
+          "source_type": "Publisher"
+        }
+      ],
+      "ezb_fuh": {
+        "search_url": "https://ezb.ur.de/searchres.phtml?bibid=FUH&colors=7&lang=de&jq_type1=KT&jq_term1=Schmalenbach+Business+Review",
+        "journal_id": null,
+        "licensed_years": null,
+        "status": "Live-Prüfung durch Elternagent erforderlich; öffentlicher Abruf durch Captcha blockiert"
+      },
+      "access_rights_verified": false
+    }
+  ]
+}

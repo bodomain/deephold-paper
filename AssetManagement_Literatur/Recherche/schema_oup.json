@@ -1,0 +1,68 @@
+{
+  "chain": [
+    {
+      "class": "article-link at-sr-article-title-link",
+      "doi_links": [],
+      "tag": "A",
+      "text": "Mutual Fund Competition, Managerial Skill, and Alpha Persistence"
+    },
+    {
+      "class": "sri-title customLink al-title at-sr-item-title-link",
+      "doi_links": [],
+      "tag": "DIV",
+      "text": "Mutual Fund Competition, Managerial Skill, and Alpha Persistence"
+    },
+    {
+      "class": "sr-list al-article-box al-normal clearfix",
+      "doi_links": [
+        "https://doi-org.ub-proxy.fernuni-hagen.de/10.1093/rfs/hhx127"
+      ],
+      "tag": "DIV",
+      "text": "Journal Article Mutual Fund Competition, Managerial Skill, and Alpha Persistence PDF Gerard Hoberg and others The Review of Financial Studies, Volume 31, Issue 5, May 2018, Pages 1896–1929, https://doi-org.ub-proxy.fernuni-hagen.de/10.1093/rfs/hhx127 Published: 06 November 2017 ... PressWeb site next to the link to the final published paper online. Can mutual fund managers generate positive alpha? Can they do so persistently? These are fundamenta"
+    },
+    {
+      "class": "",
+      "doi_links": [
+        "https://doi-org.ub-proxy.fernuni-hagen.de/10.1093/rfs/hhx127",
+        "https://doi-org.ub-proxy.fernuni-hagen.de/10.1093/rfs/hhm049",
+        "https://doi-org.ub-proxy.fernuni-hagen.de/10.1093/rfs/hhw054"
+      ],
+      "tag": "DIV",
+      "text": "Modify your search All resultsImages 1-20 of 500 alpha AND \"mutual fund\" Save search Follow your search Access your saved searches in your account Name your search Save search $(function() { SCM.MyAccount.initSavedSearches(); }); Export title list (.csv) Export title list Your current search results will be used to generate a list of book and journal titles in .csv format. The list will include books and journals that contain journal articles or "
+    },
+    {
+      "class": "page-column page-column--center sr-module al-article-list-group module-listview",
+      "doi_links": [
+        "https://doi-org.ub-proxy.fernuni-hagen.de/10.1093/rfs/hhx127",
+        "https://doi-org.ub-proxy.fernuni-hagen.de/10.1093/rfs/hhm049",
+        "https://doi-org.ub-proxy.fernuni-hagen.de/10.1093/rfs/hhw054"
+      ],
+      "tag": "DIV",
+      "text": "Search results Modify your search All resultsImages 1-20 of 500 alpha AND \"mutual fund\" Save search Follow your search Access your saved searches in your account Name your search Save search $(function() { SCM.MyAccount.initSavedSearches(); }); Export title list (.csv) Export title list Your current search results will be used to generate a list of book and journal titles in .csv format. The list will include books and journals that contain journ"
+    },
+    {
+      "class": "page-column-wrap",
+      "doi_links": [
+        "https://doi-org.ub-proxy.fernuni-hagen.de/10.1093/rfs/hhx127",
+        "https://doi-org.ub-proxy.fernuni-hagen.de/10.1093/rfs/hhm049",
+        "https://doi-org.ub-proxy.fernuni-hagen.de/10.1093/rfs/hhw054"
+      ],
+      "tag": "DIV",
+      "text": "Skip to results Close mobile search navigation Search Results for alpha AND \"mutual fund\" Modify your search Edit your search term, change scope of search Enter search term Full Text Keywords Title Author/Editor/ORCiD Abstract References/Bibliography Select the operation between terms AND OR NOT Edit your search term, change scope of search Enter search term Full Text Keywords Title Author/Editor/ORCiD Abstract References/Bibliography Select the "
+    },
+    {
+      "class": "widget widget-SolrSearch widget-instance-OUP_SearchResults",
+      "doi_links": [
+        "https://doi-org.ub-proxy.fernuni-hagen.de/10.1093/rfs/hhx127",
+        "https://doi-org.ub-proxy.fernuni-hagen.de/10.1093/rfs/hhm049",
+        "https://doi-org.ub-proxy.fernuni-hagen.de/10.1093/rfs/hhw054"
+      ],
+      "tag": "DIV",
+      "text": "var $hdnTotalSearchCount = $('#hdnTotalSearchCount'); if (NTPT_PGEXTRA && $hdnTotalSearchCount.length) { NTPT_PGEXTRA += \"&num_results=\" + $hdnTotalSearchCount.val(); } Skip to results Close mobile search navigation Search Results for alpha AND \"mutual fund\" Modify your search Edit your search term, change scope of search Enter search term Full Text Keywords Title Author/Editor/ORCiD Abstract References/Bibliography Select the operation between t"
+    }
+  ],
+  "count_context": [
+    "results Modify your search All resultsImages 1-20 of 500 alpha AND \"mutual fund\" Save search Follow your search Access your saved search",
+    "er 30 days or 10 uses. You have reached the limit of 10 links within a 30 day period Ad × Discover More "
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "doi": "10.1111/jofi.12289",
+  "rank": 56,
+  "status": "Erfolg",
+  "path": "11_FundFlows_Anlegerverhalten/2016_JENKINSON_Picking_Winners_Investment_Consultants_Re.pdf",
+  "route": "OA",
+  "version": "Autorenfassung",
+  "attempts": [
+    {
+      "url": "https://doi.org/10.2139/ssrn.2327042",
+      "outcome": "HTTP 403"
+    },
+    {
+      "url": "https://finance.business.uconn.edu/wp-content/uploads/sites/723/2014/08/Picking-Winners-Investment-Consultants.pdf",
+      "discovery_source": "University of Connecticut Finance Seminar",
+      "outcome": "404 Client Error: Not Found for url: https://finance.business.uconn.edu/wp-content/uploads/sites/723/2014/08/Picking-Winners-Investment-Consultants.pdf"
+    },
+    {
+      "url": "https://www.stat.berkeley.edu/users/aldous/157/Papers/jenkinson.pdf",
+      "discovery_source": "UC Berkeley",
+      "outcome": "PDF geprüft"
+    }
+  ],
+  "next_step": "",
+  "resolver": "https://doi.org/10.1111/jofi.12289",
+  "oa_index": "Geprüft",
+  "reason": "",
+  "url": "https://www.stat.berkeley.edu/users/aldous/157/Papers/jenkinson.pdf",
+  "pages": 51,
+  "sha256": "9b12938b11df677c38943ac279db0ec2de16b441fe98f8e69e8bf1f6699ef397",
+  "followup_pdf": true,
+  "title_index_followup": "Abrufkandidaten: 0"
+}

@@ -1,0 +1,37 @@
+{
+  "doi": "10.1111/jofi.12547",
+  "rank": 52,
+  "status": "Teilweise",
+  "path": "",
+  "route": "",
+  "version": "",
+  "attempts": [
+    {
+      "url": "https://doi.org/10.1111/jofi.12547",
+      "outcome": "Öffentlicher Hinweis ohne bestätigte offene Verlagslizenz"
+    },
+    {
+      "url": "https://cris.maastrichtuniversity.nl/en/publications/91ff9c71-419e-4477-aca8-641a89ef5dc1",
+      "outcome": "HTTP 403"
+    },
+    {
+      "url": "https://doi.org/10.2139/ssrn.2354905",
+      "outcome": "HTTP 403"
+    },
+    {
+      "url": "https://cris.maastrichtuniversity.nl/files/53404641/Riedl_2017_Why_Do_Investors_Hold_Socially_Responsible.pdf",
+      "discovery_source": "Repositorium Maastricht University",
+      "outcome": "403 Client Error: Forbidden for url: https://cris.maastrichtuniversity.nl/files/53404641/Riedl_2017_Why_Do_Investors_Hold_Socially_Responsible.pdf"
+    },
+    {
+      "url": "https://www.ifo.de/DocDL/cesifo1_wp4403.pdf",
+      "discovery_source": "Repositorium CESifo",
+      "outcome": "PDF-Identität oder Vollständigkeit nicht bestätigt"
+    }
+  ],
+  "next_step": "Manuell über FernUni prüfen",
+  "resolver": "https://doi.org/10.1111/jofi.12547",
+  "oa_index": "Geprüft",
+  "reason": "Kein geprüfter frei abrufbarer Volltext. Lizenzierte Fassung manuell prüfen.",
+  "title_index_followup": "Abrufkandidaten: 0"
+}

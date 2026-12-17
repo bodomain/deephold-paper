@@ -1,0 +1,22 @@
+{
+  "doi": "10.1016/j.jfineco.2023.07.004",
+  "rank": 1,
+  "status": "Erfolg",
+  "path": "16_ML_AI_Portfolio/2023_Kaniel_Machine_learning_the_skill_of_mutual_fund_ma.pdf",
+  "route": "Repositorium",
+  "version": "NBER Working Paper w29723",
+  "attempts": [
+    {
+      "url": "https://www.nber.org/system/files/working_papers/w29723/w29723.pdf",
+      "discovery_source": "https://data.nber.org/nber_paper_chapter_metadata/tsv/ref.tsv",
+      "outcome": "PDF geprüft"
+    }
+  ],
+  "next_step": "",
+  "resolver": "https://doi.org/10.1016/j.jfineco.2023.07.004",
+  "oa_index": "Geprüft",
+  "reason": "",
+  "url": "https://www.nber.org/system/files/working_papers/w29723/w29723.pdf",
+  "pages": 59,
+  "sha256": "c80770911969208932c55b39ced782221a42ba334b8e57ee95199ef577747aea"
+}

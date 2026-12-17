@@ -1,0 +1,32 @@
+{
+  "doi": "10.1017/s0022109012000348",
+  "rank": 149,
+  "status": "Erfolg",
+  "path": "12_Behavioral_Biases_Sentiment/2012_Cici_The_Prevalence_of_the_Disposition_Effect_in_Mu.pdf",
+  "route": "Repositorium",
+  "version": "CFR Working Paper",
+  "attempts": [
+    {
+      "url": "https://doi.org/10.1017/s0022109012000348",
+      "outcome": "Öffentlicher Hinweis ohne bestätigte offene Verlagslizenz"
+    },
+    {
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2441732",
+      "outcome": "HTTP 403"
+    },
+    {
+      "url": "https://www.econstor.eu/bitstream/10419/80434/1/766342948.pdf",
+      "discovery_source": "Repositorium EconStor",
+      "outcome": "PDF geprüft"
+    }
+  ],
+  "next_step": "",
+  "resolver": "https://doi.org/10.1017/s0022109012000348",
+  "oa_index": "Geprüft",
+  "reason": "",
+  "url": "https://www.econstor.eu/bitstream/10419/80434/1/766342948.pdf",
+  "pages": 51,
+  "sha256": "04d79652d1551e580e209cadad7ffccc877d53c88a0ad52e1321074a61e3e7ac",
+  "followup_pdf": true,
+  "title_index_followup": "Abrufkandidaten: 0"
+}

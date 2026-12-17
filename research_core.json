@@ -1,0 +1,2674 @@
+[
+  {
+    "title": "Luck versus Skill in the Cross‐Section of Mutual Fund Returns",
+    "authors": [
+      "EUGENE F. FAMA",
+      "KENNETH R. FRENCH"
+    ],
+    "journal": "The Journal of Finance",
+    "year": 2010,
+    "volume": "65",
+    "issue": "5",
+    "pages": "1915-1947",
+    "doi": "10.1111/j.1540-6261.2010.01598.x",
+    "primary_cluster": "01_Alpha_ExcessReturn",
+    "themes": [
+      "Alpha/Excess Return",
+      "Skill/Timing"
+    ],
+    "asset_classes": [
+      "Aktien"
+    ],
+    "abstract": "Die Studie trennt bei aktiv verwalteten US-Aktienfonds Zufall von dauerhaftem Alpha mithilfe von Bootstrap-Simulationen. Nach Kosten finden sich nur wenige Fonds mit ausreichend hoher erwarteter Überrendite; vor den in der Kostenquote ausgewiesenen Gebühren zeigen sich sowohl überlegene als auch unterlegene Fonds an den Rändern der Verteilung.",
+    "source_url": "https://onlinelibrary.wiley.com/doi/10.1111/j.1540-6261.2010.01598.x",
+    "legal_OA_pdf_url": null,
+    "verified_metadata": true,
+    "candidate_only": false,
+    "existing_pilot": true,
+    "verification_evidence": {
+      "method": "Crossref REST /works/{doi}; publisher-deposited metadata",
+      "url": "https://api.crossref.org/works/10.1111/j.1540-6261.2010.01598.x",
+      "verified_fields": [
+        "doi",
+        "title",
+        "authors",
+        "journal",
+        "year",
+        "volume",
+        "issue",
+        "pages"
+      ],
+      "checked_on": "2026-11-22"
+    },
+    "abstract_type": "Deutsche Paraphrase; aus geprüftem Pilotbestand übernommen"
+  },
+  {
+    "title": "Can Mutual Fund “Stars” Really Pick Stocks? New Evidence from a Bootstrap Analysis",
+    "authors": [
+      "ROBERT KOSOWSKI",
+      "ALLAN TIMMERMANN",
+      "RUSS WERMERS",
+      "HAL WHITE"
+    ],
+    "journal": "The Journal of Finance",
+    "year": 2006,
+    "volume": "61",
+    "issue": "6",
+    "pages": "2551-2595",
+    "doi": "10.1111/j.1540-6261.2006.01015.x",
+    "primary_cluster": "02_Skill_Timing",
+    "themes": [
+      "Alpha/Excess Return",
+      "Skill/Timing"
+    ],
+    "asset_classes": [
+      "Aktien"
+    ],
+    "abstract": "Ein Bootstrap-Verfahren untersucht die Performance US-amerikanischer Aktienfonds von 1975 bis 2002 und berücksichtigt heterogene Risiken sowie nicht normal verteilte Alpha-Schätzungen. Die Autoren finden eine beachtliche Minderheit von Managern, deren Aktienauswahl die Kosten mehr als ausgleicht und deren überlegene Alphas fortbestehen.",
+    "source_url": "https://onlinelibrary.wiley.com/doi/10.1111/j.1540-6261.2006.01015.x",
+    "legal_OA_pdf_url": null,
+    "verified_metadata": true,
+    "candidate_only": false,
+    "existing_pilot": true,
+    "verification_evidence": {
+      "method": "Crossref REST /works/{doi}; publisher-deposited metadata",
+      "url": "https://api.crossref.org/works/10.1111/j.1540-6261.2006.01015.x",
+      "verified_fields": [
+        "doi",
+        "title",
+        "authors",
+        "journal",
+        "year",
+        "volume",
+        "issue",
+        "pages"
+      ],
+      "checked_on": "2026-11-22"
+    },
+    "abstract_type": "Deutsche Paraphrase; aus geprüftem Pilotbestand übernommen"
+  },
+  {
+    "title": "False Discoveries in Mutual Fund Performance: Measuring Luck in Estimated Alphas",
+    "authors": [
+      "LAURENT BARRAS",
+      "OLIVIER SCAILLET",
+      "RUSS WERMERS"
+    ],
+    "journal": "The Journal of Finance",
+    "year": 2010,
+    "volume": "65",
+    "issue": "1",
+    "pages": "179-216",
+    "doi": "10.1111/j.1540-6261.2009.01527.x",
+    "primary_cluster": "04_PerformanceEvaluation_Attribution",
+    "themes": [
+      "Alpha/Excess Return",
+      "Performance Evaluation"
+    ],
+    "asset_classes": [
+      "Aktien"
+    ],
+    "abstract": "Die Autoren korrigieren signifikante Alpha-Schätzungen um zufällige Entdeckungen und unterscheiden Fonds mit negativem, keinem und positivem tatsächlichem Alpha. Etwa drei Viertel der untersuchten Fonds weisen nach Kosten kein Alpha auf; der Anteil fähiger Fonds fällt bis 2006 auf nahezu null. Die Korrektur verbessert zugleich die Identifikation seltener Fonds mit anhaltender Performance.",
+    "source_url": "https://onlinelibrary.wiley.com/doi/10.1111/j.1540-6261.2009.01527.x",
+    "legal_OA_pdf_url": null,
+    "verified_metadata": true,
+    "candidate_only": false,
+    "existing_pilot": true,
+    "verification_evidence": {
+      "method": "Crossref REST /works/{doi}; publisher-deposited metadata",
+      "url": "https://api.crossref.org/works/10.1111/j.1540-6261.2009.01527.x",
+      "verified_fields": [
+        "doi",
+        "title",
+        "authors",
+        "journal",
+        "year",
+        "volume",
+        "issue",
+        "pages"
+      ],
+      "checked_on": "2026-11-22"
+    },
+    "abstract_type": "Deutsche Paraphrase; aus geprüftem Pilotbestand übernommen"
+  },
+  {
+    "title": "Luck versus Skill in the Cross Section of Mutual Fund Returns: Reexamining the Evidence",
+    "authors": [
+      "CAMPBELL R. HARVEY",
+      "YAN LIU"
+    ],
+    "journal": "The Journal of Finance",
+    "year": 2022,
+    "volume": "77",
+    "issue": "3",
+    "pages": "1921-1966",
+    "doi": "10.1111/jofi.13123",
+    "primary_cluster": "04_PerformanceEvaluation_Attribution",
+    "themes": [
+      "Performance Evaluation",
+      "Alpha/Excess Return"
+    ],
+    "asset_classes": [
+      "Aktien"
+    ],
+    "abstract": "Die Studie erklärt, warum die Bootstrap-Analysen von Kosowski et al. und Fama/French zu unterschiedlichen Ergebnissen kommen. In Simulationen verwirft das erste Verfahren die Nullhypothese fehlenden Alphas zu häufig, während das zweite wegen unzureichender Stichprobenziehung tatsächliche Überrenditen übersehen kann. Angepasste Verfahren verbessern die statistischen Eigenschaften der Performance-Tests.",
+    "source_url": "https://onlinelibrary.wiley.com/doi/10.1111/jofi.13123",
+    "legal_OA_pdf_url": null,
+    "verified_metadata": true,
+    "candidate_only": false,
+    "existing_pilot": true,
+    "verification_evidence": {
+      "method": "Crossref REST /works/{doi}; publisher-deposited metadata",
+      "url": "https://api.crossref.org/works/10.1111/jofi.13123",
+      "verified_fields": [
+        "doi",
+        "title",
+        "authors",
+        "journal",
+        "year",
+        "volume",
+        "issue",
+        "pages"
+      ],
+      "checked_on": "2026-11-22"
+    },
+    "abstract_type": "Deutsche Paraphrase; aus geprüftem Pilotbestand übernommen"
+  },
+  {
+    "title": "Time‐Varying Fund Manager Skill",
+    "authors": [
+      "MARCIN KACPERCZYK",
+      "STIJN VAN NIEUWERBURGH",
+      "LAURA VELDKAMP"
+    ],
+    "journal": "The Journal of Finance",
+    "year": 2014,
+    "volume": "69",
+    "issue": "4",
+    "pages": "1455-1484",
+    "doi": "10.1111/jofi.12084",
+    "primary_cluster": "02_Skill_Timing",
+    "themes": [
+      "Skill/Timing",
+      "Alpha/Excess Return"
+    ],
+    "asset_classes": [
+      "Aktien"
+    ],
+    "abstract": "Die Arbeit zeigt, dass dieselben fähigen Fondsmanager in Aufschwüngen vor allem durch Aktienauswahl und in Rezessionen durch Markttiming überzeugen. Ein konjunkturabhängiges Fähigkeitsmaß gewichtet diese beiden Leistungen entsprechend und sagt zukünftige Fondsperformance besser voraus als isolierte Picking- oder Timing-Maße.",
+    "source_url": "https://onlinelibrary.wiley.com/doi/10.1111/jofi.12084",
+    "legal_OA_pdf_url": null,
+    "verified_metadata": true,
+    "candidate_only": false,
+    "existing_pilot": true,
+    "verification_evidence": {
+      "method": "Crossref REST /works/{doi}; publisher-deposited metadata",
+      "url": "https://api.crossref.org/works/10.1111/jofi.12084",
+      "verified_fields": [
+        "doi",
+        "title",
+        "authors",
+        "journal",
+        "year",
+        "volume",
+        "issue",
+        "pages"
+      ],
+      "checked_on": "2026-11-22"
+    },
+    "abstract_type": "Deutsche Paraphrase; aus geprüftem Pilotbestand übernommen"
+  },
+  {
+    "title": "Mutual Fund Performance: An Empirical Decomposition into Stock‐Picking Talent, Style, Transactions Costs, and Expenses",
+    "authors": [
+      "Russ Wermers"
+    ],
+    "journal": "The Journal of Finance",
+    "year": 2000,
+    "volume": "55",
+    "issue": "4",
+    "pages": "1655-1695",
+    "doi": "10.1111/0022-1082.00263",
+    "primary_cluster": "04_PerformanceEvaluation_Attribution",
+    "themes": [
+      "Performance Evaluation",
+      "Alpha/Excess Return"
+    ],
+    "asset_classes": [
+      "Aktien"
+    ],
+    "abstract": "Die Studie zerlegt Fondsperformance anhand von Renditen und Portfoliobeständen in Aktienauswahl, Stil und Kostenkomponenten. Die gehaltenen Aktien schlagen den Markt im Mittel um 1,3 Prozentpunkte jährlich, während die Nettorendite der Fonds etwa einen Prozentpunkt zurückliegt. Nichtaktienbestände, Gebühren und Transaktionskosten erklären die Differenz.",
+    "source_url": "https://onlinelibrary.wiley.com/doi/10.1111/0022-1082.00263",
+    "legal_OA_pdf_url": null,
+    "verified_metadata": true,
+    "candidate_only": false,
+    "existing_pilot": true,
+    "verification_evidence": {
+      "method": "Crossref REST /works/{doi}; publisher-deposited metadata",
+      "url": "https://api.crossref.org/works/10.1111/0022-1082.00263",
+      "verified_fields": [
+        "doi",
+        "title",
+        "authors",
+        "journal",
+        "year",
+        "volume",
+        "issue",
+        "pages"
+      ],
+      "checked_on": "2026-11-22"
+    },
+    "abstract_type": "Deutsche Paraphrase; aus geprüftem Pilotbestand übernommen"
+  },
+  {
+    "title": "Judging Fund Managers by the Company They Keep",
+    "authors": [
+      "RANDOLPH B. COHEN",
+      "JOSHUA D. COVAL",
+      "ĽUBOŠ PÁSTOR"
+    ],
+    "journal": "The Journal of Finance",
+    "year": 2005,
+    "volume": "60",
+    "issue": "3",
+    "pages": "1057-1096",
+    "doi": "10.1111/j.1540-6261.2005.00756.x",
+    "primary_cluster": "04_PerformanceEvaluation_Attribution",
+    "themes": [
+      "Performance Evaluation",
+      "Skill/Timing"
+    ],
+    "asset_classes": [
+      "Aktien"
+    ],
+    "abstract": "Die Autoren bewerten Manager anhand der Ähnlichkeit ihrer Anlageentscheidungen mit denen bereits erfolgreicher Manager. Das Verfahren verbindet historische Renditen und Bestände vieler Fonds und eignet sich zur Rangfolge von Managern. In US-Aktienfonds enthält es zusätzliche Informationen über zukünftige Renditen gegenüber herkömmlichen Performance-Maßen.",
+    "source_url": "https://onlinelibrary.wiley.com/doi/10.1111/j.1540-6261.2005.00756.x",
+    "legal_OA_pdf_url": null,
+    "verified_metadata": true,
+    "candidate_only": false,
+    "existing_pilot": true,
+    "verification_evidence": {
+      "method": "Crossref REST /works/{doi}; publisher-deposited metadata",
+      "url": "https://api.crossref.org/works/10.1111/j.1540-6261.2005.00756.x",
+      "verified_fields": [
+        "doi",
+        "title",
+        "authors",
+        "journal",
+        "year",
+        "volume",
+        "issue",
+        "pages"
+      ],
+      "checked_on": "2026-11-22"
+    },
+    "abstract_type": "Deutsche Paraphrase; aus geprüftem Pilotbestand übernommen"
+  },
+  {
+    "title": "On the Industry Concentration of Actively Managed Equity Mutual Funds",
+    "authors": [
+      "MARCIN KACPERCZYK",
+      "CLEMENS SIALM",
+      "LU ZHENG"
+    ],
+    "journal": "The Journal of Finance",
+    "year": 2005,
+    "volume": "60",
+    "issue": "4",
+    "pages": "1983-2011",
+    "doi": "10.1111/j.1540-6261.2005.00785.x",
+    "primary_cluster": "02_Skill_Timing",
+    "themes": [
+      "Skill/Timing",
+      "Alpha/Excess Return"
+    ],
+    "asset_classes": [
+      "Aktien"
+    ],
+    "abstract": "Die Studie untersucht den Zusammenhang zwischen Branchenkonzentration und Performance aktiv verwalteter US-Fonds von 1984 bis 1999. Stärker konzentrierte Fonds schneiden im Mittel auch nach Kontrolle von Risiko und Anlagestil besser ab. Die Ergebnisse sind mit Informationsvorteilen und höherer Anlagefähigkeit spezialisierter Manager vereinbar.",
+    "source_url": "https://onlinelibrary.wiley.com/doi/10.1111/j.1540-6261.2005.00785.x",
+    "legal_OA_pdf_url": null,
+    "verified_metadata": true,
+    "candidate_only": false,
+    "existing_pilot": true,
+    "verification_evidence": {
+      "method": "Crossref REST /works/{doi}; publisher-deposited metadata",
+      "url": "https://api.crossref.org/works/10.1111/j.1540-6261.2005.00785.x",
+      "verified_fields": [
+        "doi",
+        "title",
+        "authors",
+        "journal",
+        "year",
+        "volume",
+        "issue",
+        "pages"
+      ],
+      "checked_on": "2026-11-22"
+    },
+    "abstract_type": "Deutsche Paraphrase; aus geprüftem Pilotbestand übernommen"
+  },
+  {
+    "title": "On the Timing Ability of Mutual Fund Managers",
+    "authors": [
+      "Nicolas P. B. Bollen",
+      "Jeffrey A. Busse"
+    ],
+    "journal": "The Journal of Finance",
+    "year": 2001,
+    "volume": "56",
+    "issue": "3",
+    "pages": "1075-1094",
+    "doi": "10.1111/0022-1082.00356",
+    "primary_cluster": "02_Skill_Timing",
+    "themes": [
+      "Skill/Timing",
+      "Performance Evaluation"
+    ],
+    "asset_classes": [
+      "Aktien"
+    ],
+    "abstract": "Tests mit täglichen Fondsrenditen finden häufiger Hinweise auf Markttiming-Fähigkeit als Tests mit Monatsdaten und besitzen höhere Teststärke. Vergleiche mit synthetischen Fonds sollen Scheinergebnisse begrenzen. Die Befunde legen nahe, dass ältere Analysen die Timing-Fähigkeit aktiver Fondsmanager unterschätzt haben könnten.",
+    "source_url": "https://onlinelibrary.wiley.com/doi/10.1111/0022-1082.00356",
+    "legal_OA_pdf_url": null,
+    "verified_metadata": true,
+    "candidate_only": false,
+    "existing_pilot": true,
+    "verification_evidence": {
+      "method": "Crossref REST /works/{doi}; publisher-deposited metadata",
+      "url": "https://api.crossref.org/works/10.1111/0022-1082.00356",
+      "verified_fields": [
+        "doi",
+        "title",
+        "authors",
+        "journal",
+        "year",
+        "volume",
+        "issue",
+        "pages"
+      ],
+      "checked_on": "2026-11-22"
+    },
+    "abstract_type": "Deutsche Paraphrase; aus geprüftem Pilotbestand übernommen"
+  },
+  {
+    "title": "On Persistence in Mutual Fund Performance",
+    "authors": [
+      "Mark M. Carhart"
+    ],
+    "journal": "The Journal of Finance",
+    "year": 1997,
+    "volume": "52",
+    "issue": "1",
+    "pages": "57-82",
+    "doi": "10.1111/j.1540-6261.1997.tb03808.x",
+    "primary_cluster": "10_Foundational",
+    "themes": [
+      "Performance Evaluation",
+      "Alpha/Excess Return"
+    ],
+    "asset_classes": [
+      "Aktien"
+    ],
+    "abstract": "In einer Stichprobe ohne Survivorship Bias erklären gemeinsame Renditefaktoren und Fondskosten fast die gesamte Persistenz der durchschnittlichen und risikobereinigten Aktienfondsrenditen. Kurzfristige Gewinnerpersistenz hängt wesentlich mit Aktienmomentum zusammen; unerklärte Persistenz konzentriert sich auf besonders schlechte Fonds. Die Untersuchung liefert wenig Unterstützung für überlegene Aktienauswahlfähigkeiten.",
+    "source_url": "https://onlinelibrary.wiley.com/doi/10.1111/j.1540-6261.1997.tb03808.x",
+    "legal_OA_pdf_url": null,
+    "verified_metadata": true,
+    "candidate_only": false,
+    "existing_pilot": true,
+    "verification_evidence": {
+      "method": "Crossref REST /works/{doi}; publisher-deposited metadata",
+      "url": "https://api.crossref.org/works/10.1111/j.1540-6261.1997.tb03808.x",
+      "verified_fields": [
+        "doi",
+        "title",
+        "authors",
+        "journal",
+        "year",
+        "volume",
+        "issue",
+        "pages"
+      ],
+      "checked_on": "2026-11-22"
+    },
+    "abstract_type": "Deutsche Paraphrase; aus geprüftem Pilotbestand übernommen"
+  },
+  {
+    "doi": "10.1093/rfs/hhp057",
+    "title": "How Active Is Your Fund Manager? A New Measure That Predicts Performance",
+    "authors": [
+      "K. J. Martijn Cremers",
+      "Antti Petajisto"
+    ],
+    "journal": "Review of Financial Studies",
+    "year": 2009,
+    "volume": "22",
+    "issue": "9",
+    "pages": "3329-3365",
+    "primary_cluster": "02_Skill_Timing",
+    "themes": [
+      "Aktives Fondsmanagement",
+      "Managerfähigkeit"
+    ],
+    "asset_classes": [
+      "Aktien"
+    ],
+    "abstract": "Active Share misst den Anteil eines Fondsportfolios, der von den Beständen seiner Benchmark abweicht. Bei US-Aktienfonds prognostiziert ein hoher Wert bessere spätere Performance, während indexnahe aktive Fonds hinter ihren Benchmarks zurückbleiben.",
+    "source_url": "https://academic.oup.com/rfs/article-abstract/22/9/3329/1574080?login=false",
+    "legal_OA_pdf_url": null,
+    "verified_metadata": true,
+    "candidate_only": false,
+    "existing_pilot": false,
+    "verification_evidence": {
+      "method": "Crossref REST /works/{doi}; publisher-deposited metadata",
+      "url": "https://api.crossref.org/works/10.1093/rfs/hhp057",
+      "verified_fields": [
+        "doi",
+        "title",
+        "authors",
+        "journal",
+        "year",
+        "volume",
+        "issue",
+        "pages"
+      ],
+      "checked_on": "2026-11-22",
+      "abstract_source": "https://academic.oup.com/rfs/article-abstract/22/9/3329/1574080?login=false",
+      "abstract_content_checked": true
+    },
+    "abstract_type": "Eigene deutsche Paraphrase",
+    "abstract_language": "de"
+  },
+  {
+    "doi": "10.1016/j.jfineco.2015.05.002",
+    "title": "Measuring skill in the mutual fund industry",
+    "authors": [
+      "Jonathan B. Berk",
+      "Jules H. van Binsbergen"
+    ],
+    "journal": "Journal of Financial Economics",
+    "year": 2015,
+    "volume": "118",
+    "issue": "1",
+    "pages": "1-20",
+    "primary_cluster": "02_Skill_Timing",
+    "themes": [
+      "Aktives Fondsmanagement",
+      "Managerfähigkeit"
+    ],
+    "asset_classes": [
+      "Aktien"
+    ],
+    "abstract": "Die Studie misst Fähigkeit über den in Geldbeträgen geschaffenen Mehrwert statt über Alpha allein. Sie findet große und über längere Zeit anhaltende Unterschiede zwischen Fonds sowie einen Zusammenhang zwischen erkennbarer Fähigkeit, verwaltetem Vermögen und Vergütung.",
+    "source_url": "https://www.sciencedirect.com/science/article/abs/pii/S0304405X15000628",
+    "legal_OA_pdf_url": null,
+    "verified_metadata": true,
+    "candidate_only": false,
+    "existing_pilot": false,
+    "verification_evidence": {
+      "method": "Crossref REST /works/{doi}; publisher-deposited metadata",
+      "url": "https://api.crossref.org/works/10.1016/j.jfineco.2015.05.002",
+      "verified_fields": [
+        "doi",
+        "title",
+        "authors",
+        "journal",
+        "year",
+        "volume",
+        "issue",
+        "pages"
+      ],
+      "checked_on": "2026-11-22",
+      "abstract_source": "https://www.sciencedirect.com/science/article/abs/pii/S0304405X15000628",
+      "abstract_content_checked": true
+    },
+    "abstract_type": "Eigene deutsche Paraphrase",
+    "abstract_language": "de"
+  },
+  {
+    "doi": "10.1111/jofi.12509",
+    "title": "Do Funds Make More When They Trade More?",
+    "authors": [
+      "ĽUBOŠ PÁSTOR",
+      "ROBERT F. STAMBAUGH",
+      "LUCIAN A. TAYLOR"
+    ],
+    "journal": "The Journal of Finance",
+    "year": 2017,
+    "volume": "72",
+    "issue": "4",
+    "pages": "1483-1528",
+    "primary_cluster": "02_Skill_Timing",
+    "themes": [
+      "Aktives Fondsmanagement",
+      "Managerfähigkeit"
+    ],
+    "asset_classes": [
+      "Aktien"
+    ],
+    "abstract": "Aktive Aktienfonds erzielen nach Phasen höherer eigener Handelsaktivität bessere benchmarkbereinigte Renditen. Der Zusammenhang fällt bei weniger liquiden Aktien und bei mutmaßlich fähigeren Fonds stärker aus und spricht für die Nutzung zeitlich wechselnder Anlagechancen.",
+    "source_url": "https://onlinelibrary.wiley.com/doi/10.1111/jofi.12509",
+    "legal_OA_pdf_url": null,
+    "verified_metadata": true,
+    "candidate_only": false,
+    "existing_pilot": false,
+    "verification_evidence": {
+      "method": "Crossref REST /works/{doi}; publisher-deposited metadata",
+      "url": "https://api.crossref.org/works/10.1111/jofi.12509",
+      "verified_fields": [
+        "doi",
+        "title",
+        "authors",
+        "journal",
+        "year",
+        "volume",
+        "issue",
+        "pages"
+      ],
+      "checked_on": "2026-11-22",
+      "abstract_source": "Crossref publisher-deposited abstract",
+      "abstract_content_checked": true
+    },
+    "abstract_type": "Eigene deutsche Paraphrase",
+    "abstract_language": "de"
+  },
+  {
+    "doi": "10.1111/0022-1082.00410",
+    "title": "A First Look at the Accuracy of the CRSP Mutual Fund Database and a Comparison of the CRSP and Morningstar Mutual Fund Databases",
+    "authors": [
+      "Edwin J. Elton",
+      "Martin J. Gruber",
+      "Christopher R. Blake"
+    ],
+    "journal": "The Journal of Finance",
+    "year": 2001,
+    "volume": "56",
+    "issue": "6",
+    "pages": "2415-2430",
+    "primary_cluster": "04_PerformanceEvaluation_Attribution",
+    "themes": [
+      "Aktives Fondsmanagement",
+      "Performancemessung"
+    ],
+    "asset_classes": [
+      "Aktien"
+    ],
+    "abstract": "Die Studie prüft Renditedaten der CRSP-Fondsdatenbank und vergleicht sie mit Morningstar. Fehlende Renditen, fehlerhafte Fusionsmonate und Unterschiede bei kleinen beziehungsweise älteren Fonds können gemessene Fondsperformance nach oben verzerren.",
+    "source_url": "https://onlinelibrary.wiley.com/doi/10.1111/0022-1082.00410",
+    "legal_OA_pdf_url": null,
+    "verified_metadata": true,
+    "candidate_only": false,
+    "existing_pilot": false,
+    "verification_evidence": {
+      "method": "Crossref REST /works/{doi}; publisher-deposited metadata",
+      "url": "https://api.crossref.org/works/10.1111/0022-1082.00410",
+      "verified_fields": [
+        "doi",
+        "title",
+        "authors",
+        "journal",
+        "year",
+        "volume",
+        "issue",
+        "pages"
+      ],
+      "checked_on": "2026-11-22",
+      "abstract_source": "Crossref publisher-deposited abstract",
+      "abstract_content_checked": true
+    },
+    "abstract_type": "Eigene deutsche Paraphrase",
+    "abstract_language": "de"
+  },
+  {
+    "doi": "10.1111/j.1540-6261.2010.01579.x",
+    "title": "Mutual Fund Incubation",
+    "authors": [
+      "RICHARD B. EVANS"
+    ],
+    "journal": "The Journal of Finance",
+    "year": 2010,
+    "volume": "65",
+    "issue": "4",
+    "pages": "1581-1611",
+    "primary_cluster": "04_PerformanceEvaluation_Attribution",
+    "themes": [
+      "Aktives Fondsmanagement",
+      "Performancemessung"
+    ],
+    "asset_classes": [
+      "Aktien"
+    ],
+    "abstract": "Fondsfamilien können zunächst mehrere Fonds privat testen und erst erfolgreiche Varianten öffentlich anbieten. Die außergewöhnliche Performance während dieser Inkubationsphase verschwindet danach und verzerrt historische Renditen; Alters- und Tickerfilter können diese Verzerrung begrenzen.",
+    "source_url": "https://onlinelibrary.wiley.com/doi/10.1111/j.1540-6261.2010.01579.x",
+    "legal_OA_pdf_url": null,
+    "verified_metadata": true,
+    "candidate_only": false,
+    "existing_pilot": false,
+    "verification_evidence": {
+      "method": "Crossref REST /works/{doi}; publisher-deposited metadata",
+      "url": "https://api.crossref.org/works/10.1111/j.1540-6261.2010.01579.x",
+      "verified_fields": [
+        "doi",
+        "title",
+        "authors",
+        "journal",
+        "year",
+        "volume",
+        "issue",
+        "pages"
+      ],
+      "checked_on": "2026-11-22",
+      "abstract_source": "Crossref publisher-deposited abstract",
+      "abstract_content_checked": true
+    },
+    "abstract_type": "Eigene deutsche Paraphrase",
+    "abstract_language": "de"
+  },
+  {
+    "doi": "10.1111/j.1540-6261.1996.tb02690.x",
+    "title": "Measuring Fund Strategy and Performance in Changing Economic Conditions",
+    "authors": [
+      "WAYNE E. FERSON",
+      "RUDI W. SCHADT"
+    ],
+    "journal": "The Journal of Finance",
+    "year": 1996,
+    "volume": "51",
+    "issue": "2",
+    "pages": "425-461",
+    "primary_cluster": "10_Foundational",
+    "themes": [
+      "Aktives Fondsmanagement",
+      "Performancemessung"
+    ],
+    "asset_classes": [
+      "Aktien"
+    ],
+    "abstract": "Bedingte Performancemessung berücksichtigt öffentlich verfügbare Informationen und zeitlich veränderliche Risiken. Die Anwendung auf Investmentfonds zeigt, dass solche Anpassungen konventionelle Timingtests und die Einschätzung durchschnittlicher Fondsperformance wesentlich beeinflussen.",
+    "source_url": "https://onlinelibrary.wiley.com/doi/10.1111/j.1540-6261.1996.tb02690.x",
+    "legal_OA_pdf_url": null,
+    "verified_metadata": true,
+    "candidate_only": false,
+    "existing_pilot": false,
+    "verification_evidence": {
+      "method": "Crossref REST /works/{doi}; publisher-deposited metadata",
+      "url": "https://api.crossref.org/works/10.1111/j.1540-6261.1996.tb02690.x",
+      "verified_fields": [
+        "doi",
+        "title",
+        "authors",
+        "journal",
+        "year",
+        "volume",
+        "issue",
+        "pages"
+      ],
+      "checked_on": "2026-11-22",
+      "abstract_source": "Crossref publisher-deposited abstract",
+      "abstract_content_checked": true
+    },
+    "abstract_type": "Eigene deutsche Paraphrase",
+    "abstract_language": "de"
+  },
+  {
+    "doi": "10.1111/j.1540-6261.2008.01368.x",
+    "title": "Presidential Address: The Cost of Active Investing",
+    "authors": [
+      "KENNETH R. FRENCH"
+    ],
+    "journal": "The Journal of Finance",
+    "year": 2008,
+    "volume": "63",
+    "issue": "4",
+    "pages": "1537-1573",
+    "primary_cluster": "04_PerformanceEvaluation_Attribution",
+    "themes": [
+      "Aktives Fondsmanagement",
+      "Performancemessung"
+    ],
+    "asset_classes": [
+      "Aktien"
+    ],
+    "abstract": "Die Arbeit schätzt Gebühren, Betriebskosten und Handelskosten aktiver US-Aktienanlagen gegenüber einer passiven Anlage. Die Ergebnisse verdeutlichen, wie stark die Suche nach Überrenditen die tatsächlich bei Anlegern verbleibende Rendite verringert.",
+    "source_url": "https://onlinelibrary.wiley.com/doi/10.1111/j.1540-6261.2008.01368.x",
+    "legal_OA_pdf_url": null,
+    "verified_metadata": true,
+    "candidate_only": false,
+    "existing_pilot": false,
+    "verification_evidence": {
+      "method": "Crossref REST /works/{doi}; publisher-deposited metadata",
+      "url": "https://api.crossref.org/works/10.1111/j.1540-6261.2008.01368.x",
+      "verified_fields": [
+        "doi",
+        "title",
+        "authors",
+        "journal",
+        "year",
+        "volume",
+        "issue",
+        "pages"
+      ],
+      "checked_on": "2026-11-22",
+      "abstract_source": "Crossref publisher-deposited abstract",
+      "abstract_content_checked": true
+    },
+    "abstract_type": "Eigene deutsche Paraphrase",
+    "abstract_language": "de"
+  },
+  {
+    "doi": "10.1111/j.1540-6261.1992.tb04692.x",
+    "title": "The Persistence of Mutual Fund Performance",
+    "authors": [
+      "MARK GRINBLATT",
+      "SHERIDAN TITMAN"
+    ],
+    "journal": "The Journal of Finance",
+    "year": 1992,
+    "volume": "47",
+    "issue": "5",
+    "pages": "1977-1984",
+    "primary_cluster": "10_Foundational",
+    "themes": [
+      "Aktives Fondsmanagement",
+      "Performancemessung"
+    ],
+    "asset_classes": [
+      "Aktien"
+    ],
+    "abstract": "Die Arbeit prüft die Fortdauer von Fondsperformance mit Benchmarks, die nach Wertpapiermerkmalen gebildet werden. Die gefundenen beständigen Performanceunterschiede sind mit der Fähigkeit einzelner Manager vereinbar, abnormale Renditen zu erzielen.",
+    "source_url": "https://onlinelibrary.wiley.com/doi/10.1111/j.1540-6261.1992.tb04692.x",
+    "legal_OA_pdf_url": null,
+    "verified_metadata": true,
+    "candidate_only": false,
+    "existing_pilot": false,
+    "verification_evidence": {
+      "method": "Crossref REST /works/{doi}; publisher-deposited metadata",
+      "url": "https://api.crossref.org/works/10.1111/j.1540-6261.1992.tb04692.x",
+      "verified_fields": [
+        "doi",
+        "title",
+        "authors",
+        "journal",
+        "year",
+        "volume",
+        "issue",
+        "pages"
+      ],
+      "checked_on": "2026-11-22",
+      "abstract_source": "Crossref publisher-deposited abstract",
+      "abstract_content_checked": true
+    },
+    "abstract_type": "Eigene deutsche Paraphrase",
+    "abstract_language": "de"
+  },
+  {
+    "doi": "10.1111/0022-1082.00319",
+    "title": "Should Investors Avoid All Actively Managed Mutual Funds? A Study in Bayesian Performance Evaluation",
+    "authors": [
+      "Klaas P. Baks",
+      "Andrew Metrick",
+      "Jessica Wachter"
+    ],
+    "journal": "The Journal of Finance",
+    "year": 2001,
+    "volume": "56",
+    "issue": "1",
+    "pages": "45-85",
+    "primary_cluster": "04_PerformanceEvaluation_Attribution",
+    "themes": [
+      "Aktives Fondsmanagement",
+      "Performancemessung"
+    ],
+    "asset_classes": [
+      "Aktien"
+    ],
+    "abstract": "Ein bayesianisches Verfahren bewertet aktive Fonds aus Sicht eines Anlegers, der zwischen Indexfonds, aktiven Fonds und einer risikofreien Anlage wählt. Selbst ausgesprochen skeptische Vorannahmen über Managerfähigkeit können in der empirischen Anwendung relevante Allokationen zu aktiven Fonds zulassen.",
+    "source_url": "https://onlinelibrary.wiley.com/doi/10.1111/0022-1082.00319",
+    "legal_OA_pdf_url": null,
+    "verified_metadata": true,
+    "candidate_only": false,
+    "existing_pilot": false,
+    "verification_evidence": {
+      "method": "Crossref REST /works/{doi}; publisher-deposited metadata",
+      "url": "https://api.crossref.org/works/10.1111/0022-1082.00319",
+      "verified_fields": [
+        "doi",
+        "title",
+        "authors",
+        "journal",
+        "year",
+        "volume",
+        "issue",
+        "pages"
+      ],
+      "checked_on": "2026-11-22",
+      "abstract_source": "Crossref publisher-deposited abstract",
+      "abstract_content_checked": true
+    },
+    "abstract_type": "Eigene deutsche Paraphrase",
+    "abstract_language": "de"
+  },
+  {
+    "doi": "10.1093/rfs/hhi007",
+    "title": "Short-Term Persistence in Mutual Fund Performance",
+    "authors": [
+      "Nicolas P. B. Bollen",
+      "Jeffrey A. Busse"
+    ],
+    "journal": "Review of Financial Studies",
+    "year": 2005,
+    "volume": "18",
+    "issue": "2",
+    "pages": "569-597",
+    "primary_cluster": "01_Alpha_ExcessReturn",
+    "themes": [
+      "Aktives Fondsmanagement",
+      "Alpha und Persistenz"
+    ],
+    "asset_classes": [
+      "Aktien"
+    ],
+    "abstract": "Mit täglichen Renditen und quartalsweisen Ranglisten finden die Autoren kurzfristige Persistenz bei gut abschneidenden Fonds. Über längere Auswertungszeiträume verschwindet die beobachtete Überrendite, sodass das Messintervall für den Nachweis von Fähigkeit entscheidend ist.",
+    "source_url": "https://academic.oup.com/rfs/article-abstract/18/2/569/1599880",
+    "legal_OA_pdf_url": null,
+    "verified_metadata": true,
+    "candidate_only": false,
+    "existing_pilot": false,
+    "verification_evidence": {
+      "method": "Crossref REST /works/{doi}; publisher-deposited metadata",
+      "url": "https://api.crossref.org/works/10.1093/rfs/hhi007",
+      "verified_fields": [
+        "doi",
+        "title",
+        "authors",
+        "journal",
+        "year",
+        "volume",
+        "issue",
+        "pages"
+      ],
+      "checked_on": "2026-11-22",
+      "abstract_source": "https://academic.oup.com/rfs/article-abstract/18/2/569/1599880",
+      "abstract_content_checked": true
+    },
+    "abstract_type": "Eigene deutsche Paraphrase",
+    "abstract_language": "de"
+  },
+  {
+    "doi": "10.1111/j.1540-6261.1997.tb02724.x",
+    "title": "Measuring Mutual Fund Performance with Characteristic‐Based Benchmarks",
+    "authors": [
+      "KENT DANIEL",
+      "MARK GRINBLATT",
+      "SHERIDAN TITMAN",
+      "RUSS WERMERS"
+    ],
+    "journal": "The Journal of Finance",
+    "year": 1997,
+    "volume": "52",
+    "issue": "3",
+    "pages": "1035-1058",
+    "primary_cluster": "10_Foundational",
+    "themes": [
+      "Aktives Fondsmanagement",
+      "Performancemessung"
+    ],
+    "asset_classes": [
+      "Aktien"
+    ],
+    "abstract": "Bestandsbasierte Benchmarks gleichen Aktien nach Größe, Buch-Markt-Verhältnis und vergangener Rendite ab. Die daraus entwickelten Maße trennen Aktienauswahl von Merkmalstiming und zeigen bei Investmentfonds eher Auswahlfähigkeit als erfolgreiches Timing dieser Merkmale.",
+    "source_url": "https://onlinelibrary.wiley.com/doi/10.1111/j.1540-6261.1997.tb02724.x",
+    "legal_OA_pdf_url": null,
+    "verified_metadata": true,
+    "candidate_only": false,
+    "existing_pilot": false,
+    "verification_evidence": {
+      "method": "Crossref REST /works/{doi}; publisher-deposited metadata",
+      "url": "https://api.crossref.org/works/10.1111/j.1540-6261.1997.tb02724.x",
+      "verified_fields": [
+        "doi",
+        "title",
+        "authors",
+        "journal",
+        "year",
+        "volume",
+        "issue",
+        "pages"
+      ],
+      "checked_on": "2026-11-22",
+      "abstract_source": "Crossref publisher-deposited abstract",
+      "abstract_content_checked": true
+    },
+    "abstract_type": "Eigene deutsche Paraphrase",
+    "abstract_language": "de"
+  },
+  {
+    "doi": "10.1111/j.1540-6261.1968.tb00815.x",
+    "title": "THE PERFORMANCE OF MUTUAL FUNDS IN THE PERIOD 1945–1964",
+    "authors": [
+      "Michael C. Jensen"
+    ],
+    "journal": "The Journal of Finance",
+    "year": 1968,
+    "volume": "23",
+    "issue": "2",
+    "pages": "389-416",
+    "primary_cluster": "10_Foundational",
+    "themes": [
+      "Aktives Fondsmanagement",
+      "Performancemessung"
+    ],
+    "asset_classes": [
+      "Aktien"
+    ],
+    "abstract": null,
+    "source_url": "https://onlinelibrary.wiley.com/doi/10.1111/j.1540-6261.1968.tb00815.x",
+    "legal_OA_pdf_url": null,
+    "verified_metadata": true,
+    "candidate_only": true,
+    "existing_pilot": false,
+    "verification_evidence": {
+      "method": "Crossref REST /works/{doi}; publisher-deposited metadata",
+      "url": "https://api.crossref.org/works/10.1111/j.1540-6261.1968.tb00815.x",
+      "verified_fields": [
+        "doi",
+        "title",
+        "authors",
+        "journal",
+        "year",
+        "volume",
+        "issue",
+        "pages"
+      ],
+      "checked_on": "2026-11-22",
+      "abstract_source": null,
+      "abstract_content_checked": false
+    },
+    "abstract_type": null,
+    "abstract_language": "de"
+  },
+  {
+    "doi": "10.1093/rfs/hhs182",
+    "title": "Mutual Fund's R 2 as Predictor of Performance",
+    "authors": [
+      "Yakov Amihud",
+      "Ruslan Goyenko"
+    ],
+    "journal": "The Review of Financial Studies",
+    "year": 2012,
+    "volume": "26",
+    "issue": "3",
+    "pages": "667-694",
+    "primary_cluster": "02_Skill_Timing",
+    "themes": [
+      "Aktives Fondsmanagement",
+      "Managerfähigkeit"
+    ],
+    "asset_classes": [
+      "Aktien"
+    ],
+    "abstract": "Ein niedriges Bestimmtheitsmaß einer Mehrfaktorregression dient als Maß für eigenständigere Aktienauswahl. Es prognostiziert bessere spätere Fondsperformance, insbesondere zusammen mit einem hohen vergangenen Alpha.",
+    "source_url": "https://academic.oup.com/rfs/article/26/3/667/1593350",
+    "legal_OA_pdf_url": null,
+    "verified_metadata": true,
+    "candidate_only": false,
+    "existing_pilot": false,
+    "verification_evidence": {
+      "method": "Crossref REST /works/{doi}; publisher-deposited metadata",
+      "url": "https://api.crossref.org/works/10.1093/rfs/hhs182",
+      "verified_fields": [
+        "doi",
+        "title",
+        "authors",
+        "journal",
+        "year",
+        "volume",
+        "issue",
+        "pages"
+      ],
+      "checked_on": "2026-11-22",
+      "abstract_source": "Crossref publisher-deposited abstract",
+      "abstract_content_checked": true
+    },
+    "abstract_type": "Eigene deutsche Paraphrase",
+    "abstract_language": "de"
+  },
+  {
+    "doi": "10.1017/s0022109010000426",
+    "title": "Can Mutual Fund Managers Pick Stocks? Evidence from Their Trades Prior to Earnings Announcements",
+    "authors": [
+      "Malcolm Baker",
+      "Lubomir Litov",
+      "Jessica A. Wachter",
+      "Jeffrey Wurgler"
+    ],
+    "journal": "Journal of Financial and Quantitative Analysis",
+    "year": 2010,
+    "volume": "45",
+    "issue": "5",
+    "pages": "1111-1131",
+    "primary_cluster": "02_Skill_Timing",
+    "themes": [
+      "Aktives Fondsmanagement",
+      "Managerfähigkeit"
+    ],
+    "asset_classes": [
+      "Aktien"
+    ],
+    "abstract": "Die Studie untersucht Fondstransaktionen vor Ergebnisbekanntgaben, um die Informationsgrundlage erfolgreicher Aktienauswahl sichtbar zu machen. Zuletzt gekaufte Aktien schlagen zuletzt verkaufte Aktien rund um die folgenden Bekanntgaben; Fondsmanager scheinen dabei Informationen über künftige Unternehmensgewinne zu nutzen.",
+    "source_url": "https://www.cambridge.org/core/product/identifier/S0022109010000426/type/journal_article",
+    "legal_OA_pdf_url": null,
+    "verified_metadata": true,
+    "candidate_only": false,
+    "existing_pilot": false,
+    "verification_evidence": {
+      "method": "Crossref REST /works/{doi}; publisher-deposited metadata",
+      "url": "https://api.crossref.org/works/10.1017/s0022109010000426",
+      "verified_fields": [
+        "doi",
+        "title",
+        "authors",
+        "journal",
+        "year",
+        "volume",
+        "issue",
+        "pages"
+      ],
+      "checked_on": "2026-11-22",
+      "abstract_source": "Crossref publisher-deposited abstract",
+      "abstract_content_checked": true
+    },
+    "abstract_type": "Eigene deutsche Paraphrase",
+    "abstract_language": "de"
+  },
+  {
+    "doi": "10.1093/rof/rfr007",
+    "title": "An Examination of Mutual Fund Timing Ability Using Monthly Holdings Data",
+    "authors": [
+      "Edwin J. Elton",
+      "Martin J. Gruber",
+      "Christopher R. Blake"
+    ],
+    "journal": "Review of Finance",
+    "year": 2012,
+    "volume": "16",
+    "issue": "3",
+    "pages": "619-645",
+    "primary_cluster": "02_Skill_Timing",
+    "themes": [
+      "Aktives Fondsmanagement",
+      "Managerfähigkeit"
+    ],
+    "asset_classes": [
+      "Aktien"
+    ],
+    "abstract": "Monatliche vollständige Fondsbestände ermöglichen Timingtests mit höherer Frequenz und breiterer Wertpapierabdeckung. Positive Ergebnisse eines Einfaktormodells verschwinden bei mehreren Risikofaktoren; insbesondere die Branchenrotation bei Technologieaktien trägt zu negativem Timing bei.",
+    "source_url": "https://academic.oup.com/rof/article/16/3/619/1590729",
+    "legal_OA_pdf_url": null,
+    "verified_metadata": true,
+    "candidate_only": false,
+    "existing_pilot": false,
+    "verification_evidence": {
+      "method": "Crossref REST /works/{doi}; publisher-deposited metadata",
+      "url": "https://api.crossref.org/works/10.1093/rof/rfr007",
+      "verified_fields": [
+        "doi",
+        "title",
+        "authors",
+        "journal",
+        "year",
+        "volume",
+        "issue",
+        "pages"
+      ],
+      "checked_on": "2026-11-22",
+      "abstract_source": "Crossref publisher-deposited abstract",
+      "abstract_content_checked": true
+    },
+    "abstract_type": "Eigene deutsche Paraphrase",
+    "abstract_language": "de"
+  },
+  {
+    "doi": "10.1111/j.1540-6261.2007.01215.x",
+    "title": "Fund Manager Use of Public Information: New Evidence on Managerial Skills",
+    "authors": [
+      "MARCIN KACPERCZYK",
+      "AMIT SERU"
+    ],
+    "journal": "The Journal of Finance",
+    "year": 2007,
+    "volume": "62",
+    "issue": "2",
+    "pages": "485-528",
+    "primary_cluster": "02_Skill_Timing",
+    "themes": [
+      "Aktives Fondsmanagement",
+      "Managerfähigkeit"
+    ],
+    "asset_classes": [
+      "Aktien"
+    ],
+    "abstract": "Die Autoren messen, wie stark Fondsmanager ihre Bestände an Änderungen öffentlicher Informationen ausrichten. Geringere Abhängigkeit von solchen Informationen geht mit besseren Performancemaßen einher und dient als Indikator eigenständiger Informationsverarbeitung.",
+    "source_url": "https://onlinelibrary.wiley.com/doi/10.1111/j.1540-6261.2007.01215.x",
+    "legal_OA_pdf_url": null,
+    "verified_metadata": true,
+    "candidate_only": false,
+    "existing_pilot": false,
+    "verification_evidence": {
+      "method": "Crossref REST /works/{doi}; publisher-deposited metadata",
+      "url": "https://api.crossref.org/works/10.1111/j.1540-6261.2007.01215.x",
+      "verified_fields": [
+        "doi",
+        "title",
+        "authors",
+        "journal",
+        "year",
+        "volume",
+        "issue",
+        "pages"
+      ],
+      "checked_on": "2026-11-22",
+      "abstract_source": "Crossref publisher-deposited abstract",
+      "abstract_content_checked": true
+    },
+    "abstract_type": "Eigene deutsche Paraphrase",
+    "abstract_language": "de"
+  },
+  {
+    "doi": "10.1111/jofi.12140",
+    "title": "The Cross‐Section of Managerial Ability, Incentives, and Risk Preferences",
+    "authors": [
+      "RALPH S.J. KOIJEN"
+    ],
+    "journal": "The Journal of Finance",
+    "year": 2014,
+    "volume": "69",
+    "issue": "3",
+    "pages": "1051-1098",
+    "primary_cluster": "02_Skill_Timing",
+    "themes": [
+      "Aktives Fondsmanagement",
+      "Managerfähigkeit"
+    ],
+    "asset_classes": [
+      "Aktien"
+    ],
+    "abstract": "Ein dynamisches Modell aktiver Fondsmanager verbindet Vergütung, Mittelzuflüsse und zeitlich veränderliche Portfoliorisiken. Die empirische Schätzung zeigt ausgeprägte Unterschiede in Fähigkeit, Risikopräferenzen und leistungsabhängigen Anreizen zwischen Managern.",
+    "source_url": "https://onlinelibrary.wiley.com/doi/10.1111/jofi.12140",
+    "legal_OA_pdf_url": null,
+    "verified_metadata": true,
+    "candidate_only": false,
+    "existing_pilot": false,
+    "verification_evidence": {
+      "method": "Crossref REST /works/{doi}; publisher-deposited metadata",
+      "url": "https://api.crossref.org/works/10.1111/jofi.12140",
+      "verified_fields": [
+        "doi",
+        "title",
+        "authors",
+        "journal",
+        "year",
+        "volume",
+        "issue",
+        "pages"
+      ],
+      "checked_on": "2026-11-22",
+      "abstract_source": "Crossref publisher-deposited abstract",
+      "abstract_content_checked": true
+    },
+    "abstract_type": "Eigene deutsche Paraphrase",
+    "abstract_language": "de"
+  },
+  {
+    "doi": "10.1111/1540-6261.00438",
+    "title": "Leaning for the Tape: Evidence of Gaming Behavior in Equity Mutual Funds",
+    "authors": [
+      "Mark M. Carhart",
+      "Ron Kaniel",
+      "David K. Musto",
+      "Adam V. Reed"
+    ],
+    "journal": "The Journal of Finance",
+    "year": 2002,
+    "volume": "57",
+    "issue": "2",
+    "pages": "661-693",
+    "primary_cluster": "04_PerformanceEvaluation_Attribution",
+    "themes": [
+      "Aktives Fondsmanagement",
+      "Performancemessung"
+    ],
+    "asset_classes": [
+      "Aktien"
+    ],
+    "abstract": "Die Untersuchung findet Hinweise, dass Fondsmanager zum Quartalsende durch späte Käufe bereits gehaltener Aktien deren Kurse anheben. Die resultierende künstliche Performance ist besonders bei kleinen Aktien und starken anlegerseitigen Erfolgsanreizen ausgeprägt.",
+    "source_url": "https://onlinelibrary.wiley.com/doi/10.1111/1540-6261.00438",
+    "legal_OA_pdf_url": null,
+    "verified_metadata": true,
+    "candidate_only": false,
+    "existing_pilot": false,
+    "verification_evidence": {
+      "method": "Crossref REST /works/{doi}; publisher-deposited metadata",
+      "url": "https://api.crossref.org/works/10.1111/1540-6261.00438",
+      "verified_fields": [
+        "doi",
+        "title",
+        "authors",
+        "journal",
+        "year",
+        "volume",
+        "issue",
+        "pages"
+      ],
+      "checked_on": "2026-11-22",
+      "abstract_source": "Crossref publisher-deposited abstract",
+      "abstract_content_checked": true
+    },
+    "abstract_type": "Eigene deutsche Paraphrase",
+    "abstract_language": "de"
+  },
+  {
+    "doi": "10.1111/0022-1082.00397",
+    "title": "Evaluating Mutual Fund Performance",
+    "authors": [
+      "S. P. Kothari",
+      "Jerold B. Warner"
+    ],
+    "journal": "The Journal of Finance",
+    "year": 2001,
+    "volume": "56",
+    "issue": "5",
+    "pages": "1985-2010",
+    "primary_cluster": "04_PerformanceEvaluation_Attribution",
+    "themes": [
+      "Aktives Fondsmanagement",
+      "Performancemessung"
+    ],
+    "asset_classes": [
+      "Aktien"
+    ],
+    "abstract": "Simulierte Fonds mit realistischen Eigenschaften zeigen, dass verbreitete Performancemaße selbst erhebliche abnormale Renditen nur schwach erkennen. Ereignisstudien tatsächlicher Fondsaktienkäufe und -verkäufe können die Teststärke gegenüber reinen Fondsrenditetests erhöhen.",
+    "source_url": "https://onlinelibrary.wiley.com/doi/10.1111/0022-1082.00397",
+    "legal_OA_pdf_url": null,
+    "verified_metadata": true,
+    "candidate_only": false,
+    "existing_pilot": false,
+    "verification_evidence": {
+      "method": "Crossref REST /works/{doi}; publisher-deposited metadata",
+      "url": "https://api.crossref.org/works/10.1111/0022-1082.00397",
+      "verified_fields": [
+        "doi",
+        "title",
+        "authors",
+        "journal",
+        "year",
+        "volume",
+        "issue",
+        "pages"
+      ],
+      "checked_on": "2026-11-22",
+      "abstract_source": "Crossref publisher-deposited abstract",
+      "abstract_content_checked": true
+    },
+    "abstract_type": "Eigene deutsche Paraphrase",
+    "abstract_language": "de"
+  },
+  {
+    "doi": "10.1016/s0304-405x(02)00064-8",
+    "title": "Mutual fund performance and seemingly unrelated assets",
+    "authors": [
+      "Ľuboš Pástor",
+      "Robert F. Stambaugh"
+    ],
+    "journal": "Journal of Financial Economics",
+    "year": 2002,
+    "volume": "63",
+    "issue": "3",
+    "pages": "315-349",
+    "primary_cluster": "04_PerformanceEvaluation_Attribution",
+    "themes": [
+      "Aktives Fondsmanagement",
+      "Performancemessung"
+    ],
+    "asset_classes": [
+      "Aktien"
+    ],
+    "abstract": "Renditen passiver Anlagen außerhalb der eigentlichen Benchmark können Alpha- und Sharpe-Ratio-Schätzungen präziser machen. Die Anwendung auf Aktienfonds führt teilweise zu deutlich anderen Performancemaßen und Ranglisten als herkömmliche Schätzungen.",
+    "source_url": "https://www.sciencedirect.com/science/article/pii/S0304405X02000648",
+    "legal_OA_pdf_url": null,
+    "verified_metadata": true,
+    "candidate_only": false,
+    "existing_pilot": false,
+    "verification_evidence": {
+      "method": "Crossref REST /works/{doi}; publisher-deposited metadata",
+      "url": "https://api.crossref.org/works/10.1016/s0304-405x(02)00064-8",
+      "verified_fields": [
+        "doi",
+        "title",
+        "authors",
+        "journal",
+        "year",
+        "volume",
+        "issue",
+        "pages"
+      ],
+      "checked_on": "2026-11-22",
+      "abstract_source": "https://www.sciencedirect.com/science/article/pii/S0304405X02000648",
+      "abstract_content_checked": true
+    },
+    "abstract_type": "Eigene deutsche Paraphrase",
+    "abstract_language": "de"
+  },
+  {
+    "doi": "10.1016/j.jfineco.2005.05.010",
+    "title": "Investing in mutual funds when returns are predictable☆",
+    "authors": [
+      "D AVRAMOV",
+      "R WERMERS"
+    ],
+    "journal": "Journal of Financial Economics",
+    "year": 2006,
+    "volume": "81",
+    "issue": "2",
+    "pages": "339-377",
+    "primary_cluster": "02_Skill_Timing",
+    "themes": [
+      "Aktives Fondsmanagement",
+      "Managerfähigkeit"
+    ],
+    "asset_classes": [
+      "Aktien"
+    ],
+    "abstract": "Die Autoren bilden Fondsportfolios unter Berücksichtigung vorhersehbarer Managerfähigkeit, Risikoladungen und Benchmarkrenditen. In der empirischen Auswertung trägt insbesondere zeitlich veränderliche Managerfähigkeit zu einer besseren Performance außerhalb des Schätzzeitraums bei.",
+    "source_url": "https://www.sciencedirect.com/science/article/pii/S0304405X06000031",
+    "legal_OA_pdf_url": null,
+    "verified_metadata": true,
+    "candidate_only": false,
+    "existing_pilot": false,
+    "verification_evidence": {
+      "method": "Crossref REST /works/{doi}; publisher-deposited metadata",
+      "url": "https://api.crossref.org/works/10.1016/j.jfineco.2005.05.010",
+      "verified_fields": [
+        "doi",
+        "title",
+        "authors",
+        "journal",
+        "year",
+        "volume",
+        "issue",
+        "pages"
+      ],
+      "checked_on": "2026-11-22",
+      "abstract_source": "https://www.sciencedirect.com/science/article/pii/S0304405X06000031",
+      "abstract_content_checked": true
+    },
+    "abstract_type": "Eigene deutsche Paraphrase",
+    "abstract_language": "de"
+  },
+  {
+    "doi": "10.1093/rfs/hhr001",
+    "title": "Risk Shifting and Mutual Fund Performance",
+    "authors": [
+      "Jennifer Huang",
+      "Clemens Sialm",
+      "Hanjiang Zhang"
+    ],
+    "journal": "Review of Financial Studies",
+    "year": 2011,
+    "volume": "24",
+    "issue": "8",
+    "pages": "2575-2616",
+    "primary_cluster": "02_Skill_Timing",
+    "themes": [
+      "Aktives Fondsmanagement",
+      "Managerfähigkeit"
+    ],
+    "asset_classes": [
+      "Aktien"
+    ],
+    "abstract": "Ein bestandsbasiertes Maß erfasst Veränderungen des Risikos aktiver Fonds. Fonds mit starken Risikoerhöhungen schneiden schlechter ab als Fonds mit stabilen Risiken, was eher auf Anreizprobleme oder geringere Fähigkeit als auf erfolgreiches Timing hinweist.",
+    "source_url": "https://academic.oup.com/rfs/article-abstract/24/8/2575/1570676",
+    "legal_OA_pdf_url": null,
+    "verified_metadata": true,
+    "candidate_only": false,
+    "existing_pilot": false,
+    "verification_evidence": {
+      "method": "Crossref REST /works/{doi}; publisher-deposited metadata",
+      "url": "https://api.crossref.org/works/10.1093/rfs/hhr001",
+      "verified_fields": [
+        "doi",
+        "title",
+        "authors",
+        "journal",
+        "year",
+        "volume",
+        "issue",
+        "pages"
+      ],
+      "checked_on": "2026-11-22",
+      "abstract_source": "https://academic.oup.com/rfs/article-abstract/24/8/2575/1570676",
+      "abstract_content_checked": true
+    },
+    "abstract_type": "Eigene deutsche Paraphrase",
+    "abstract_language": "de"
+  },
+  {
+    "doi": "10.1016/j.jfineco.2006.09.006",
+    "title": "Do mutual funds time the market? Evidence from portfolio holdings",
+    "authors": [
+      "George J. Jiang",
+      "Tong Yao",
+      "Tong Yu"
+    ],
+    "journal": "Journal of Financial Economics",
+    "year": 2007,
+    "volume": "86",
+    "issue": "3",
+    "pages": "724-758",
+    "primary_cluster": "02_Skill_Timing",
+    "themes": [
+      "Aktives Fondsmanagement",
+      "Managerfähigkeit"
+    ],
+    "asset_classes": [
+      "Aktien"
+    ],
+    "abstract": "Neue Timingmaße berechnen Fondsbetas aus tatsächlich gehaltenen Aktien und ihren Gewichten. Diese Bestandsinformationen begrenzen Verzerrungen herkömmlicher Renditetests und liefern empirische Hinweise auf Markttiming aktiver Fonds.",
+    "source_url": "https://www.sciencedirect.com/science/article/abs/pii/S0304405X0700116X",
+    "legal_OA_pdf_url": null,
+    "verified_metadata": true,
+    "candidate_only": false,
+    "existing_pilot": false,
+    "verification_evidence": {
+      "method": "Crossref REST /works/{doi}; publisher-deposited metadata",
+      "url": "https://api.crossref.org/works/10.1016/j.jfineco.2006.09.006",
+      "verified_fields": [
+        "doi",
+        "title",
+        "authors",
+        "journal",
+        "year",
+        "volume",
+        "issue",
+        "pages"
+      ],
+      "checked_on": "2026-11-22",
+      "abstract_source": "https://www.sciencedirect.com/science/article/abs/pii/S0304405X0700116X",
+      "abstract_content_checked": true
+    },
+    "abstract_type": "Eigene deutsche Paraphrase",
+    "abstract_language": "de"
+  },
+  {
+    "doi": "10.1093/rfs/hhl041",
+    "title": "Unobserved Actions of Mutual Funds",
+    "authors": [
+      "Marcin Kacperczyk",
+      "Clemens Sialm",
+      "Lu Zheng"
+    ],
+    "journal": "Review of Financial Studies",
+    "year": 2008,
+    "volume": "21",
+    "issue": "6",
+    "pages": "2379-2416",
+    "primary_cluster": "04_PerformanceEvaluation_Attribution",
+    "themes": [
+      "Aktives Fondsmanagement",
+      "Performancemessung"
+    ],
+    "asset_classes": [
+      "Aktien"
+    ],
+    "abstract": "Die Differenz zwischen tatsächlicher Fondsrendite und der Rendite zuletzt offengelegter Bestände erfasst nicht direkt beobachtete Managementhandlungen. Diese Renditelücke zeigt beständige wertschaffende beziehungsweise wertvernichtende Aktivitäten und prognostiziert spätere Fondsperformance.",
+    "source_url": "https://academic.oup.com/rfs/article-abstract/21/6/2379/1572062?login=true",
+    "legal_OA_pdf_url": null,
+    "verified_metadata": true,
+    "candidate_only": false,
+    "existing_pilot": false,
+    "verification_evidence": {
+      "method": "Crossref REST /works/{doi}; publisher-deposited metadata",
+      "url": "https://api.crossref.org/works/10.1093/rfs/hhl041",
+      "verified_fields": [
+        "doi",
+        "title",
+        "authors",
+        "journal",
+        "year",
+        "volume",
+        "issue",
+        "pages"
+      ],
+      "checked_on": "2026-11-22",
+      "abstract_source": "https://academic.oup.com/rfs/article-abstract/21/6/2379/1572062?login=true",
+      "abstract_content_checked": true
+    },
+    "abstract_type": "Eigene deutsche Paraphrase",
+    "abstract_language": "de"
+  },
+  {
+    "doi": "10.1093/rfs/hhm049",
+    "title": "Estimating the Dynamics of Mutual Fund Alphas and Betas",
+    "authors": [
+      "Harry Mamaysky",
+      "Matthew Spiegel",
+      "Hong Zhang"
+    ],
+    "journal": "Review of Financial Studies",
+    "year": 2008,
+    "volume": "21",
+    "issue": "1",
+    "pages": "233-264",
+    "primary_cluster": "04_PerformanceEvaluation_Attribution",
+    "themes": [
+      "Aktives Fondsmanagement",
+      "Performancemessung"
+    ],
+    "asset_classes": [
+      "Aktien"
+    ],
+    "abstract": "Ein Kalmanfilter verfolgt zeitlich veränderliche Faktorladungen und Alphas aktiver Fonds. Gegenüber herkömmlichen Regressionsmodellen verbessert er Prognosen und begrenzt fälschliche Fähigkeitsnachweise bei dynamischen Risiken.",
+    "source_url": "https://academic.oup.com/rfs/article-abstract/21/1/233/1575478?login=true",
+    "legal_OA_pdf_url": null,
+    "verified_metadata": true,
+    "candidate_only": false,
+    "existing_pilot": false,
+    "verification_evidence": {
+      "method": "Crossref REST /works/{doi}; publisher-deposited metadata",
+      "url": "https://api.crossref.org/works/10.1093/rfs/hhm049",
+      "verified_fields": [
+        "doi",
+        "title",
+        "authors",
+        "journal",
+        "year",
+        "volume",
+        "issue",
+        "pages"
+      ],
+      "checked_on": "2026-11-22",
+      "abstract_source": "https://academic.oup.com/rfs/article-abstract/21/1/233/1575478?login=true",
+      "abstract_content_checked": true
+    },
+    "abstract_type": "Eigene deutsche Paraphrase",
+    "abstract_language": "de"
+  },
+  {
+    "doi": "10.1257/0002828043052277",
+    "title": "Does Fund Size Erode Mutual Fund Performance? The Role of Liquidity and Organization",
+    "authors": [
+      "Joseph Chen",
+      "Harrison Hong",
+      "Ming Huang",
+      "Jeffrey D Kubik"
+    ],
+    "journal": "American Economic Review",
+    "year": 2004,
+    "volume": "94",
+    "issue": "5",
+    "pages": "1276-1302",
+    "primary_cluster": "02_Skill_Timing",
+    "themes": [
+      "Aktives Fondsmanagement",
+      "Managerfähigkeit"
+    ],
+    "asset_classes": [
+      "Aktien"
+    ],
+    "abstract": "Die Rendite aktiver Fonds nimmt mit dem zuvor verwalteten Vermögen ab, besonders bei kleinen und illiquiden Aktien. Die Ergebnisse verbinden Kapazitätsgrenzen mit Liquiditäts- und Organisationsproblemen, während größere Fondsfamilien nicht dieselben Nachteile aufweisen.",
+    "source_url": "https://pubs.aeaweb.org/doi/10.1257/0002828043052277",
+    "legal_OA_pdf_url": null,
+    "verified_metadata": true,
+    "candidate_only": false,
+    "existing_pilot": false,
+    "verification_evidence": {
+      "method": "Crossref REST /works/{doi}; publisher-deposited metadata",
+      "url": "https://api.crossref.org/works/10.1257/0002828043052277",
+      "verified_fields": [
+        "doi",
+        "title",
+        "authors",
+        "journal",
+        "year",
+        "volume",
+        "issue",
+        "pages"
+      ],
+      "checked_on": "2026-11-22",
+      "abstract_source": "Crossref publisher-deposited abstract",
+      "abstract_content_checked": true
+    },
+    "abstract_type": "Eigene deutsche Paraphrase",
+    "abstract_language": "de"
+  },
+  {
+    "doi": "10.1086/322088",
+    "title": "The Geography of Investment: Informed Trading and Asset Prices",
+    "authors": [
+      "Joshua D. Coval",
+      "Tobias J. Moskowitz"
+    ],
+    "journal": "Journal of Political Economy",
+    "year": 2001,
+    "volume": "109",
+    "issue": "4",
+    "pages": "811-841",
+    "primary_cluster": "02_Skill_Timing",
+    "themes": [
+      "Aktives Fondsmanagement",
+      "Managerfähigkeit"
+    ],
+    "asset_classes": [
+      "Aktien"
+    ],
+    "abstract": "Fondsmanager erzielen bei geografisch nahe gelegenen Unternehmen höhere abnormale Renditen. Die Muster sind mit lokalen Informationsvorteilen vereinbar und fallen bei bestimmten Fonds mit konzentrierten regionalen Anlagen besonders deutlich aus.",
+    "source_url": "https://www.journals.uchicago.edu/doi/abs/10.1086/322088",
+    "legal_OA_pdf_url": null,
+    "verified_metadata": true,
+    "candidate_only": false,
+    "existing_pilot": false,
+    "verification_evidence": {
+      "method": "Crossref REST /works/{doi}; publisher-deposited metadata",
+      "url": "https://api.crossref.org/works/10.1086/322088",
+      "verified_fields": [
+        "doi",
+        "title",
+        "authors",
+        "journal",
+        "year",
+        "volume",
+        "issue",
+        "pages"
+      ],
+      "checked_on": "2026-11-22",
+      "abstract_source": "https://www.journals.uchicago.edu/doi/abs/10.1086/322088",
+      "abstract_content_checked": true
+    },
+    "abstract_type": "Eigene deutsche Paraphrase",
+    "abstract_language": "de"
+  },
+  {
+    "doi": "10.1093/rof/rfm018",
+    "title": "Improved Forecasting of Mutual Fund Alphas and Betas",
+    "authors": [
+      "Harry Mamaysky",
+      "Matthew Spiegel",
+      "Hong Zhang"
+    ],
+    "journal": "Review of Finance",
+    "year": 2007,
+    "volume": "11",
+    "issue": "3",
+    "pages": "359-400",
+    "primary_cluster": "04_PerformanceEvaluation_Attribution",
+    "themes": [
+      "Aktives Fondsmanagement",
+      "Performancemessung"
+    ],
+    "asset_classes": [
+      "Aktien"
+    ],
+    "abstract": "Vergangene Prognosequalität dient als Filter, bevor ein Modell für einen bestimmten Fonds weitere Alpha-Prognosen abgeben darf. Die Verbindung solcher Rücktests mit unterschiedlichen Schätzverfahren verbessert die Prognose späterer Fondsperformance und reduziert extreme Rangplätze aufgrund von Schätzfehlern.",
+    "source_url": "https://academic.oup.com/rof/article/11/3/359/1597630",
+    "legal_OA_pdf_url": null,
+    "verified_metadata": true,
+    "candidate_only": false,
+    "existing_pilot": false,
+    "verification_evidence": {
+      "method": "Crossref REST /works/{doi}; publisher-deposited metadata",
+      "url": "https://api.crossref.org/works/10.1093/rof/rfm018",
+      "verified_fields": [
+        "doi",
+        "title",
+        "authors",
+        "journal",
+        "year",
+        "volume",
+        "issue",
+        "pages"
+      ],
+      "checked_on": "2026-11-22",
+      "abstract_source": "Crossref publisher-deposited abstract",
+      "abstract_content_checked": true
+    },
+    "abstract_type": "Eigene deutsche Paraphrase",
+    "abstract_language": "de"
+  },
+  {
+    "doi": "10.1111/j.1540-6261.2008.01417.x",
+    "title": "How Does Size Affect Mutual Fund Behavior?",
+    "authors": [
+      "JOSHUA M. POLLET",
+      "MUNGO WILSON"
+    ],
+    "journal": "The Journal of Finance",
+    "year": 2008,
+    "volume": "63",
+    "issue": "6",
+    "pages": "2941-2969",
+    "primary_cluster": "02_Skill_Timing",
+    "themes": [
+      "Aktives Fondsmanagement",
+      "Managerfähigkeit"
+    ],
+    "asset_classes": [
+      "Aktien"
+    ],
+    "abstract": "Die Arbeit untersucht, wie wachsende Vermögen die Portfoliowahl aktiver Fonds verändern. Große Fonds und Small-Cap-Fonds reagieren häufiger mit breiterer Diversifikation, die besonders bei Small-Cap-Fonds mit besserer Performance zusammenhängt.",
+    "source_url": "https://onlinelibrary.wiley.com/doi/10.1111/j.1540-6261.2008.01417.x",
+    "legal_OA_pdf_url": null,
+    "verified_metadata": true,
+    "candidate_only": false,
+    "existing_pilot": false,
+    "verification_evidence": {
+      "method": "Crossref REST /works/{doi}; publisher-deposited metadata",
+      "url": "https://api.crossref.org/works/10.1111/j.1540-6261.2008.01417.x",
+      "verified_fields": [
+        "doi",
+        "title",
+        "authors",
+        "journal",
+        "year",
+        "volume",
+        "issue",
+        "pages"
+      ],
+      "checked_on": "2026-11-22",
+      "abstract_source": "Crossref publisher-deposited abstract",
+      "abstract_content_checked": true
+    },
+    "abstract_type": "Eigene deutsche Paraphrase",
+    "abstract_language": "de"
+  },
+  {
+    "doi": "10.1016/j.jfineco.2008.02.011",
+    "title": "Performance evaluation and self-designated benchmark indexes in the mutual fund industry",
+    "authors": [
+      "Berk A. Sensoy"
+    ],
+    "journal": "Journal of Financial Economics",
+    "year": 2009,
+    "volume": "92",
+    "issue": "1",
+    "pages": "25-39",
+    "primary_cluster": "04_PerformanceEvaluation_Attribution",
+    "themes": [
+      "Aktives Fondsmanagement",
+      "Performancemessung"
+    ],
+    "asset_classes": [
+      "Aktien"
+    ],
+    "abstract": "Viele US-Aktienfonds benennen im Prospekt Vergleichsindizes, die nicht ihrem tatsächlichen Anlagestil entsprechen. Die Performance gegenüber solchen Benchmarks beeinflusst dennoch die Mittelzuflüsse und ist mit strategischer Benchmarkwahl durch Fonds vereinbar.",
+    "source_url": "https://www.sciencedirect.com/science/article/pii/S0304405X08002109",
+    "legal_OA_pdf_url": null,
+    "verified_metadata": true,
+    "candidate_only": false,
+    "existing_pilot": false,
+    "verification_evidence": {
+      "method": "Crossref REST /works/{doi}; publisher-deposited metadata",
+      "url": "https://api.crossref.org/works/10.1016/j.jfineco.2008.02.011",
+      "verified_fields": [
+        "doi",
+        "title",
+        "authors",
+        "journal",
+        "year",
+        "volume",
+        "issue",
+        "pages"
+      ],
+      "checked_on": "2026-11-22",
+      "abstract_source": "https://www.sciencedirect.com/science/article/pii/S0304405X08002109",
+      "abstract_content_checked": true
+    },
+    "abstract_type": "Eigene deutsche Paraphrase",
+    "abstract_language": "de"
+  },
+  {
+    "doi": "10.1093/rapstu/rat005",
+    "title": "Does Active Management Pay? New International Evidence",
+    "authors": [
+      "Alexander Dyck",
+      "Karl V. Lins",
+      "Lukasz Pomorski"
+    ],
+    "journal": "The Review of Asset Pricing Studies",
+    "year": 2013,
+    "volume": "3",
+    "issue": "2",
+    "pages": "200-228",
+    "primary_cluster": "01_Alpha_ExcessReturn",
+    "themes": [
+      "Aktives Fondsmanagement",
+      "Alpha und Persistenz"
+    ],
+    "asset_classes": [
+      "Aktien"
+    ],
+    "abstract": "Die internationale Untersuchung institutioneller Portfolios vergleicht aktive und passive Verwaltung. Aktives Management erzielt außerhalb der USA, besonders in Schwellenländern, höhere Renditen; der Nutzen hängt somit von Markteffizienz und Anlegerkompetenz ab.",
+    "source_url": "https://academic.oup.com/raps/article-abstract/3/2/200/1508552",
+    "legal_OA_pdf_url": null,
+    "verified_metadata": true,
+    "candidate_only": false,
+    "existing_pilot": false,
+    "verification_evidence": {
+      "method": "Crossref REST /works/{doi}; publisher-deposited metadata",
+      "url": "https://api.crossref.org/works/10.1093/rapstu/rat005",
+      "verified_fields": [
+        "doi",
+        "title",
+        "authors",
+        "journal",
+        "year",
+        "volume",
+        "issue",
+        "pages"
+      ],
+      "checked_on": "2026-11-22",
+      "abstract_source": "https://academic.oup.com/raps/article-abstract/3/2/200/1508552",
+      "abstract_content_checked": true
+    },
+    "abstract_type": "Eigene deutsche Paraphrase",
+    "abstract_language": "de"
+  },
+  {
+    "doi": "10.1111/jofi.12048",
+    "title": "Mutual Fund Performance and the Incentive to Generate Alpha",
+    "authors": [
+      "DIANE DEL GUERCIO",
+      "JONATHAN REUTER"
+    ],
+    "journal": "The Journal of Finance",
+    "year": 2014,
+    "volume": "69",
+    "issue": "4",
+    "pages": "1673-1704",
+    "primary_cluster": "01_Alpha_ExcessReturn",
+    "themes": [
+      "Aktives Fondsmanagement",
+      "Alpha und Persistenz"
+    ],
+    "asset_classes": [
+      "Aktien"
+    ],
+    "abstract": "Die Studie trennt direkt vertriebene Fonds von über Vermittler verkauften Fonds. Wo Anleger stärker auf risikobereinigte Renditen reagieren, investieren Anbieter mehr in aktives Management; die Unterperformance gegenüber Indexfonds konzentriert sich auf den Vermittlervertrieb.",
+    "source_url": "https://onlinelibrary.wiley.com/doi/10.1111/jofi.12048",
+    "legal_OA_pdf_url": null,
+    "verified_metadata": true,
+    "candidate_only": false,
+    "existing_pilot": false,
+    "verification_evidence": {
+      "method": "Crossref REST /works/{doi}; publisher-deposited metadata",
+      "url": "https://api.crossref.org/works/10.1111/jofi.12048",
+      "verified_fields": [
+        "doi",
+        "title",
+        "authors",
+        "journal",
+        "year",
+        "volume",
+        "issue",
+        "pages"
+      ],
+      "checked_on": "2026-11-22",
+      "abstract_source": "Crossref publisher-deposited abstract",
+      "abstract_content_checked": true
+    },
+    "abstract_type": "Eigene deutsche Paraphrase",
+    "abstract_language": "de"
+  },
+  {
+    "doi": "10.1016/j.jfineco.2014.11.008",
+    "title": "Scale and skill in active management",
+    "authors": [
+      "Ľuboš Pástor",
+      "Robert F. Stambaugh",
+      "Lucian A. Taylor"
+    ],
+    "journal": "Journal of Financial Economics",
+    "year": 2015,
+    "volume": "116",
+    "issue": "1",
+    "pages": "23-45",
+    "primary_cluster": "02_Skill_Timing",
+    "themes": [
+      "Aktives Fondsmanagement",
+      "Managerfähigkeit"
+    ],
+    "asset_classes": [
+      "Aktien"
+    ],
+    "abstract": "Mit wachsender aktiver Fondsbranche sinkt die Fähigkeit einzelner Fonds, passive Benchmarks zu schlagen. Zugleich steigen die geschätzten Fähigkeiten über die Zeit, ohne dass sich dies angesichts des Branchenwachstums entsprechend in den beobachteten Renditen niederschlägt.",
+    "source_url": "https://www.sciencedirect.com/science/article/pii/S0304405X14002542",
+    "legal_OA_pdf_url": null,
+    "verified_metadata": true,
+    "candidate_only": false,
+    "existing_pilot": false,
+    "verification_evidence": {
+      "method": "Crossref REST /works/{doi}; publisher-deposited metadata",
+      "url": "https://api.crossref.org/works/10.1016/j.jfineco.2014.11.008",
+      "verified_fields": [
+        "doi",
+        "title",
+        "authors",
+        "journal",
+        "year",
+        "volume",
+        "issue",
+        "pages"
+      ],
+      "checked_on": "2026-11-22",
+      "abstract_source": "https://www.sciencedirect.com/science/article/pii/S0304405X14002542",
+      "abstract_content_checked": true
+    },
+    "abstract_type": "Eigene deutsche Paraphrase",
+    "abstract_language": "de"
+  },
+  {
+    "doi": "10.1093/rfs/hhl008",
+    "title": "Does Motivation Matter When Assessing Trade Performance? An Analysis of Mutual Funds",
+    "authors": [
+      "Gordon J. Alexander",
+      "Gjergji Cici",
+      "Scott Gibson"
+    ],
+    "journal": "Review of Financial Studies",
+    "year": 2007,
+    "volume": "20",
+    "issue": "1",
+    "pages": "125-150",
+    "primary_cluster": "02_Skill_Timing",
+    "themes": [
+      "Aktives Fondsmanagement",
+      "Managerfähigkeit"
+    ],
+    "asset_classes": [
+      "Aktien"
+    ],
+    "abstract": "Die Studie unterscheidet bewertungsgetriebene Transaktionen von Geschäften, die durch Anlegerzuflüsse oder Rückgaben ausgelöst werden. Käufe gegen starke Abflüsse weisen deutlich bessere spätere Renditen auf als Käufe zur Anlage überschüssiger Liquidität.",
+    "source_url": "https://academic.oup.com/rfs/article-abstract/20/1/125/1588222",
+    "legal_OA_pdf_url": null,
+    "verified_metadata": true,
+    "candidate_only": false,
+    "existing_pilot": false,
+    "verification_evidence": {
+      "method": "Crossref REST /works/{doi}; publisher-deposited metadata",
+      "url": "https://api.crossref.org/works/10.1093/rfs/hhl008",
+      "verified_fields": [
+        "doi",
+        "title",
+        "authors",
+        "journal",
+        "year",
+        "volume",
+        "issue",
+        "pages"
+      ],
+      "checked_on": "2026-11-22",
+      "abstract_source": "https://academic.oup.com/rfs/article-abstract/20/1/125/1588222",
+      "abstract_content_checked": true
+    },
+    "abstract_type": "Eigene deutsche Paraphrase",
+    "abstract_language": "de"
+  },
+  {
+    "doi": "10.1086/592415",
+    "title": "The Small World of Investing: Board Connections and Mutual Fund Returns",
+    "authors": [
+      "Lauren Cohen",
+      "Andrea Frazzini",
+      "Christopher Malloy"
+    ],
+    "journal": "Journal of Political Economy",
+    "year": 2008,
+    "volume": "116",
+    "issue": "5",
+    "pages": "951-979",
+    "primary_cluster": "02_Skill_Timing",
+    "themes": [
+      "Aktives Fondsmanagement",
+      "Managerfähigkeit"
+    ],
+    "asset_classes": [
+      "Aktien"
+    ],
+    "abstract": "Gemeinsame Bildungsnetzwerke verbinden Fondsmanager mit Unternehmensleitungsorganen. Manager gewichten verbundene Unternehmen stärker und erzielen mit diesen Beteiligungen bessere Renditen, insbesondere rund um Unternehmensnachrichten, was für Informationsvorteile durch Netzwerke spricht.",
+    "source_url": "https://www.journals.uchicago.edu/doi/full/10.1086/592415?mobileUi=0",
+    "legal_OA_pdf_url": null,
+    "verified_metadata": true,
+    "candidate_only": false,
+    "existing_pilot": false,
+    "verification_evidence": {
+      "method": "Crossref REST /works/{doi}; publisher-deposited metadata",
+      "url": "https://api.crossref.org/works/10.1086/592415",
+      "verified_fields": [
+        "doi",
+        "title",
+        "authors",
+        "journal",
+        "year",
+        "volume",
+        "issue",
+        "pages"
+      ],
+      "checked_on": "2026-11-22",
+      "abstract_source": "https://www.journals.uchicago.edu/doi/full/10.1086/592415?mobileUi=0",
+      "abstract_content_checked": true
+    },
+    "abstract_type": "Eigene deutsche Paraphrase",
+    "abstract_language": "de"
+  },
+  {
+    "doi": "10.1016/j.jfineco.2016.02.008",
+    "title": "Indexing and active fund management: International evidence",
+    "authors": [
+      "Martijn Cremers",
+      "Miguel A. Ferreira",
+      "Pedro Matos",
+      "Laura Starks"
+    ],
+    "journal": "Journal of Financial Economics",
+    "year": 2016,
+    "volume": "120",
+    "issue": "3",
+    "pages": "539-560",
+    "primary_cluster": "01_Alpha_ExcessReturn",
+    "themes": [
+      "Aktives Fondsmanagement",
+      "Alpha und Persistenz"
+    ],
+    "asset_classes": [
+      "Aktien"
+    ],
+    "abstract": "Internationale Fondsdaten zeigen, dass explizite Indexfonds den Wettbewerb unter aktiven Anbietern verstärken. In Märkten mit mehr solcher Konkurrenz sind aktive Fonds eigenständiger, kostengünstiger und weisen höhere Alphas auf als in Märkten mit stärkerem verdecktem Indexieren.",
+    "source_url": "https://novaresearch.unl.pt/en/publications/indexing-and-active-fund-management-international-evidence/",
+    "legal_OA_pdf_url": null,
+    "verified_metadata": true,
+    "candidate_only": false,
+    "existing_pilot": false,
+    "verification_evidence": {
+      "method": "Crossref REST /works/{doi}; publisher-deposited metadata",
+      "url": "https://api.crossref.org/works/10.1016/j.jfineco.2016.02.008",
+      "verified_fields": [
+        "doi",
+        "title",
+        "authors",
+        "journal",
+        "year",
+        "volume",
+        "issue",
+        "pages"
+      ],
+      "checked_on": "2026-11-22",
+      "abstract_source": "https://novaresearch.unl.pt/en/publications/indexing-and-active-fund-management-international-evidence/",
+      "abstract_content_checked": true
+    },
+    "abstract_type": "Eigene deutsche Paraphrase",
+    "abstract_language": "de"
+  },
+  {
+    "doi": "10.1016/j.jfineco.2016.08.003",
+    "title": "Patient capital outperformance: The investment skill of high active share managers who trade infrequently",
+    "authors": [
+      "Martijn Cremers",
+      "Ankur Pareek"
+    ],
+    "journal": "Journal of Financial Economics",
+    "year": 2016,
+    "volume": "122",
+    "issue": "2",
+    "pages": "288-306",
+    "primary_cluster": "02_Skill_Timing",
+    "themes": [
+      "Aktives Fondsmanagement",
+      "Managerfähigkeit"
+    ],
+    "asset_classes": [
+      "Aktien"
+    ],
+    "abstract": "Hohe Abweichungen vom Benchmarkportfolio gehen vor allem dann mit Überrenditen einher, wenn Manager ihre Aktien lange halten. Häufig handelnde Fonds schneiden dagegen auch bei hohem Active Share schwächer ab; die Kombination von Aktivität und Geduld ist daher entscheidend.",
+    "source_url": "https://www.sciencedirect.com/science/article/abs/pii/S0304405X16301441",
+    "legal_OA_pdf_url": null,
+    "verified_metadata": true,
+    "candidate_only": false,
+    "existing_pilot": false,
+    "verification_evidence": {
+      "method": "Crossref REST /works/{doi}; publisher-deposited metadata",
+      "url": "https://api.crossref.org/works/10.1016/j.jfineco.2016.08.003",
+      "verified_fields": [
+        "doi",
+        "title",
+        "authors",
+        "journal",
+        "year",
+        "volume",
+        "issue",
+        "pages"
+      ],
+      "checked_on": "2026-11-22",
+      "abstract_source": "https://www.sciencedirect.com/science/article/abs/pii/S0304405X16301441",
+      "abstract_content_checked": true
+    },
+    "abstract_type": "Eigene deutsche Paraphrase",
+    "abstract_language": "de"
+  },
+  {
+    "doi": "10.2469/faj.v69.n1.6",
+    "title": "Shedding Light on “Invisible” Costs: Trading Costs and Mutual Fund Performance",
+    "authors": [
+      "Roger Edelen",
+      "Richard Evans",
+      "Gregory Kadlec"
+    ],
+    "journal": "Financial Analysts Journal",
+    "year": 2013,
+    "volume": "69",
+    "issue": "1",
+    "pages": "33-44",
+    "primary_cluster": "04_PerformanceEvaluation_Attribution",
+    "themes": [
+      "Aktives Fondsmanagement",
+      "Performancemessung"
+    ],
+    "asset_classes": [
+      "Aktien"
+    ],
+    "abstract": "Anhand von Fondsbeständen und Transaktionsdaten werden Handelskosten einschließlich ihrer Preiswirkung geschätzt. Diese oft wenig sichtbaren Kosten belasten die Performance und lassen sich näherungsweise durch einen um Positionsgrößen bereinigten Portfolioumschlag abbilden.",
+    "source_url": "https://www.tandfonline.com/doi/abs/10.2469/faj.v69.n1.6",
+    "legal_OA_pdf_url": null,
+    "verified_metadata": true,
+    "candidate_only": false,
+    "existing_pilot": false,
+    "verification_evidence": {
+      "method": "Crossref REST /works/{doi}; publisher-deposited metadata",
+      "url": "https://api.crossref.org/works/10.2469/faj.v69.n1.6",
+      "verified_fields": [
+        "doi",
+        "title",
+        "authors",
+        "journal",
+        "year",
+        "volume",
+        "issue",
+        "pages"
+      ],
+      "checked_on": "2026-11-22",
+      "abstract_source": "https://www.tandfonline.com/doi/abs/10.2469/faj.v69.n1.6",
+      "abstract_content_checked": true
+    },
+    "abstract_type": "Eigene deutsche Paraphrase",
+    "abstract_language": "de"
+  },
+  {
+    "doi": "10.2307/2676208",
+    "title": "The Value of Active Mutual Fund Management: An Examination of the Stockholdings and Trades of Fund Managers",
+    "authors": [
+      "Hsiu-Lang Chen",
+      "Narasimhan Jegadeesh",
+      "Russ Wermers"
+    ],
+    "journal": "The Journal of Financial and Quantitative Analysis",
+    "year": 2000,
+    "volume": "35",
+    "issue": "3",
+    "pages": "343",
+    "primary_cluster": "02_Skill_Timing",
+    "themes": [
+      "Aktives Fondsmanagement",
+      "Managerfähigkeit"
+    ],
+    "asset_classes": [
+      "Aktien"
+    ],
+    "abstract": "Von Fonds gekaufte Aktien erzielen höhere spätere Renditen als verkaufte Aktien, obwohl häufig gehaltene Aktien insgesamt keine Überrendite aufweisen. Wachstumsfonds zeigen stärkere Auswahlfähigkeit; historische Fondsperformance identifiziert gute spätere Aktienauswahl hingegen nur schwach.",
+    "source_url": "https://www.cambridge.org/core/journals/journal-of-financial-and-quantitative-analysis/issue/journal-jfq-volume-35-issue-3/7EFC5AE4809E8284AC283043E7295172",
+    "legal_OA_pdf_url": null,
+    "verified_metadata": true,
+    "candidate_only": false,
+    "existing_pilot": false,
+    "verification_evidence": {
+      "method": "Crossref REST /works/{doi}; publisher-deposited metadata",
+      "url": "https://api.crossref.org/works/10.2307/2676208",
+      "verified_fields": [
+        "doi",
+        "title",
+        "authors",
+        "journal",
+        "year",
+        "volume",
+        "issue",
+        "pages"
+      ],
+      "checked_on": "2026-11-22",
+      "abstract_source": "https://www.cambridge.org/core/journals/journal-of-financial-and-quantitative-analysis/issue/journal-jfq-volume-35-issue-3/7EFC5AE4809E8284AC283043E7295172",
+      "abstract_content_checked": true
+    },
+    "abstract_type": "Eigene deutsche Paraphrase",
+    "abstract_language": "de"
+  },
+  {
+    "doi": "10.2469/faj.v69.n4.7",
+    "title": "Active Share and Mutual Fund Performance",
+    "authors": [
+      "Antti Petajisto"
+    ],
+    "journal": "Financial Analysts Journal",
+    "year": 2013,
+    "volume": "69",
+    "issue": "4",
+    "pages": "73-93",
+    "primary_cluster": "02_Skill_Timing",
+    "themes": [
+      "Aktives Fondsmanagement",
+      "Managerfähigkeit"
+    ],
+    "asset_classes": [
+      "Aktien"
+    ],
+    "abstract": "Active Share und Tracking Error unterscheiden verschiedene Arten aktiver Aktienfonds. Besonders aktive Aktienauswähler übertreffen ihre Benchmarks auch nach Gebühren, während verdeckt indexierende Fonds unterdurchschnittlich abschneiden.",
+    "source_url": "https://www.tandfonline.com/doi/abs/10.2469/faj.v69.n4.7",
+    "legal_OA_pdf_url": null,
+    "verified_metadata": true,
+    "candidate_only": false,
+    "existing_pilot": false,
+    "verification_evidence": {
+      "method": "Crossref REST /works/{doi}; publisher-deposited metadata",
+      "url": "https://api.crossref.org/works/10.2469/faj.v69.n4.7",
+      "verified_fields": [
+        "doi",
+        "title",
+        "authors",
+        "journal",
+        "year",
+        "volume",
+        "issue",
+        "pages"
+      ],
+      "checked_on": "2026-11-22",
+      "abstract_source": "https://www.tandfonline.com/doi/abs/10.2469/faj.v69.n4.7",
+      "abstract_content_checked": true
+    },
+    "abstract_type": "Eigene deutsche Paraphrase",
+    "abstract_language": "de"
+  },
+  {
+    "doi": "10.1111/j.1540-6261.2009.01550.x",
+    "title": "Performance and Persistence in Institutional Investment Management",
+    "authors": [
+      "JEFFREY A. BUSSE",
+      "AMIT GOYAL",
+      "SUNIL WAHAL"
+    ],
+    "journal": "The Journal of Finance",
+    "year": 2010,
+    "volume": "65",
+    "issue": "2",
+    "pages": "765-790",
+    "primary_cluster": "01_Alpha_ExcessReturn",
+    "themes": [
+      "Aktives Fondsmanagement",
+      "Alpha und Persistenz"
+    ],
+    "asset_classes": [
+      "Aktien"
+    ],
+    "abstract": "Die Untersuchung institutioneller US-Aktienportfolios verwendet Daten ohne Überlebensverzerrung. Nach Kontrolle von Markt-, Größen-, Bewertungs- und Momentumfaktoren sind durchschnittliche Alphas nicht von null zu unterscheiden; die Performancepersistenz ist schwach.",
+    "source_url": "https://onlinelibrary.wiley.com/doi/10.1111/j.1540-6261.2009.01550.x",
+    "legal_OA_pdf_url": null,
+    "verified_metadata": true,
+    "candidate_only": false,
+    "existing_pilot": false,
+    "verification_evidence": {
+      "method": "Crossref REST /works/{doi}; publisher-deposited metadata",
+      "url": "https://api.crossref.org/works/10.1111/j.1540-6261.2009.01550.x",
+      "verified_fields": [
+        "doi",
+        "title",
+        "authors",
+        "journal",
+        "year",
+        "volume",
+        "issue",
+        "pages"
+      ],
+      "checked_on": "2026-11-22",
+      "abstract_source": "Crossref publisher-deposited abstract",
+      "abstract_content_checked": true
+    },
+    "abstract_type": "Eigene deutsche Paraphrase",
+    "abstract_language": "de"
+  },
+  {
+    "doi": "10.1111/jofi.12208",
+    "title": "The People in Your Neighborhood: Social Interactions and Mutual Fund Portfolios",
+    "authors": [
+      "VERONIKA K. POOL",
+      "NOAH STOFFMAN",
+      "SCOTT E. YONKER"
+    ],
+    "journal": "The Journal of Finance",
+    "year": 2015,
+    "volume": "70",
+    "issue": "6",
+    "pages": "2679-2732",
+    "primary_cluster": "02_Skill_Timing",
+    "themes": [
+      "Aktives Fondsmanagement",
+      "Managerfähigkeit"
+    ],
+    "asset_classes": [
+      "Aktien"
+    ],
+    "abstract": "Fondsmanager aus denselben Wohngegenden halten und handeln ähnlichere Aktien als andere Manager derselben Stadt. Die Renditen von Nachbartransaktionen sprechen dafür, dass soziale Kontakte wertvolle Anlageinformationen übertragen.",
+    "source_url": "https://onlinelibrary.wiley.com/doi/10.1111/jofi.12208",
+    "legal_OA_pdf_url": null,
+    "verified_metadata": true,
+    "candidate_only": false,
+    "existing_pilot": false,
+    "verification_evidence": {
+      "method": "Crossref REST /works/{doi}; publisher-deposited metadata",
+      "url": "https://api.crossref.org/works/10.1111/jofi.12208",
+      "verified_fields": [
+        "doi",
+        "title",
+        "authors",
+        "journal",
+        "year",
+        "volume",
+        "issue",
+        "pages"
+      ],
+      "checked_on": "2026-11-22",
+      "abstract_source": "Crossref publisher-deposited abstract",
+      "abstract_content_checked": true
+    },
+    "abstract_type": "Eigene deutsche Paraphrase",
+    "abstract_language": "de"
+  },
+  {
+    "doi": "10.1016/j.jfineco.2022.10.006",
+    "title": "Mutual fund performance at long horizons",
+    "authors": [
+      "Hendrik Bessembinder",
+      "Michael J. Cooper",
+      "Feng Zhang"
+    ],
+    "journal": "Journal of Financial Economics",
+    "year": 2023,
+    "volume": "147",
+    "issue": "1",
+    "pages": "132-158",
+    "primary_cluster": "04_PerformanceEvaluation_Attribution",
+    "themes": [
+      "Aktives Fondsmanagement",
+      "Performancemessung"
+    ],
+    "asset_classes": [
+      "Aktien"
+    ],
+    "abstract": "Mit längeren Anlagezeiträumen sinkt bei US-Aktienfonds der Anteil, der eine investierbare Marktbenchmark übertrifft. Positives kurzfristiges Alpha garantiert keine positive langfristige abnormale Rendite, weil Aufzinsung und Renditeschiefe die Anlegerergebnisse verändern.",
+    "source_url": "https://www.sciencedirect.com/science/article/abs/pii/S0304405X22002264",
+    "legal_OA_pdf_url": null,
+    "verified_metadata": true,
+    "candidate_only": false,
+    "existing_pilot": false,
+    "verification_evidence": {
+      "method": "Crossref REST /works/{doi}; publisher-deposited metadata",
+      "url": "https://api.crossref.org/works/10.1016/j.jfineco.2022.10.006",
+      "verified_fields": [
+        "doi",
+        "title",
+        "authors",
+        "journal",
+        "year",
+        "volume",
+        "issue",
+        "pages"
+      ],
+      "checked_on": "2026-11-22",
+      "abstract_source": "https://www.sciencedirect.com/science/article/abs/pii/S0304405X22002264",
+      "abstract_content_checked": true
+    },
+    "abstract_type": "Eigene deutsche Paraphrase",
+    "abstract_language": "de"
+  },
+  {
+    "doi": "10.1016/j.jfineco.2018.06.002",
+    "title": "Informative fund size, managerial skill, and investor rationality",
+    "authors": [
+      "Min Zhu"
+    ],
+    "journal": "Journal of Financial Economics",
+    "year": 2018,
+    "volume": "130",
+    "issue": "1",
+    "pages": "114-134",
+    "primary_cluster": "02_Skill_Timing",
+    "themes": [
+      "Aktives Fondsmanagement",
+      "Managerfähigkeit"
+    ],
+    "asset_classes": [
+      "Aktien"
+    ],
+    "abstract": "Ein verbessertes empirisches Verfahren findet negative Größeneffekte auf aktive Fondsperformance. Da Vermögen und Alpha damit zusammenhängen, sollte Fähigkeit anhand des geschaffenen Geldwerts statt ausschließlich anhand einer Renditekennzahl gemessen werden.",
+    "source_url": "https://www.sciencedirect.com/science/article/pii/S0304405X18301508",
+    "legal_OA_pdf_url": null,
+    "verified_metadata": true,
+    "candidate_only": false,
+    "existing_pilot": false,
+    "verification_evidence": {
+      "method": "Crossref REST /works/{doi}; publisher-deposited metadata",
+      "url": "https://api.crossref.org/works/10.1016/j.jfineco.2018.06.002",
+      "verified_fields": [
+        "doi",
+        "title",
+        "authors",
+        "journal",
+        "year",
+        "volume",
+        "issue",
+        "pages"
+      ],
+      "checked_on": "2026-11-22",
+      "abstract_source": "https://www.sciencedirect.com/science/article/pii/S0304405X18301508",
+      "abstract_content_checked": true
+    },
+    "abstract_type": "Eigene deutsche Paraphrase",
+    "abstract_language": "de"
+  },
+  {
+    "doi": "10.1111/jofi.13096",
+    "title": "Skill, Scale, and Value Creation in the Mutual Fund Industry",
+    "authors": [
+      "LAURENT BARRAS",
+      "PATRICK GAGLIARDINI",
+      "OLIVIER SCAILLET"
+    ],
+    "journal": "The Journal of Finance",
+    "year": 2022,
+    "volume": "77",
+    "issue": "1",
+    "pages": "601-638",
+    "primary_cluster": "02_Skill_Timing",
+    "themes": [
+      "Aktives Fondsmanagement",
+      "Managerfähigkeit"
+    ],
+    "asset_classes": [
+      "Aktien"
+    ],
+    "abstract": "Ein gemeinsames, um Verzerrungen bereinigtes Verfahren schätzt Fähigkeit, Skalierbarkeit und Wertschöpfung einzelner Fonds. Gute Anlageideen sind schwerer zu skalieren; dennoch schafft die Mehrheit der Fonds einen positiven Geldwert und nähert sich nach einer Anpassungsphase ihrem optimalen Umfang.",
+    "source_url": "https://onlinelibrary.wiley.com/doi/10.1111/jofi.13096",
+    "legal_OA_pdf_url": null,
+    "verified_metadata": true,
+    "candidate_only": false,
+    "existing_pilot": false,
+    "verification_evidence": {
+      "method": "Crossref REST /works/{doi}; publisher-deposited metadata",
+      "url": "https://api.crossref.org/works/10.1111/jofi.13096",
+      "verified_fields": [
+        "doi",
+        "title",
+        "authors",
+        "journal",
+        "year",
+        "volume",
+        "issue",
+        "pages"
+      ],
+      "checked_on": "2026-11-22",
+      "abstract_source": "Crossref publisher-deposited abstract",
+      "abstract_content_checked": true
+    },
+    "abstract_type": "Eigene deutsche Paraphrase",
+    "abstract_language": "de"
+  },
+  {
+    "doi": "10.1093/rfs/hhy014",
+    "title": "Detecting Repeatable Performance",
+    "authors": [
+      "Campbell R Harvey",
+      "Yan Liu"
+    ],
+    "journal": "The Review of Financial Studies",
+    "year": 2018,
+    "volume": "31",
+    "issue": "7",
+    "pages": "2499-2552",
+    "primary_cluster": "04_PerformanceEvaluation_Attribution",
+    "themes": [
+      "Aktives Fondsmanagement",
+      "Performancemessung"
+    ],
+    "asset_classes": [
+      "Aktien"
+    ],
+    "abstract": "Ein Modell mit zufälligen Effekten bündelt Informationen aus der fondsübergreifenden Alpha-Verteilung, um das Rauschen einzelner Schätzungen zu verringern. Simulationen und Prognosen außerhalb des Schätzzeitraums zeigen genauere Einschätzungen künftiger Fondsalphas.",
+    "source_url": "https://academic.oup.com/rfs/article-abstract/31/7/2499/4841739",
+    "legal_OA_pdf_url": "https://people.duke.edu/~charvey/Research/Published_Papers/P132_Detecting_repeatable_performance.pdf",
+    "verified_metadata": true,
+    "candidate_only": false,
+    "existing_pilot": false,
+    "verification_evidence": {
+      "method": "Crossref REST /works/{doi}; publisher-deposited metadata",
+      "url": "https://api.crossref.org/works/10.1093/rfs/hhy014",
+      "verified_fields": [
+        "doi",
+        "title",
+        "authors",
+        "journal",
+        "year",
+        "volume",
+        "issue",
+        "pages"
+      ],
+      "checked_on": "2026-11-22",
+      "abstract_source": "https://academic.oup.com/rfs/article-abstract/31/7/2499/4841739",
+      "abstract_content_checked": true,
+      "oa_evidence": "Author-hosted version on Duke institutional domain indexed with title, authors and published DOI; PDF not downloaded."
+    },
+    "abstract_type": "Eigene deutsche Paraphrase",
+    "abstract_language": "de"
+  },
+  {
+    "doi": "10.2469/faj.v72.n2.2",
+    "title": "Deactivating Active Share",
+    "authors": [
+      "Andrea Frazzini",
+      "Jacques Friedman",
+      "Lukasz Pomorski"
+    ],
+    "journal": "Financial Analysts Journal",
+    "year": 2016,
+    "volume": "72",
+    "issue": "2",
+    "pages": "14-21",
+    "primary_cluster": "04_PerformanceEvaluation_Attribution",
+    "themes": [
+      "Aktives Fondsmanagement",
+      "Performancemessung"
+    ],
+    "asset_classes": [
+      "Aktien"
+    ],
+    "abstract": "Die Replikation früherer Active-Share-Analysen berücksichtigt die Zuordnung zu unterschiedlichen Benchmarks. Innerhalb vergleichbarer Benchmarkgruppen sagt Active Share die Fondsrendite nicht zuverlässig voraus, weshalb seine Eignung als alleiniger Auswahlmaßstab begrenzt erscheint.",
+    "source_url": "https://rpc.cfainstitute.org/research/financial-analysts-journal/2016/deactivating-active-share",
+    "legal_OA_pdf_url": null,
+    "verified_metadata": true,
+    "candidate_only": false,
+    "existing_pilot": false,
+    "verification_evidence": {
+      "method": "Crossref REST /works/{doi}; publisher-deposited metadata",
+      "url": "https://api.crossref.org/works/10.2469/faj.v72.n2.2",
+      "verified_fields": [
+        "doi",
+        "title",
+        "authors",
+        "journal",
+        "year",
+        "volume",
+        "issue",
+        "pages"
+      ],
+      "checked_on": "2026-11-22",
+      "abstract_source": "https://rpc.cfainstitute.org/research/financial-analysts-journal/2016/deactivating-active-share",
+      "abstract_content_checked": true
+    },
+    "abstract_type": "Eigene deutsche Paraphrase",
+    "abstract_language": "de"
+  },
+  {
+    "doi": "10.1017/s0022109022000618",
+    "title": "Diseconomies of Scale in Quantitative and Fundamental Investment Styles",
+    "authors": [
+      "Richard B. Evans",
+      "Martin Rohleder",
+      "Hendrik Tentesch",
+      "Marco Wilkens"
+    ],
+    "journal": "Journal of Financial and Quantitative Analysis",
+    "year": 2023,
+    "volume": "58",
+    "issue": "6",
+    "pages": "2417-2445",
+    "primary_cluster": "02_Skill_Timing",
+    "themes": [
+      "Aktives Fondsmanagement",
+      "Managerfähigkeit",
+      "Quantitatives Management",
+      "Skalierbarkeit"
+    ],
+    "asset_classes": [
+      "Aktien",
+      "Institutionelle Einzelmandate"
+    ],
+    "abstract": "Institutionelle Einzelmandate mit fundamentaler Aktienauswahl weisen stärkere Größennachteile auf als quantitative Mandate. Höhere Diversifikation und Liquidität sowie schnellere Informationsverarbeitung helfen, die geringeren Skalierungsprobleme quantitativer Strategien zu erklären.",
+    "source_url": "https://www.cambridge.org/core/product/identifier/S0022109022000618/type/journal_article",
+    "legal_OA_pdf_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/8673D7E04C2F35E3F1A226782AEA5CC5/S0022109022000618a.pdf/div-class-title-diseconomies-of-scale-in-quantitative-and-fundamental-investment-styles-div.pdf",
+    "verified_metadata": true,
+    "candidate_only": false,
+    "existing_pilot": false,
+    "verification_evidence": {
+      "method": "Crossref REST /works/{doi}; publisher-deposited metadata",
+      "url": "https://api.crossref.org/works/10.1017/s0022109022000618",
+      "verified_fields": [
+        "doi",
+        "title",
+        "authors",
+        "journal",
+        "year",
+        "volume",
+        "issue",
+        "pages"
+      ],
+      "checked_on": "2026-11-22",
+      "abstract_source": "Crossref publisher-deposited abstract",
+      "abstract_content_checked": true,
+      "oa_evidence": "Cambridge publisher page and indexed publisher PDF explicitly state CC BY open access; PDF not downloaded."
+    },
+    "abstract_type": "Eigene deutsche Paraphrase",
+    "abstract_language": "de"
+  }
+]

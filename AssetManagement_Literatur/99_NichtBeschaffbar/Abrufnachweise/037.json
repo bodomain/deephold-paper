@@ -1,0 +1,23 @@
+{
+  "doi": "10.1093/rof/rfac028",
+  "rank": 37,
+  "status": "Teilweise",
+  "path": "",
+  "route": "",
+  "version": "",
+  "attempts": [
+    {
+      "url": "https://academic.oup.com/rof/article-pdf/26/6/1585/47018470/rfac028.pdf",
+      "outcome": "HTTP 403"
+    },
+    {
+      "url": "https://doi.org/10.2139/ssrn.3610627",
+      "outcome": "HTTP 403"
+    }
+  ],
+  "next_step": "Manuell über FernUni prüfen",
+  "resolver": "https://doi.org/10.1093/rof/rfac028",
+  "oa_index": "Geprüft",
+  "reason": "Kein geprüfter frei abrufbarer Volltext. Lizenzierte Fassung manuell prüfen.",
+  "title_index_followup": "Abrufkandidaten: 1"
+}

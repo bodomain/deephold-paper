@@ -1,0 +1,41 @@
+{
+  "journal": "Review of Finance",
+  "provider": "Crossref (Verlagsmetadaten)",
+  "clusters": "A AND E",
+  "query": "(\"alpha\" OR \"excess return\" OR \"abnormal return\" OR \"risk-adjusted return\" OR \"performance evaluation\" OR \"performance attribution\" OR \"performance persistence\" OR \"benchmark\" OR \"tracking error\" OR \"information ratio\" OR \"Sharpe ratio\") AND (\"behavioral finance\" OR \"overconfidence\" OR \"sentiment\" OR \"herding\" OR \"reaching for yield\" OR \"machine learning\" OR \"artificial intelligence\" OR \"big data\" OR \"text analysis\" OR \"portfolio optimization\") [Crossref: kompakte Relevanzabfrage und lokaler Boolescher Filter]",
+  "submitted_query": "machine learning alpha portfolio management",
+  "exact_filter": "(\"alpha\" OR \"excess return\" OR \"abnormal return\" OR \"risk-adjusted return\" OR \"performance evaluation\" OR \"performance attribution\" OR \"performance persistence\" OR \"benchmark\" OR \"tracking error\" OR \"information ratio\" OR \"Sharpe ratio\") AND (\"behavioral finance\" OR \"overconfidence\" OR \"sentiment\" OR \"herding\" OR \"reaching for yield\" OR \"machine learning\" OR \"artificial intelligence\" OR \"big data\" OR \"text analysis\" OR \"portfolio optimization\")",
+  "page_limit": 35,
+  "window": "2000–2026",
+  "articles": [
+    {
+      "title": "A Conditional Shrinkage Method for Portfolio Selection",
+      "doi": "10.1093/rof/rfag052",
+      "url": "https://doi.org/10.1093/rof/rfag052",
+      "year": 2026,
+      "matched_terms": [
+        "alpha",
+        "sentiment"
+      ],
+      "container": "Review of Finance"
+    },
+    {
+      "title": "Portfolio Optimization Using Forward-Looking Information",
+      "doi": "10.1093/rof/rfu006",
+      "url": "https://doi.org/10.1093/rof/rfu006",
+      "year": 2014,
+      "matched_terms": [
+        "benchmark",
+        "portfolio optimization"
+      ],
+      "container": "Review of Finance"
+    }
+  ],
+  "url": "https://api.crossref.org/journals/1572-3097/works?filter=from-pub-date%3A2000-01-01%2Cuntil-pub-date%3A2026-11-22%2Ctype%3Ajournal-article&rows=35&select=DOI%2Ctitle%2Cauthor%2Cpublished%2Ccontainer-title%2Cabstract%2CURL%2CISSN%2Ctype&query.bibliographic=machine+learning+alpha+portfolio+management",
+  "http": 200,
+  "index_total": 48,
+  "examined": 35,
+  "returned": 2,
+  "checked_at": "2026-11-22T16:53:49+0100",
+  "search_id": "66a2835ad3d58a81"
+}

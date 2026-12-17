@@ -1,0 +1,6 @@
+import json,sys
+import archive_search as a
+provider=sys.argv[1];a.BROWSER[2]='forms_'+provider;a.switch('academic-oup-com' if provider=='oup' else 'www-sciencedirect-com')
+r=json.loads((a.OUT/('sample_'+provider+'.json')).read_text());url=r['url']
+js=r'''(async()=>{const r=await fetch(TARGET,{credentials:'same-origin',signal:AbortSignal.timeout(25000)});const raw=await r.text();const d=new DOMParser().parseFromString(raw,'text/html');const scripts=[...d.querySelectorAll('script[src]')].map(s=>new URL(s.getAttribute('src'),r.url).href);d.querySelectorAll('script,style,select,nav,header,footer').forEach(n=>n.remove());const text=d.body.textContent.replace(/\s+/g,' ').trim();return{url:r.url,length:raw.length,text_tail:text.slice(-18000),scripts:scripts.filter(s=>/search|solr|results|bundle/i.test(s)),match_context:[...raw.matchAll(/.{0,100}(?:searchResults|search-results|search-results-count|totalResults|Solr|solr|Too many|Boolean|boolean|No results|No Results).{0,200}/g)].slice(-30).map(m=>m[0])};})()'''.replace('TARGET',json.dumps(url))
+r=a.browser_eval(js);(a.OUT/('debug_'+provider+'.json')).write_text(json.dumps(r,ensure_ascii=False,indent=2));print(json.dumps(r,ensure_ascii=False,indent=2))

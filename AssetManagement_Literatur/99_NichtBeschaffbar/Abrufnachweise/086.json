@@ -1,0 +1,26 @@
+{
+  "doi": "10.1093/rfs/hhl041",
+  "rank": 86,
+  "status": "Erfolg",
+  "path": "10_PerformanceEvaluation_Attribution/2008_Kacperczyk_Unobserved_Actions_of_Mutual_Funds.pdf",
+  "route": "Repositorium",
+  "version": "NBER Working Paper w11766",
+  "attempts": [
+    {
+      "url": "http://papers.nber.org/papers/w11766.pdf",
+      "outcome": "Öffentlicher Hinweis ohne bestätigte offene Verlagslizenz"
+    },
+    {
+      "url": "https://www.nber.org/system/files/working_papers/w11766/w11766.pdf",
+      "discovery_source": "https://data.nber.org/nber_paper_chapter_metadata/tsv/ref.tsv",
+      "outcome": "PDF geprüft"
+    }
+  ],
+  "next_step": "",
+  "resolver": "https://doi.org/10.1093/rfs/hhl041",
+  "oa_index": "Geprüft",
+  "reason": "",
+  "url": "https://www.nber.org/system/files/working_papers/w11766/w11766.pdf",
+  "pages": 49,
+  "sha256": "5a9805952d54df3b0bbfa73298e49c01277b4d7923b5f8b566fa48938521784d"
+}

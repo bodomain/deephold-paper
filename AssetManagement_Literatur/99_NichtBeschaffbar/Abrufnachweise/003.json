@@ -1,0 +1,23 @@
+{
+  "doi": "10.1016/j.jfineco.2021.07.012",
+  "rank": 3,
+  "status": "Teilweise",
+  "path": "",
+  "route": "",
+  "version": "",
+  "attempts": [
+    {
+      "url": "https://doi.org/10.2139/ssrn.3544394",
+      "outcome": "HTTP 403"
+    },
+    {
+      "url": "https://digitalcommons.uri.edu/cba_facpubs/557",
+      "outcome": "Kein anhand von Titel, Autor und PDF-Struktur bestätigter Volltext"
+    }
+  ],
+  "next_step": "Manuell über FernUni prüfen",
+  "resolver": "https://doi.org/10.1016/j.jfineco.2021.07.012",
+  "oa_index": "Geprüft",
+  "reason": "Kein geprüfter frei abrufbarer Volltext. Lizenzierte Fassung manuell prüfen.",
+  "title_index_followup": "Abrufkandidaten: 0"
+}

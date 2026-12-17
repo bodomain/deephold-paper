@@ -1,0 +1,27 @@
+{
+  "doi": "10.1016/j.jfineco.2026.104378",
+  "rank": 26,
+  "status": "Erfolg",
+  "path": "13_FixedIncome_Fonds_Liquiditaet/2026_Hong_What_can_macro_active_bond_funds_tell_us_about.pdf",
+  "route": "OA",
+  "version": "Working Paper",
+  "attempts": [
+    {
+      "url": "https://doi.org/10.2139/ssrn.3967051",
+      "outcome": "HTTP 403"
+    },
+    {
+      "url": "https://en.saif.sjtu.edu.cn/junpan/bondfund.pdf",
+      "discovery_source": "Autorenseite Shanghai Jiao Tong University",
+      "outcome": "PDF geprüft"
+    }
+  ],
+  "next_step": "",
+  "resolver": "https://doi.org/10.1016/j.jfineco.2026.104378",
+  "oa_index": "Geprüft",
+  "reason": "",
+  "url": "https://en.saif.sjtu.edu.cn/junpan/bondfund.pdf",
+  "pages": 67,
+  "sha256": "eff8d3480ffb79bc01653379dd5e908622ab0af9ca437b85514dd32d1a43bd29",
+  "followup_pdf": true
+}

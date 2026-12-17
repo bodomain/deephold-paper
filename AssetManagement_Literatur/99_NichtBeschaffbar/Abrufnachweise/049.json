@@ -1,0 +1,27 @@
+{
+  "doi": "10.1016/j.jfineco.2016.11.007",
+  "rank": 49,
+  "status": "Erfolg",
+  "path": "13_FixedIncome_Fonds_Liquiditaet/2017_Goldstein_Investor_flows_and_fragility_in_corporate.pdf",
+  "route": "OA",
+  "version": "Working Paper",
+  "attempts": [
+    {
+      "url": "https://doi.org/10.2139/ssrn.2596948",
+      "outcome": "HTTP 403"
+    },
+    {
+      "url": "https://memento.epfl.ch/public/upload/files/PaperGoldstein.pdf",
+      "discovery_source": "EPFL Forschungsseminar",
+      "outcome": "PDF geprüft"
+    }
+  ],
+  "next_step": "",
+  "resolver": "https://doi.org/10.1016/j.jfineco.2016.11.007",
+  "oa_index": "Geprüft",
+  "reason": "",
+  "url": "https://memento.epfl.ch/public/upload/files/PaperGoldstein.pdf",
+  "pages": 68,
+  "sha256": "8e430c8f14b6cc241d532f6e56a7f3e7f97c839650af4ca9e47f00f15b3ec001",
+  "followup_pdf": true
+}

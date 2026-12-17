@@ -1,0 +1,226 @@
+[
+  {
+    "query": "How Active Is Your Fund Manager? A New Measure That Predicts Performance",
+    "error": "429 Client Error: Too Many Requests for url: https://api.crossref.org/works?query.title=How+Active+Is+Your+Fund+Manager%3F+A+New+Measure+That+Predicts+Performance&rows=3&select=DOI%2Ctitle%2Cauthor%2Ccontainer-title%2Cpublished%2Cpublished-print%2Cpublished-online%2Cvolume%2Cissue%2Cpage%2Cresource%2CURL%2Cabstract%2Clink%2Clicense"
+  },
+  {
+    "query": "Active Share and Mutual Fund Performance",
+    "error": "429 Client Error: Too Many Requests for url: https://api.crossref.org/works?query.title=Active+Share+and+Mutual+Fund+Performance&rows=3&select=DOI%2Ctitle%2Cauthor%2Ccontainer-title%2Cpublished%2Cpublished-print%2Cpublished-online%2Cvolume%2Cissue%2Cpage%2Cresource%2CURL%2Cabstract%2Clink%2Clicense"
+  },
+  {
+    "query": "Measuring skill in the mutual fund industry",
+    "error": "429 Client Error: Too Many Requests for url: https://api.crossref.org/works?query.title=Measuring+skill+in+the+mutual+fund+industry&rows=3&select=DOI%2Ctitle%2Cauthor%2Ccontainer-title%2Cpublished%2Cpublished-print%2Cpublished-online%2Cvolume%2Cissue%2Cpage%2Cresource%2CURL%2Cabstract%2Clink%2Clicense"
+  },
+  {
+    "query": "Scale and skill in active management",
+    "error": "429 Client Error: Too Many Requests for url: https://api.crossref.org/works?query.title=Scale+and+skill+in+active+management&rows=3&select=DOI%2Ctitle%2Cauthor%2Ccontainer-title%2Cpublished%2Cpublished-print%2Cpublished-online%2Cvolume%2Cissue%2Cpage%2Cresource%2CURL%2Cabstract%2Clink%2Clicense"
+  },
+  {
+    "query": "Do Funds Make More When They Trade More?",
+    "error": "429 Client Error: Too Many Requests for url: https://api.crossref.org/works?query.title=Do+Funds+Make+More+When+They+Trade+More%3F&rows=3&select=DOI%2Ctitle%2Cauthor%2Ccontainer-title%2Cpublished%2Cpublished-print%2Cpublished-online%2Cvolume%2Cissue%2Cpage%2Cresource%2CURL%2Cabstract%2Clink%2Clicense"
+  },
+  {
+    "query": "Mutual Fund's R2 as Predictor of Performance",
+    "error": "429 Client Error: Too Many Requests for url: https://api.crossref.org/works?query.title=Mutual+Fund%27s+R2+as+Predictor+of+Performance&rows=3&select=DOI%2Ctitle%2Cauthor%2Ccontainer-title%2Cpublished%2Cpublished-print%2Cpublished-online%2Cvolume%2Cissue%2Cpage%2Cresource%2CURL%2Cabstract%2Clink%2Clicense"
+  },
+  {
+    "query": "Short-Term Persistence in Mutual Fund Performance",
+    "error": "429 Client Error: Too Many Requests for url: https://api.crossref.org/works?query.title=Short-Term+Persistence+in+Mutual+Fund+Performance&rows=3&select=DOI%2Ctitle%2Cauthor%2Ccontainer-title%2Cpublished%2Cpublished-print%2Cpublished-online%2Cvolume%2Cissue%2Cpage%2Cresource%2CURL%2Cabstract%2Clink%2Clicense"
+  },
+  {
+    "query": "Performance and Persistence in Institutional Investment Management",
+    "error": "429 Client Error: Too Many Requests for url: https://api.crossref.org/works?query.title=Performance+and+Persistence+in+Institutional+Investment+Management&rows=3&select=DOI%2Ctitle%2Cauthor%2Ccontainer-title%2Cpublished%2Cpublished-print%2Cpublished-online%2Cvolume%2Cissue%2Cpage%2Cresource%2CURL%2Cabstract%2Clink%2Clicense"
+  },
+  {
+    "query": "Indexing and active fund management: International evidence",
+    "error": "429 Client Error: Too Many Requests for url: https://api.crossref.org/works?query.title=Indexing+and+active+fund+management%3A+International+evidence&rows=3&select=DOI%2Ctitle%2Cauthor%2Ccontainer-title%2Cpublished%2Cpublished-print%2Cpublished-online%2Cvolume%2Cissue%2Cpage%2Cresource%2CURL%2Cabstract%2Clink%2Clicense"
+  },
+  {
+    "query": "Patient capital outperformance: The investment skill of high active share managers who trade infrequently",
+    "error": "429 Client Error: Too Many Requests for url: https://api.crossref.org/works?query.title=Patient+capital+outperformance%3A+The+investment+skill+of+high+active+share+managers+who+trade+infrequently&rows=3&select=DOI%2Ctitle%2Cauthor%2Ccontainer-title%2Cpublished%2Cpublished-print%2Cpublished-online%2Cvolume%2Cissue%2Cpage%2Cresource%2CURL%2Cabstract%2Clink%2Clicense"
+  },
+  {
+    "query": "Deactivating Active Share",
+    "error": "429 Client Error: Too Many Requests for url: https://api.crossref.org/works?query.title=Deactivating+Active+Share&rows=3&select=DOI%2Ctitle%2Cauthor%2Ccontainer-title%2Cpublished%2Cpublished-print%2Cpublished-online%2Cvolume%2Cissue%2Cpage%2Cresource%2CURL%2Cabstract%2Clink%2Clicense"
+  },
+  {
+    "query": "Measuring Fund Strategy and Performance in Changing Economic Conditions",
+    "error": "429 Client Error: Too Many Requests for url: https://api.crossref.org/works?query.title=Measuring+Fund+Strategy+and+Performance+in+Changing+Economic+Conditions&rows=3&select=DOI%2Ctitle%2Cauthor%2Ccontainer-title%2Cpublished%2Cpublished-print%2Cpublished-online%2Cvolume%2Cissue%2Cpage%2Cresource%2CURL%2Cabstract%2Clink%2Clicense"
+  },
+  {
+    "query": "Measuring Mutual Fund Performance with Characteristic-Based Benchmarks",
+    "error": "429 Client Error: Too Many Requests for url: https://api.crossref.org/works?query.title=Measuring+Mutual+Fund+Performance+with+Characteristic-Based+Benchmarks&rows=3&select=DOI%2Ctitle%2Cauthor%2Ccontainer-title%2Cpublished%2Cpublished-print%2Cpublished-online%2Cvolume%2Cissue%2Cpage%2Cresource%2CURL%2Cabstract%2Clink%2Clicense"
+  },
+  {
+    "query": "The Persistence of Mutual Fund Performance",
+    "error": "429 Client Error: Too Many Requests for url: https://api.crossref.org/works?query.title=The+Persistence+of+Mutual+Fund+Performance&rows=3&select=DOI%2Ctitle%2Cauthor%2Ccontainer-title%2Cpublished%2Cpublished-print%2Cpublished-online%2Cvolume%2Cissue%2Cpage%2Cresource%2CURL%2Cabstract%2Clink%2Clicense"
+  },
+  {
+    "query": "The Performance of Mutual Funds in the Period 1945-1964",
+    "error": "429 Client Error: Too Many Requests for url: https://api.crossref.org/works?query.title=The+Performance+of+Mutual+Funds+in+the+Period+1945-1964&rows=3&select=DOI%2Ctitle%2Cauthor%2Ccontainer-title%2Cpublished%2Cpublished-print%2Cpublished-online%2Cvolume%2Cissue%2Cpage%2Cresource%2CURL%2Cabstract%2Clink%2Clicense"
+  },
+  {
+    "query": "The Value of Active Mutual Fund Management: An Examination of the Stockholdings and Trades of Fund Managers",
+    "error": "429 Client Error: Too Many Requests for url: https://api.crossref.org/works?query.title=The+Value+of+Active+Mutual+Fund+Management%3A+An+Examination+of+the+Stockholdings+and+Trades+of+Fund+Managers&rows=3&select=DOI%2Ctitle%2Cauthor%2Ccontainer-title%2Cpublished%2Cpublished-print%2Cpublished-online%2Cvolume%2Cissue%2Cpage%2Cresource%2CURL%2Cabstract%2Clink%2Clicense"
+  },
+  {
+    "query": "Does Fund Size Erode Mutual Fund Performance? The Role of Liquidity and Organization",
+    "error": "429 Client Error: Too Many Requests for url: https://api.crossref.org/works?query.title=Does+Fund+Size+Erode+Mutual+Fund+Performance%3F+The+Role+of+Liquidity+and+Organization&rows=3&select=DOI%2Ctitle%2Cauthor%2Ccontainer-title%2Cpublished%2Cpublished-print%2Cpublished-online%2Cvolume%2Cissue%2Cpage%2Cresource%2CURL%2Cabstract%2Clink%2Clicense"
+  },
+  {
+    "query": "Outsourcing Mutual Fund Management: Firm Boundaries, Incentives, and Performance",
+    "error": "429 Client Error: Too Many Requests for url: https://api.crossref.org/works?query.title=Outsourcing+Mutual+Fund+Management%3A+Firm+Boundaries%2C+Incentives%2C+and+Performance&rows=3&select=DOI%2Ctitle%2Cauthor%2Ccontainer-title%2Cpublished%2Cpublished-print%2Cpublished-online%2Cvolume%2Cissue%2Cpage%2Cresource%2CURL%2Cabstract%2Clink%2Clicense"
+  },
+  {
+    "query": "Unobserved Actions of Mutual Funds",
+    "error": "429 Client Error: Too Many Requests for url: https://api.crossref.org/works?query.title=Unobserved+Actions+of+Mutual+Funds&rows=3&select=DOI%2Ctitle%2Cauthor%2Ccontainer-title%2Cpublished%2Cpublished-print%2Cpublished-online%2Cvolume%2Cissue%2Cpage%2Cresource%2CURL%2Cabstract%2Clink%2Clicense"
+  },
+  {
+    "query": "Fund Manager Use of Public Information: New Evidence on Managerial Skills",
+    "error": "429 Client Error: Too Many Requests for url: https://api.crossref.org/works?query.title=Fund+Manager+Use+of+Public+Information%3A+New+Evidence+on+Managerial+Skills&rows=3&select=DOI%2Ctitle%2Cauthor%2Ccontainer-title%2Cpublished%2Cpublished-print%2Cpublished-online%2Cvolume%2Cissue%2Cpage%2Cresource%2CURL%2Cabstract%2Clink%2Clicense"
+  },
+  {
+    "query": "The Small World of Investing: Board Connections and Mutual Fund Returns",
+    "error": "429 Client Error: Too Many Requests for url: https://api.crossref.org/works?query.title=The+Small+World+of+Investing%3A+Board+Connections+and+Mutual+Fund+Returns&rows=3&select=DOI%2Ctitle%2Cauthor%2Ccontainer-title%2Cpublished%2Cpublished-print%2Cpublished-online%2Cvolume%2Cissue%2Cpage%2Cresource%2CURL%2Cabstract%2Clink%2Clicense"
+  },
+  {
+    "query": "The Geography of Investment: Informed Trading and Asset Prices",
+    "error": "429 Client Error: Too Many Requests for url: https://api.crossref.org/works?query.title=The+Geography+of+Investment%3A+Informed+Trading+and+Asset+Prices&rows=3&select=DOI%2Ctitle%2Cauthor%2Ccontainer-title%2Cpublished%2Cpublished-print%2Cpublished-online%2Cvolume%2Cissue%2Cpage%2Cresource%2CURL%2Cabstract%2Clink%2Clicense"
+  },
+  {
+    "query": "The People in Your Neighborhood: Social Interactions and Mutual Fund Portfolios",
+    "error": "429 Client Error: Too Many Requests for url: https://api.crossref.org/works?query.title=The+People+in+Your+Neighborhood%3A+Social+Interactions+and+Mutual+Fund+Portfolios&rows=3&select=DOI%2Ctitle%2Cauthor%2Ccontainer-title%2Cpublished%2Cpublished-print%2Cpublished-online%2Cvolume%2Cissue%2Cpage%2Cresource%2CURL%2Cabstract%2Clink%2Clicense"
+  },
+  {
+    "query": "Diminishing Returns to Scale in the Mutual Fund Industry",
+    "error": "429 Client Error: Too Many Requests for url: https://api.crossref.org/works?query.title=Diminishing+Returns+to+Scale+in+the+Mutual+Fund+Industry&rows=3&select=DOI%2Ctitle%2Cauthor%2Ccontainer-title%2Cpublished%2Cpublished-print%2Cpublished-online%2Cvolume%2Cissue%2Cpage%2Cresource%2CURL%2Cabstract%2Clink%2Clicense"
+  },
+  {
+    "query": "Mutual Fund Performance and the Incentive to Generate Alpha",
+    "error": "429 Client Error: Too Many Requests for url: https://api.crossref.org/works?query.title=Mutual+Fund+Performance+and+the+Incentive+to+Generate+Alpha&rows=3&select=DOI%2Ctitle%2Cauthor%2Ccontainer-title%2Cpublished%2Cpublished-print%2Cpublished-online%2Cvolume%2Cissue%2Cpage%2Cresource%2CURL%2Cabstract%2Clink%2Clicense"
+  },
+  {
+    "query": "False Discoveries in Mutual Fund Performance: Measuring Luck in Estimated Alphas",
+    "error": "429 Client Error: Too Many Requests for url: https://api.crossref.org/works?query.title=False+Discoveries+in+Mutual+Fund+Performance%3A+Measuring+Luck+in+Estimated+Alphas&rows=3&select=DOI%2Ctitle%2Cauthor%2Ccontainer-title%2Cpublished%2Cpublished-print%2Cpublished-online%2Cvolume%2Cissue%2Cpage%2Cresource%2CURL%2Cabstract%2Clink%2Clicense"
+  },
+  {
+    "query": "False Discoveries in Mutual Fund Performance: A Replication Study",
+    "error": "429 Client Error: Too Many Requests for url: https://api.crossref.org/works?query.title=False+Discoveries+in+Mutual+Fund+Performance%3A+A+Replication+Study&rows=3&select=DOI%2Ctitle%2Cauthor%2Ccontainer-title%2Cpublished%2Cpublished-print%2Cpublished-online%2Cvolume%2Cissue%2Cpage%2Cresource%2CURL%2Cabstract%2Clink%2Clicense"
+  },
+  {
+    "query": "Does Alpha Really Matter? Evidence from Mutual Fund Flows",
+    "error": "429 Client Error: Too Many Requests for url: https://api.crossref.org/works?query.title=Does+Alpha+Really+Matter%3F+Evidence+from+Mutual+Fund+Flows&rows=3&select=DOI%2Ctitle%2Cauthor%2Ccontainer-title%2Cpublished%2Cpublished-print%2Cpublished-online%2Cvolume%2Cissue%2Cpage%2Cresource%2CURL%2Cabstract%2Clink%2Clicense"
+  },
+  {
+    "query": "Measuring Managerial Skill in the Mutual Fund Industry",
+    "error": "429 Client Error: Too Many Requests for url: https://api.crossref.org/works?query.title=Measuring+Managerial+Skill+in+the+Mutual+Fund+Industry&rows=3&select=DOI%2Ctitle%2Cauthor%2Ccontainer-title%2Cpublished%2Cpublished-print%2Cpublished-online%2Cvolume%2Cissue%2Cpage%2Cresource%2CURL%2Cabstract%2Clink%2Clicense"
+  },
+  {
+    "query": "The Mutual Fund Industry Worldwide: Explicit and Closet Indexing, Fees, and Performance",
+    "error": "429 Client Error: Too Many Requests for url: https://api.crossref.org/works?query.title=The+Mutual+Fund+Industry+Worldwide%3A+Explicit+and+Closet+Indexing%2C+Fees%2C+and+Performance&rows=3&select=DOI%2Ctitle%2Cauthor%2Ccontainer-title%2Cpublished%2Cpublished-print%2Cpublished-online%2Cvolume%2Cissue%2Cpage%2Cresource%2CURL%2Cabstract%2Clink%2Clicense"
+  },
+  {
+    "query": "The Performance of Mutual Funds: A Bayesian Analysis of Returns and Holdings",
+    "error": "429 Client Error: Too Many Requests for url: https://api.crossref.org/works?query.title=The+Performance+of+Mutual+Funds%3A+A+Bayesian+Analysis+of+Returns+and+Holdings&rows=3&select=DOI%2Ctitle%2Cauthor%2Ccontainer-title%2Cpublished%2Cpublished-print%2Cpublished-online%2Cvolume%2Cissue%2Cpage%2Cresource%2CURL%2Cabstract%2Clink%2Clicense"
+  },
+  {
+    "query": "Holding Horizon: A New Measure of Active Investment Management",
+    "error": "429 Client Error: Too Many Requests for url: https://api.crossref.org/works?query.title=Holding+Horizon%3A+A+New+Measure+of+Active+Investment+Management&rows=3&select=DOI%2Ctitle%2Cauthor%2Ccontainer-title%2Cpublished%2Cpublished-print%2Cpublished-online%2Cvolume%2Cissue%2Cpage%2Cresource%2CURL%2Cabstract%2Clink%2Clicense"
+  },
+  {
+    "query": "Active Management and Mutual Fund Performance",
+    "error": "429 Client Error: Too Many Requests for url: https://api.crossref.org/works?query.title=Active+Management+and+Mutual+Fund+Performance&rows=3&select=DOI%2Ctitle%2Cauthor%2Ccontainer-title%2Cpublished%2Cpublished-print%2Cpublished-online%2Cvolume%2Cissue%2Cpage%2Cresource%2CURL%2Cabstract%2Clink%2Clicense"
+  },
+  {
+    "query": "Active Risk and Mutual Fund Performance",
+    "error": "429 Client Error: Too Many Requests for url: https://api.crossref.org/works?query.title=Active+Risk+and+Mutual+Fund+Performance&rows=3&select=DOI%2Ctitle%2Cauthor%2Ccontainer-title%2Cpublished%2Cpublished-print%2Cpublished-online%2Cvolume%2Cissue%2Cpage%2Cresource%2CURL%2Cabstract%2Clink%2Clicense"
+  },
+  {
+    "query": "Benchmarking Mutual Fund Performance: Should Fund Managers Be Evaluated against the Stocks They Do Not Hold?",
+    "error": "429 Client Error: Too Many Requests for url: https://api.crossref.org/works?query.title=Benchmarking+Mutual+Fund+Performance%3A+Should+Fund+Managers+Be+Evaluated+against+the+Stocks+They+Do+Not+Hold%3F&rows=3&select=DOI%2Ctitle%2Cauthor%2Ccontainer-title%2Cpublished%2Cpublished-print%2Cpublished-online%2Cvolume%2Cissue%2Cpage%2Cresource%2CURL%2Cabstract%2Clink%2Clicense"
+  },
+  {
+    "query": "Predicting Mutual Fund Performance with Managerial Skill Measures",
+    "error": "429 Client Error: Too Many Requests for url: https://api.crossref.org/works?query.title=Predicting+Mutual+Fund+Performance+with+Managerial+Skill+Measures&rows=3&select=DOI%2Ctitle%2Cauthor%2Ccontainer-title%2Cpublished%2Cpublished-print%2Cpublished-online%2Cvolume%2Cissue%2Cpage%2Cresource%2CURL%2Cabstract%2Clink%2Clicense"
+  },
+  {
+    "query": "Can Mutual Fund Managers Pick Stocks? Evidence from Their Trades Prior to Earnings Announcements",
+    "error": "429 Client Error: Too Many Requests for url: https://api.crossref.org/works?query.title=Can+Mutual+Fund+Managers+Pick+Stocks%3F+Evidence+from+Their+Trades+Prior+to+Earnings+Announcements&rows=3&select=DOI%2Ctitle%2Cauthor%2Ccontainer-title%2Cpublished%2Cpublished-print%2Cpublished-online%2Cvolume%2Cissue%2Cpage%2Cresource%2CURL%2Cabstract%2Clink%2Clicense"
+  },
+  {
+    "query": "Superior Information in Mutual Funds and Its Implications for Open-End Fund Structure",
+    "error": "429 Client Error: Too Many Requests for url: https://api.crossref.org/works?query.title=Superior+Information+in+Mutual+Funds+and+Its+Implications+for+Open-End+Fund+Structure&rows=3&select=DOI%2Ctitle%2Cauthor%2Ccontainer-title%2Cpublished%2Cpublished-print%2Cpublished-online%2Cvolume%2Cissue%2Cpage%2Cresource%2CURL%2Cabstract%2Clink%2Clicense"
+  },
+  {
+    "query": "Mutual Fund Performance Evaluation with Active Peer Benchmarks",
+    "error": "429 Client Error: Too Many Requests for url: https://api.crossref.org/works?query.title=Mutual+Fund+Performance+Evaluation+with+Active+Peer+Benchmarks&rows=3&select=DOI%2Ctitle%2Cauthor%2Ccontainer-title%2Cpublished%2Cpublished-print%2Cpublished-online%2Cvolume%2Cissue%2Cpage%2Cresource%2CURL%2Cabstract%2Clink%2Clicense"
+  },
+  {
+    "query": "Mutual Fund Performance and Seemingly Unrelated Assets",
+    "error": "429 Client Error: Too Many Requests for url: https://api.crossref.org/works?query.title=Mutual+Fund+Performance+and+Seemingly+Unrelated+Assets&rows=3&select=DOI%2Ctitle%2Cauthor%2Ccontainer-title%2Cpublished%2Cpublished-print%2Cpublished-online%2Cvolume%2Cissue%2Cpage%2Cresource%2CURL%2Cabstract%2Clink%2Clicense"
+  },
+  {
+    "query": "Dissecting Anomalies with a Five-Factor Model",
+    "error": "429 Client Error: Too Many Requests for url: https://api.crossref.org/works?query.title=Dissecting+Anomalies+with+a+Five-Factor+Model&rows=3&select=DOI%2Ctitle%2Cauthor%2Ccontainer-title%2Cpublished%2Cpublished-print%2Cpublished-online%2Cvolume%2Cissue%2Cpage%2Cresource%2CURL%2Cabstract%2Clink%2Clicense"
+  },
+  {
+    "query": "A New Look at Mutual Fund Performance Evaluation",
+    "error": "429 Client Error: Too Many Requests for url: https://api.crossref.org/works?query.title=A+New+Look+at+Mutual+Fund+Performance+Evaluation&rows=3&select=DOI%2Ctitle%2Cauthor%2Ccontainer-title%2Cpublished%2Cpublished-print%2Cpublished-online%2Cvolume%2Cissue%2Cpage%2Cresource%2CURL%2Cabstract%2Clink%2Clicense"
+  },
+  {
+    "query": "Mutual Fund Performance Evaluation: A Comparison of Benchmarks and Benchmark Comparisons",
+    "error": "429 Client Error: Too Many Requests for url: https://api.crossref.org/works?query.title=Mutual+Fund+Performance+Evaluation%3A+A+Comparison+of+Benchmarks+and+Benchmark+Comparisons&rows=3&select=DOI%2Ctitle%2Cauthor%2Ccontainer-title%2Cpublished%2Cpublished-print%2Cpublished-online%2Cvolume%2Cissue%2Cpage%2Cresource%2CURL%2Cabstract%2Clink%2Clicense"
+  },
+  {
+    "query": "Predicting Mutual Fund Performance in Real Time",
+    "error": "429 Client Error: Too Many Requests for url: https://api.crossref.org/works?query.title=Predicting+Mutual+Fund+Performance+in+Real+Time&rows=3&select=DOI%2Ctitle%2Cauthor%2Ccontainer-title%2Cpublished%2Cpublished-print%2Cpublished-online%2Cvolume%2Cissue%2Cpage%2Cresource%2CURL%2Cabstract%2Clink%2Clicense"
+  },
+  {
+    "query": "Mutual Fund Performance in Emerging Markets: The Case of Korea",
+    "error": "429 Client Error: Too Many Requests for url: https://api.crossref.org/works?query.title=Mutual+Fund+Performance+in+Emerging+Markets%3A+The+Case+of+Korea&rows=3&select=DOI%2Ctitle%2Cauthor%2Ccontainer-title%2Cpublished%2Cpublished-print%2Cpublished-online%2Cvolume%2Cissue%2Cpage%2Cresource%2CURL%2Cabstract%2Clink%2Clicense"
+  },
+  {
+    "query": "The Performance of Global and International Mutual Funds",
+    "error": "429 Client Error: Too Many Requests for url: https://api.crossref.org/works?query.title=The+Performance+of+Global+and+International+Mutual+Funds&rows=3&select=DOI%2Ctitle%2Cauthor%2Ccontainer-title%2Cpublished%2Cpublished-print%2Cpublished-online%2Cvolume%2Cissue%2Cpage%2Cresource%2CURL%2Cabstract%2Clink%2Clicense"
+  },
+  {
+    "query": "Mutual Fund Performance at Long Horizons",
+    "error": "429 Client Error: Too Many Requests for url: https://api.crossref.org/works?query.title=Mutual+Fund+Performance+at+Long+Horizons&rows=3&select=DOI%2Ctitle%2Cauthor%2Ccontainer-title%2Cpublished%2Cpublished-print%2Cpublished-online%2Cvolume%2Cissue%2Cpage%2Cresource%2CURL%2Cabstract%2Clink%2Clicense"
+  },
+  {
+    "query": "Mutual Fund Performance and the Costs of Active Management",
+    "error": "429 Client Error: Too Many Requests for url: https://api.crossref.org/works?query.title=Mutual+Fund+Performance+and+the+Costs+of+Active+Management&rows=3&select=DOI%2Ctitle%2Cauthor%2Ccontainer-title%2Cpublished%2Cpublished-print%2Cpublished-online%2Cvolume%2Cissue%2Cpage%2Cresource%2CURL%2Cabstract%2Clink%2Clicense"
+  },
+  {
+    "query": "Does Mutual Fund Performance Vary over the Business Cycle?",
+    "error": "429 Client Error: Too Many Requests for url: https://api.crossref.org/works?query.title=Does+Mutual+Fund+Performance+Vary+over+the+Business+Cycle%3F&rows=3&select=DOI%2Ctitle%2Cauthor%2Ccontainer-title%2Cpublished%2Cpublished-print%2Cpublished-online%2Cvolume%2Cissue%2Cpage%2Cresource%2CURL%2Cabstract%2Clink%2Clicense"
+  },
+  {
+    "query": "Can Mutual Fund Managers Forecast Stock Returns?",
+    "error": "429 Client Error: Too Many Requests for url: https://api.crossref.org/works?query.title=Can+Mutual+Fund+Managers+Forecast+Stock+Returns%3F&rows=3&select=DOI%2Ctitle%2Cauthor%2Ccontainer-title%2Cpublished%2Cpublished-print%2Cpublished-online%2Cvolume%2Cissue%2Cpage%2Cresource%2CURL%2Cabstract%2Clink%2Clicense"
+  },
+  {
+    "query": "Do Mutual Funds Trade on Private Information?",
+    "error": "429 Client Error: Too Many Requests for url: https://api.crossref.org/works?query.title=Do+Mutual+Funds+Trade+on+Private+Information%3F&rows=3&select=DOI%2Ctitle%2Cauthor%2Ccontainer-title%2Cpublished%2Cpublished-print%2Cpublished-online%2Cvolume%2Cissue%2Cpage%2Cresource%2CURL%2Cabstract%2Clink%2Clicense"
+  },
+  {
+    "query": "What Do Mutual Fund Managers' Private Portfolios Tell Us About Their Skills?",
+    "error": "429 Client Error: Too Many Requests for url: https://api.crossref.org/works?query.title=What+Do+Mutual+Fund+Managers%27+Private+Portfolios+Tell+Us+About+Their+Skills%3F&rows=3&select=DOI%2Ctitle%2Cauthor%2Ccontainer-title%2Cpublished%2Cpublished-print%2Cpublished-online%2Cvolume%2Cissue%2Cpage%2Cresource%2CURL%2Cabstract%2Clink%2Clicense"
+  },
+  {
+    "query": "Do Funds Follow the Money? Evidence from the Relation between Fund Flows and Their Portfolio Choices",
+    "error": "429 Client Error: Too Many Requests for url: https://api.crossref.org/works?query.title=Do+Funds+Follow+the+Money%3F+Evidence+from+the+Relation+between+Fund+Flows+and+Their+Portfolio+Choices&rows=3&select=DOI%2Ctitle%2Cauthor%2Ccontainer-title%2Cpublished%2Cpublished-print%2Cpublished-online%2Cvolume%2Cissue%2Cpage%2Cresource%2CURL%2Cabstract%2Clink%2Clicense"
+  },
+  {
+    "query": "Mutual Fund Performance and Managerial Risk Aversion",
+    "error": "429 Client Error: Too Many Requests for url: https://api.crossref.org/works?query.title=Mutual+Fund+Performance+and+Managerial+Risk+Aversion&rows=3&select=DOI%2Ctitle%2Cauthor%2Ccontainer-title%2Cpublished%2Cpublished-print%2Cpublished-online%2Cvolume%2Cissue%2Cpage%2Cresource%2CURL%2Cabstract%2Clink%2Clicense"
+  },
+  {
+    "query": "Fund Manager Multitasking and Mutual Fund Performance",
+    "error": "429 Client Error: Too Many Requests for url: https://api.crossref.org/works?query.title=Fund+Manager+Multitasking+and+Mutual+Fund+Performance&rows=3&select=DOI%2Ctitle%2Cauthor%2Ccontainer-title%2Cpublished%2Cpublished-print%2Cpublished-online%2Cvolume%2Cissue%2Cpage%2Cresource%2CURL%2Cabstract%2Clink%2Clicense"
+  },
+  {
+    "query": "The Diseconomies of Mutual Fund Scale",
+    "error": "429 Client Error: Too Many Requests for url: https://api.crossref.org/works?query.title=The+Diseconomies+of+Mutual+Fund+Scale&rows=3&select=DOI%2Ctitle%2Cauthor%2Ccontainer-title%2Cpublished%2Cpublished-print%2Cpublished-online%2Cvolume%2Cissue%2Cpage%2Cresource%2CURL%2Cabstract%2Clink%2Clicense"
+  }
+]

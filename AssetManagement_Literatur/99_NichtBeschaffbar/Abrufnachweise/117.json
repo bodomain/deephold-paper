@@ -1,0 +1,21 @@
+{
+  "doi": "10.1057/s41260-024-00371-2",
+  "rank": 117,
+  "status": "Erfolg",
+  "path": "13_FixedIncome_Fonds_Liquiditaet/2024_Yin_The_market_timing_ability_of_bond_mutual_funds.pdf",
+  "route": "OA",
+  "version": "publishedVersion",
+  "attempts": [
+    {
+      "url": "https://link.springer.com/content/pdf/10.1057/s41260-024-00371-2.pdf",
+      "outcome": "PDF geprüft"
+    }
+  ],
+  "next_step": "",
+  "resolver": "https://doi.org/10.1057/s41260-024-00371-2",
+  "oa_index": "Geprüft",
+  "url": "https://link.springer.com/content/pdf/10.1057/s41260-024-00371-2.pdf",
+  "license": "cc-by",
+  "pages": 20,
+  "sha256": "2dc48954ebb26a1fdbc0a4a880d162ba4dba93f1d511b35fe4f6305260186291"
+}

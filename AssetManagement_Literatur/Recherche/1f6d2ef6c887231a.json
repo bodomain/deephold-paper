@@ -1,0 +1,137 @@
+{
+  "journal": "European Financial Management",
+  "provider": "Wiley",
+  "clusters": "A AND D",
+  "query": "(\"alpha\" OR \"excess return\" OR \"abnormal return\" OR \"risk-adjusted return\" OR \"performance evaluation\" OR \"performance attribution\" OR \"performance persistence\" OR \"benchmark\" OR \"tracking error\" OR \"information ratio\" OR \"Sharpe ratio\") AND (\"hedge fund\" OR \"bond fund\" OR \"fixed income\" OR \"equity fund\" OR \"alternative investments\" OR \"multi-asset\" OR \"ESG\" OR \"sustainable investing\" OR \"quantitative active\" OR \"smart beta\")",
+  "window": "All years searched; selection focus 2000-2026",
+  "page_limit": 20,
+  "articles": [
+    {
+      "context": "Original Article Full Access full Hedge Fund Characteristics and Performance Persistence Manuel Ammann, Otto Huber, Markus Schmid, European Financial ManagementVolume 19, Issue 2First published: 05 November 2010 Abstract",
+      "doi": "10.1111/j.1468-036X.2010.00574.x",
+      "title": "Hedge Fund Characteristics and Performance Persistence",
+      "url": "https://onlinelibrary-wiley-com.ub-proxy.fernuni-hagen.de/doi/10.1111/j.1468-036X.2010.00574.x"
+    },
+    {
+      "context": "Full Access full Does Hedge Fund Performance Persist? Overview and New Empirical Evidence Martin Eling, European Financial ManagementVolume 15, Issue 2First published: 02 March 2009 Abstract",
+      "doi": "10.1111/j.1468-036X.2008.00471.x",
+      "title": "Does Hedge Fund Performance Persist? Overview and New Empirical Evidence",
+      "url": "https://onlinelibrary-wiley-com.ub-proxy.fernuni-hagen.de/doi/10.1111/j.1468-036X.2008.00471.x"
+    },
+    {
+      "context": "Full Access full Capacity Constraints and Hedge Fund Strategy Returns Narayan Y. Naik, Tarun Ramadorai, Maria Stromqvist, European Financial ManagementVolume 13, Issue 2First published: 02 March 2007 Abstract",
+      "doi": "10.1111/j.1468-036X.2006.00353.x",
+      "title": "Capacity Constraints and Hedge Fund Strategy Returns",
+      "url": "https://onlinelibrary-wiley-com.ub-proxy.fernuni-hagen.de/doi/10.1111/j.1468-036X.2006.00353.x"
+    },
+    {
+      "context": "Article Open Access oa Persistent Doubt: An Examination of Hedge Fund Performance María dela O. González, Nicolas A. Papageorgiou, Frank S. Skinner, European Financial ManagementVolume 22, Issue 4First published: 18 August 2015 Abstract",
+      "doi": "10.1111/eufm.12070",
+      "title": "Persistent Doubt: An Examination of Hedge Fund Performance",
+      "url": "https://onlinelibrary-wiley-com.ub-proxy.fernuni-hagen.de/doi/10.1111/eufm.12070"
+    },
+    {
+      "context": "Full Access full Hedge Fund Indices: Reconciling Investability and Representativity Felix Goltz, Lionel Martellini, Mathieu Vaissié, European Financial ManagementVolume 13, Issue 2First published: 02 March 2007 Abstract",
+      "doi": "10.1111/j.1468-036X.2006.00354.x",
+      "title": "Hedge Fund Indices: Reconciling Investability and Representativity",
+      "url": "https://onlinelibrary-wiley-com.ub-proxy.fernuni-hagen.de/doi/10.1111/j.1468-036X.2006.00354.x"
+    },
+    {
+      "context": "ORIGINAL ARTICLE Full Access full Hedge Fund Investment in Exchange Traded Funds Douglas Cumming, Pedro Monteiro, European Financial ManagementVolume 32, Issue 5First published: 15 April 2026 Abstract",
+      "doi": "10.1111/eufm.70065",
+      "title": "Hedge Fund Investment in Exchange Traded Funds",
+      "url": "https://onlinelibrary-wiley-com.ub-proxy.fernuni-hagen.de/doi/10.1111/eufm.70065"
+    },
+    {
+      "context": "ORIGINAL ARTICLE Full Access full Hedge fund leverage: 2002–2017 Bing Liang, Liping Qiu, European Financial ManagementVolume 25, Issue 4First published: 10 October 2018 Abstract",
+      "doi": "10.1111/eufm.12202",
+      "title": "Hedge fund leverage: 2002–2017",
+      "url": "https://onlinelibrary-wiley-com.ub-proxy.fernuni-hagen.de/doi/10.1111/eufm.12202"
+    },
+    {
+      "context": "Full Access full Hedge Fund Regulation and Misreported Returns Douglas Cumming, Na Dai, European Financial ManagementVolume 16, Issue 5First published: 05 October 2010 Abstract",
+      "doi": "10.1111/j.1468-036X.2010.00576.x",
+      "title": "Hedge Fund Regulation and Misreported Returns",
+      "url": "https://onlinelibrary-wiley-com.ub-proxy.fernuni-hagen.de/doi/10.1111/j.1468-036X.2010.00576.x"
+    },
+    {
+      "context": "Full Access full The Performance of Hedge Fund Strategies and the Asymmetry of Return Distributions Bill Ding, Hany A. Shawky, European Financial ManagementVolume 13, Issue 2First published: 02 March 2007 Abstract",
+      "doi": "10.1111/j.1468-036X.2006.00356.x",
+      "title": "The Performance of Hedge Fund Strategies and the Asymmetry of Return Distributions",
+      "url": "https://onlinelibrary-wiley-com.ub-proxy.fernuni-hagen.de/doi/10.1111/j.1468-036X.2006.00356.x"
+    },
+    {
+      "context": "ORIGINAL ARTICLE Full Access full Does sustainable investing reduce portfolio risk? A multilevel analysis Sylvia Maxfield, Liu Wang, European Financial ManagementVolume 27, Issue 5First published: 17 November 2020 Abstract",
+      "doi": "10.1111/eufm.12296",
+      "title": "Does sustainable investing reduce portfolio risk? A multilevel analysis",
+      "url": "https://onlinelibrary-wiley-com.ub-proxy.fernuni-hagen.de/doi/10.1111/eufm.12296"
+    },
+    {
+      "context": "Full Access full Passive Hedge Fund Replication – Beyond the Linear Case Noël Amenc, Lionel Martellini, Jean-Christophe Meyfredi, Volker Ziemann, European Financial ManagementVolume 16, Issue 2First published: 25 February 2010 Abstract",
+      "doi": "10.1111/j.1468-036X.2008.00448.x",
+      "title": "Passive Hedge Fund Replication – Beyond the Linear Case",
+      "url": "https://onlinelibrary-wiley-com.ub-proxy.fernuni-hagen.de/doi/10.1111/j.1468-036X.2008.00448.x"
+    },
+    {
+      "context": "Original Article Full Access full Strategic Asset Allocation and the Role of Alternative Investments Douglas Cumming, Lars Helge Haß, Denis Schweizer, European Financial ManagementVolume 20, Issue 3First published: 19 March 2012 Abstract",
+      "doi": "10.1111/j.1468-036X.2012.00642.x",
+      "title": "Strategic Asset Allocation and the Role of Alternative Investments",
+      "url": "https://onlinelibrary-wiley-com.ub-proxy.fernuni-hagen.de/doi/10.1111/j.1468-036X.2012.00642.x"
+    },
+    {
+      "context": "ORIGINAL ARTICLE Full Access full Do fund managers time momentum? Evidence from mutual fund and hedge fund returns Feifei Wang, Lingling Zheng, European Financial ManagementVolume 30, Issue 1First published: 15 December 2022 Abstract",
+      "doi": "10.1111/eufm.12406",
+      "title": "Do fund managers time momentum? Evidence from mutual fund and hedge fund returns",
+      "url": "https://onlinelibrary-wiley-com.ub-proxy.fernuni-hagen.de/doi/10.1111/eufm.12406"
+    },
+    {
+      "context": "Original Article Full Access full The Returns to Hedge Fund Activism in Germany Wolfgang Bessler, Wolfgang Drobetz, Julian Holler, European Financial ManagementVolume 21, Issue 1First published: 28 February 2013 Abstract",
+      "doi": "10.1111/eufm.12004",
+      "title": "The Returns to Hedge Fund Activism in Germany",
+      "url": "https://onlinelibrary-wiley-com.ub-proxy.fernuni-hagen.de/doi/10.1111/eufm.12004"
+    },
+    {
+      "context": "Original Article Full Access full The Impact of Quantitative Methods on Hedge Fund Performance Ludwig Chincarini, European Financial ManagementVolume 20, Issue 5First published: 21 November 2013 Abstract",
+      "doi": "10.1111/eufm.12035",
+      "title": "The Impact of Quantitative Methods on Hedge Fund Performance",
+      "url": "https://onlinelibrary-wiley-com.ub-proxy.fernuni-hagen.de/doi/10.1111/eufm.12035"
+    },
+    {
+      "context": "Full Access full Conditioning Information and European Bond Fund Performance Florinda Silva, Maria do Céu Cortez, Manuel Rocha Armada, European Financial ManagementVolume 9, Issue 2First published: 29 May 2003 Abstract",
+      "doi": "10.1111/1468-036X.00216",
+      "title": "Conditioning Information and European Bond Fund Performance",
+      "url": "https://onlinelibrary-wiley-com.ub-proxy.fernuni-hagen.de/doi/10.1111/1468-036X.00216"
+    },
+    {
+      "context": "Original Article Full Access full Hedge Fund Activism and Information Disclosure: the Case of Germany Peter Weber, Heinz Zimmermann, European Financial ManagementVolume 19, Issue 5First published: 30 September 2011 Abstract",
+      "doi": "10.1111/j.1468-036X.2011.00626.x",
+      "title": "Hedge Fund Activism and Information Disclosure: the Case of Germany",
+      "url": "https://onlinelibrary-wiley-com.ub-proxy.fernuni-hagen.de/doi/10.1111/j.1468-036X.2011.00626.x"
+    },
+    {
+      "context": "ORIGINAL ARTICLE Open Access oa Bond Fund Herding and Corporate Bond Issuance Gi H. Kim, Xu Li, European Financial ManagementVolume 31, Issue 5First published: 08 April 2025 Abstract",
+      "doi": "10.1111/eufm.12554",
+      "title": "Bond Fund Herding and Corporate Bond Issuance",
+      "url": "https://onlinelibrary-wiley-com.ub-proxy.fernuni-hagen.de/doi/10.1111/eufm.12554"
+    },
+    {
+      "context": "ORIGINAL ARTICLE Open Access oa Born after the Volcker Rule: Regulatory change, managerial remuneration and hedge fund performance Michael Bowe, Olga Kolokolova, Lijie Yu, European Financial ManagementVolume 30, Issue 3First published: 06 September 2023 Abstract",
+      "doi": "10.1111/eufm.12457",
+      "title": "Born after the Volcker Rule: Regulatory change, managerial remuneration and hedge fund performance",
+      "url": "https://onlinelibrary-wiley-com.ub-proxy.fernuni-hagen.de/doi/10.1111/eufm.12457"
+    },
+    {
+      "context": "Article Full Access full The Market Liquidity Timing Skills of Debt-oriented Hedge Funds Baibing Li, Ji Luo, Kai-Hong Tee, European Financial ManagementVolume 23, Issue 1First published: 21 March 2016 Abstract",
+      "doi": "10.1111/eufm.12090",
+      "title": "The Market Liquidity Timing Skills of Debt-oriented Hedge Funds",
+      "url": "https://onlinelibrary-wiley-com.ub-proxy.fernuni-hagen.de/doi/10.1111/eufm.12090"
+    }
+  ],
+  "http": 200,
+  "title": "European Financial Management",
+  "total": "199",
+  "url": "https://onlinelibrary-wiley-com.ub-proxy.fernuni-hagen.de/action/doSearch?SeriesKey=1468036x&AllField=%28%22alpha%22+OR+%22excess+return%22+OR+%22abnormal+return%22+OR+%22risk-adjusted+return%22+OR+%22performance+evaluation%22+OR+%22performance+attribution%22+OR+%22performance+persistence%22+OR+%22benchmark%22+OR+%22tracking+error%22+OR+%22information+ratio%22+OR+%22Sharpe+ratio%22%29+AND+%28%22hedge+fund%22+OR+%22bond+fund%22+OR+%22fixed+income%22+OR+%22equity+fund%22+OR+%22alternative+investments%22+OR+%22multi-asset%22+OR+%22ESG%22+OR+%22sustainable+investing%22+OR+%22quantitative+active%22+OR+%22smart+beta%22%29&pageSize=20",
+  "returned": 20,
+  "checked_at": "2026-11-22T11:39:14+0100",
+  "search_id": "1f6d2ef6c887231a"
+}

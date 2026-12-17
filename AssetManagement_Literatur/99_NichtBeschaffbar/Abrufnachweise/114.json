@@ -1,0 +1,28 @@
+{
+  "doi": "10.1016/j.jfineco.2005.05.010",
+  "rank": 114,
+  "status": "Erfolg",
+  "path": "09_Fonds_Skill_Timing_Alpha/2006_AVRAMOV_Investing_in_mutual_funds_when_returns_are.pdf",
+  "route": "Repositorium",
+  "version": "CFR Working Paper",
+  "attempts": [
+    {
+      "url": "https://doi.org/10.2139/ssrn.555462",
+      "outcome": "HTTP 403"
+    },
+    {
+      "url": "https://www.econstor.eu/bitstream/10419/57727/1/69992278X.pdf",
+      "discovery_source": "Repositorium EconStor",
+      "outcome": "PDF geprüft"
+    }
+  ],
+  "next_step": "",
+  "resolver": "https://doi.org/10.1016/j.jfineco.2005.05.010",
+  "oa_index": "Geprüft",
+  "reason": "",
+  "url": "https://www.econstor.eu/bitstream/10419/57727/1/69992278X.pdf",
+  "pages": 63,
+  "sha256": "e2b35c9106b9d466c4b911035560d4f63762e239a22237d10526005d776e533b",
+  "followup_pdf": true,
+  "title_index_followup": "Abrufkandidaten: 0"
+}

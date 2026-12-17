@@ -1,0 +1,41 @@
+{
+  "journal": "Review of Asset Pricing Studies",
+  "provider": "Crossref (Verlagsmetadaten)",
+  "clusters": "A AND E",
+  "query": "(\"alpha\" OR \"excess return\" OR \"abnormal return\" OR \"risk-adjusted return\" OR \"performance evaluation\" OR \"performance attribution\" OR \"performance persistence\" OR \"benchmark\" OR \"tracking error\" OR \"information ratio\" OR \"Sharpe ratio\") AND (\"behavioral finance\" OR \"overconfidence\" OR \"sentiment\" OR \"herding\" OR \"reaching for yield\" OR \"machine learning\" OR \"artificial intelligence\" OR \"big data\" OR \"text analysis\" OR \"portfolio optimization\") [Crossref: kompakte Relevanzabfrage und lokaler Boolescher Filter]",
+  "submitted_query": "machine learning alpha portfolio management",
+  "exact_filter": "(\"alpha\" OR \"excess return\" OR \"abnormal return\" OR \"risk-adjusted return\" OR \"performance evaluation\" OR \"performance attribution\" OR \"performance persistence\" OR \"benchmark\" OR \"tracking error\" OR \"information ratio\" OR \"Sharpe ratio\") AND (\"behavioral finance\" OR \"overconfidence\" OR \"sentiment\" OR \"herding\" OR \"reaching for yield\" OR \"machine learning\" OR \"artificial intelligence\" OR \"big data\" OR \"text analysis\" OR \"portfolio optimization\")",
+  "page_limit": 35,
+  "window": "2000–2026",
+  "articles": [
+    {
+      "title": "Alpha Go Everywhere: Machine Learning and International Stock Returns",
+      "doi": "10.1093/rapstu/raaf005",
+      "url": "https://doi.org/10.1093/rapstu/raaf005",
+      "year": 2025,
+      "matched_terms": [
+        "alpha",
+        "machine learning"
+      ],
+      "container": "The Review of Asset Pricing Studies"
+    },
+    {
+      "title": "Is Positive Sentiment in Corporate Annual Reports Informative? Evidence from Deep Learning",
+      "doi": "10.1093/rapstu/raab005",
+      "url": "https://doi.org/10.1093/rapstu/raab005",
+      "year": 2021,
+      "matched_terms": [
+        "abnormal return",
+        "sentiment"
+      ],
+      "container": "The Review of Asset Pricing Studies"
+    }
+  ],
+  "url": "https://api.crossref.org/journals/2045-9920/works?filter=from-pub-date%3A2000-01-01%2Cuntil-pub-date%3A2026-11-22%2Ctype%3Ajournal-article&rows=35&select=DOI%2Ctitle%2Cauthor%2Cpublished%2Ccontainer-title%2Cabstract%2CURL%2CISSN%2Ctype&query.bibliographic=machine+learning+alpha+portfolio+management",
+  "http": 200,
+  "index_total": 12,
+  "examined": 12,
+  "returned": 2,
+  "checked_at": "2026-11-22T16:54:00+0100",
+  "search_id": "1620dc2b1499c2c9"
+}

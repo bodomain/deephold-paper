@@ -1,0 +1,28 @@
+{
+  "doi": "10.1111/jofi.12008",
+  "rank": 62,
+  "status": "Erfolg",
+  "path": "14_HedgeFunds_PrivateEquity_Alternative/2013_PATTON_On_the_HighFrequency_Dynamics_of_Hedge_Fund.pdf",
+  "route": "OA",
+  "version": "Verlagsfassung auf Autorenseite",
+  "attempts": [
+    {
+      "url": "https://doi.org/10.2139/ssrn.1874668",
+      "outcome": "HTTP 403"
+    },
+    {
+      "url": "https://public.econ.duke.edu/~ap172/Patton_Ramadorai_JF_2013.pdf",
+      "discovery_source": "Autorenseite Duke University",
+      "outcome": "PDF geprüft"
+    }
+  ],
+  "next_step": "",
+  "resolver": "https://doi.org/10.1111/jofi.12008",
+  "oa_index": "Geprüft",
+  "reason": "",
+  "url": "https://public.econ.duke.edu/~ap172/Patton_Ramadorai_JF_2013.pdf",
+  "pages": 39,
+  "sha256": "bd556e321478a579cbb618ef7aff7caa1575144ec57c51ecdcd259ced2b84748",
+  "followup_pdf": true,
+  "title_index_followup": "Abrufkandidaten: 0"
+}

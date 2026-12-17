@@ -1,0 +1,578 @@
+[
+  {
+    "doi": "10.1093/rof/rfu045",
+    "title": "Private Equity Fund Returns and Performance Persistence",
+    "authors": [
+      "Robert Marquez",
+      "Vikram Nanda",
+      "M. Deniz Yavuz"
+    ],
+    "journal": "Review of Finance",
+    "year": 2015,
+    "volume": "19",
+    "issue": "5",
+    "pages": "1783-1823",
+    "asset_classes": [
+      "Private Equity"
+    ],
+    "cluster_override": "06",
+    "selection_reason": "Ergänzt Rendite- und Persistenzmessung bei illiquiden Fonds.",
+    "source_url": "https://doi.org/10.1093/rof/rfu045",
+    "metadata_source": "https://api.crossref.org/works/10.1093/rof/rfu045"
+  },
+  {
+    "doi": "10.1016/j.jbankfin.2022.106424",
+    "title": "Buy low, sell high? Do private equity fund managers have market timing abilities?",
+    "authors": [
+      "Tim Jenkinson",
+      "Stefan Morkoetter",
+      "Tobias Schori",
+      "Thomas Wetzer"
+    ],
+    "journal": "Journal of Banking & Finance",
+    "year": 2022,
+    "volume": "138",
+    "issue": null,
+    "pages": "106424",
+    "asset_classes": [
+      "Private Equity"
+    ],
+    "cluster_override": "02",
+    "selection_reason": "Untersucht Timing-Fähigkeit von Private-Equity-Managern.",
+    "source_url": "https://doi.org/10.1016/j.jbankfin.2022.106424",
+    "metadata_source": "https://api.crossref.org/works/10.1016/j.jbankfin.2022.106424"
+  },
+  {
+    "doi": "10.1057/s41260-025-00406-2",
+    "title": "Sector-based portfolio changes of private equity funds during economic shocks",
+    "authors": [
+      "Moritz Wehking",
+      "Tim Alexander Herberger"
+    ],
+    "journal": "Journal of Asset Management",
+    "year": 2025,
+    "volume": "26",
+    "issue": "6",
+    "pages": "697-706",
+    "asset_classes": [
+      "Private Equity"
+    ],
+    "cluster_override": "06",
+    "selection_reason": "Ergänzt Portfolioumschichtungen von Private-Equity-Fonds bei Schocks.",
+    "source_url": "https://doi.org/10.1057/s41260-025-00406-2",
+    "metadata_source": "https://api.crossref.org/works/10.1057/s41260-025-00406-2"
+  },
+  {
+    "doi": "10.1057/s41260-024-00373-0",
+    "title": "The effect of sector specialisation on unlisted real estate fund performance amid economic downturns",
+    "authors": [
+      "Bas Hilders",
+      "Simon Marx",
+      "Sotiris Tsolacos"
+    ],
+    "journal": "Journal of Asset Management",
+    "year": 2025,
+    "volume": "26",
+    "issue": "1",
+    "pages": "15-29",
+    "asset_classes": [
+      "Immobilien"
+    ],
+    "cluster_override": "06",
+    "selection_reason": "Verbindet Spezialisierung mit der Performance nicht börsennotierter Immobilienfonds.",
+    "source_url": "https://doi.org/10.1057/s41260-024-00373-0",
+    "metadata_source": "https://api.crossref.org/works/10.1057/s41260-024-00373-0"
+  },
+  {
+    "doi": "10.1111/jfir.12019",
+    "title": "PERFORMANCE AND NEW MONEY CASH FLOWS IN REAL ESTATE MUTUAL FUNDS",
+    "authors": [
+      "Abhay Kaushik",
+      "Anita K. Pennathur"
+    ],
+    "journal": "Journal of Financial Research",
+    "year": 2013,
+    "volume": "36",
+    "issue": "4",
+    "pages": "453-470",
+    "asset_classes": [
+      "Immobilien"
+    ],
+    "cluster_override": "03",
+    "selection_reason": "Ergänzt die Beziehung zwischen Rendite und Mittelzuflüssen bei Immobilienfonds.",
+    "source_url": "https://doi.org/10.1111/jfir.12019",
+    "metadata_source": "https://api.crossref.org/works/10.1111/jfir.12019"
+  },
+  {
+    "doi": "10.1080/14697688.2012.724598",
+    "title": "Long–short versus long-only commodity funds",
+    "authors": [
+      "John M. Mulvey"
+    ],
+    "journal": "Quantitative Finance",
+    "year": 2012,
+    "volume": "12",
+    "issue": "12",
+    "pages": "1779-1785",
+    "asset_classes": [
+      "Rohstoffe"
+    ],
+    "cluster_override": "06",
+    "selection_reason": "Vergleicht Long-only- und Long-short-Rohstofffonds.",
+    "source_url": "https://doi.org/10.1080/14697688.2012.724598",
+    "metadata_source": "https://api.crossref.org/works/10.1080/14697688.2012.724598"
+  },
+  {
+    "doi": "10.1057/s41260-024-00352-5",
+    "title": "Core-satellite investing with commodity futures momentum",
+    "authors": [
+      "Immo Stadtmüller",
+      "Benjamin R. Auer",
+      "Frank Schuhmacher"
+    ],
+    "journal": "Journal of Asset Management",
+    "year": 2024,
+    "volume": "25",
+    "issue": "3",
+    "pages": "261-287",
+    "asset_classes": [
+      "Rohstoffe",
+      "Multi-Asset"
+    ],
+    "cluster_override": "06",
+    "selection_reason": "Ergänzt die Untersuchung aktiv gesteuerter Rohstoff-Futures in einem Core-Satellite-Portfolio.",
+    "source_url": "https://doi.org/10.1057/s41260-024-00352-5",
+    "metadata_source": "https://api.crossref.org/works/10.1057/s41260-024-00352-5"
+  },
+  {
+    "doi": "10.3905/jpm.2022.1.389",
+    "title": "Performance Evaluation, Factor Models, and Portfolio Strategies: Evidence from Chinese Mutual Funds",
+    "authors": [
+      "Yeguang Chi",
+      "Yu Liu",
+      "Xiao Qiao"
+    ],
+    "journal": "The Journal of Portfolio Management",
+    "year": 2022,
+    "volume": "48",
+    "issue": "8",
+    "pages": "159-176",
+    "asset_classes": [
+      "Aktienfonds"
+    ],
+    "cluster_override": "04",
+    "selection_reason": "Ergänzt Faktorenmodelle und Performancebewertung für chinesische Fonds in einem Kernjournal.",
+    "source_url": "https://doi.org/10.3905/jpm.2022.1.389",
+    "metadata_source": "https://api.crossref.org/works/10.3905/jpm.2022.1.389"
+  },
+  {
+    "doi": "10.3905/jpm.2009.35.3.079",
+    "error": "429 Client Error: Too Many Requests for url: https://api.crossref.org/works/10.3905/jpm.2009.35.3.079",
+    "metadata_source": "https://api.crossref.org/works/10.3905/jpm.2009.35.3.079"
+  },
+  {
+    "doi": "10.3905/jfi.2026.008",
+    "title": "Common Risk Exposures in Bond Funds: Implications for Performance Evaluation and Portfolio Construction",
+    "authors": [
+      "David Blitz",
+      "Frank J. Fabozzi"
+    ],
+    "journal": "The Journal of Fixed Income",
+    "year": 2026,
+    "volume": null,
+    "issue": null,
+    "pages": "jfi.2026.008",
+    "asset_classes": [
+      "Anleihen"
+    ],
+    "cluster_override": "05",
+    "selection_reason": "Ergänzt Risikotreiber, Bewertung und Portfoliokonstruktion bei Anleihefonds.",
+    "source_url": "https://doi.org/10.3905/jfi.2026.008",
+    "metadata_source": "https://api.crossref.org/works/10.3905/jfi.2026.008"
+  },
+  {
+    "doi": "10.3905/jai.2014.17.3.026",
+    "title": "Hedge Funds versus Mutual Funds (2): <i>An Examination of Multialternative Mutual Funds</i>",
+    "authors": [
+      "David F. McCarthy"
+    ],
+    "journal": "The Journal of Alternative Investments",
+    "year": 2014,
+    "volume": "17",
+    "issue": "3",
+    "pages": "26-42",
+    "asset_classes": [
+      "Liquid Alternatives",
+      "Multi-Asset"
+    ],
+    "cluster_override": "06",
+    "selection_reason": "Vergleicht alternative Publikumsfonds mit Hedgefonds.",
+    "source_url": "https://doi.org/10.3905/jai.2014.17.3.026",
+    "metadata_source": "https://api.crossref.org/works/10.3905/jai.2014.17.3.026"
+  },
+  {
+    "doi": "10.3905/jai.2019.1.073",
+    "error": "429 Client Error: Too Many Requests for url: https://api.crossref.org/works/10.3905/jai.2019.1.073",
+    "metadata_source": "https://api.crossref.org/works/10.3905/jai.2019.1.073"
+  },
+  {
+    "doi": "10.1111/jofi.13381",
+    "title": "Currency Management by International Fixed‐Income Mutual Funds",
+    "authors": [
+      "CLEMENS SIALM",
+      "QIFEI ZHU"
+    ],
+    "journal": "The Journal of Finance",
+    "year": 2024,
+    "volume": "79",
+    "issue": "6",
+    "pages": "4037-4081",
+    "asset_classes": [
+      "Internationale Anleihen",
+      "Währungen"
+    ],
+    "cluster_override": "05",
+    "selection_reason": "Deckt aktives Währungsmanagement in internationalen Anleihefonds ab.",
+    "source_url": "https://doi.org/10.1111/jofi.13381",
+    "metadata_source": "https://api.crossref.org/works/10.1111/jofi.13381"
+  },
+  {
+    "doi": "10.1111/fire.12299",
+    "title": "Side‐by‐side management of mutual funds and actively managed exchange traded funds",
+    "authors": [
+      "Adam L. Aiken",
+      "D. Eli Sherrill",
+      "Kate Upton"
+    ],
+    "journal": "Financial Review",
+    "year": 2022,
+    "volume": "57",
+    "issue": "3",
+    "pages": "533-557",
+    "asset_classes": [
+      "Aktienfonds",
+      "Aktive ETFs"
+    ],
+    "cluster_override": "01",
+    "selection_reason": "Ergänzt paralleles Management aktiver ETFs und Publikumsfonds.",
+    "source_url": "https://doi.org/10.1111/fire.12299",
+    "metadata_source": "https://api.crossref.org/works/10.1111/fire.12299"
+  },
+  {
+    "title": "Emerging Market Bond Funds: A Comprehensive Analysis",
+    "authors": [
+      "Sirapat Polwitoon",
+      "Oranee Tawatnuntachai"
+    ],
+    "journal": "Financial Review",
+    "year": 2008,
+    "volume": "43",
+    "issue": "1",
+    "pages": "51-84",
+    "cluster_override": "05",
+    "asset_classes": [
+      "Anleihen",
+      "Schwellenländer"
+    ],
+    "selection_reason": "Vergleicht aktive Schwellenländer-Anleihefonds und ihre risikobereinigte Performance.",
+    "metadata_source": "https://pure.psu.edu/en/publications/emerging-market-bond-funds-a-comprehensive-analysis/",
+    "doi": "10.1111/j.1540-6288.2007.00186.x",
+    "source_url": "https://doi.org/10.1111/j.1540-6288.2007.00186.x"
+  },
+  {
+    "doi": "10.1287/mnsc.2022.4394",
+    "title": "Analyzing Active Fund Managers’ Commitment to ESG: Evidence from the United Nations Principles for Responsible Investment",
+    "authors": [
+      "Soohun Kim",
+      "Aaron Yoon"
+    ],
+    "journal": "Management Science",
+    "year": 2023,
+    "volume": "69",
+    "issue": "2",
+    "pages": "741-758",
+    "asset_classes": [
+      "Aktienfonds",
+      "ESG"
+    ],
+    "cluster_override": "08",
+    "selection_reason": "Prüft die ESG-Verpflichtungen aktiver Fondsmanager anhand der PRI.",
+    "source_url": "https://doi.org/10.1287/mnsc.2022.4394",
+    "metadata_source": "https://api.crossref.org/works/10.1287/mnsc.2022.4394"
+  },
+  {
+    "doi": "10.1057/s41260-023-00345-w",
+    "title": "Which investors support the transition toward a low-carbon economy? Exit and Voice in mutual funds",
+    "authors": [
+      "Jonas Zink"
+    ],
+    "journal": "Journal of Asset Management",
+    "year": 2024,
+    "volume": "25",
+    "issue": "2",
+    "pages": "147-161",
+    "asset_classes": [
+      "Aktienfonds",
+      "ESG"
+    ],
+    "cluster_override": "08",
+    "selection_reason": "Ergänzt Desinvestition und Stimmrechtsausübung als alternative Maßnahmen.",
+    "source_url": "https://doi.org/10.1057/s41260-023-00345-w",
+    "metadata_source": "https://api.crossref.org/works/10.1057/s41260-023-00345-w"
+  },
+  {
+    "doi": "10.1111/eufm.12406",
+    "title": "Do fund managers time momentum? Evidence from mutual fund and hedge fund returns",
+    "authors": [
+      "Feifei Wang",
+      "Lingling Zheng"
+    ],
+    "journal": "European Financial Management",
+    "year": 2024,
+    "volume": "30",
+    "issue": "1",
+    "pages": "55-91",
+    "asset_classes": [
+      "Aktienfonds",
+      "Hedgefonds"
+    ],
+    "cluster_override": "02",
+    "selection_reason": "Untersucht Momentum-Timing in zwei Fondssegmenten.",
+    "source_url": "https://doi.org/10.1111/eufm.12406",
+    "metadata_source": "https://api.crossref.org/works/10.1111/eufm.12406"
+  },
+  {
+    "doi": "10.1093/rfs/hhx105",
+    "title": "Are Mutual Fund Managers Paid for Investment Skill?",
+    "authors": [
+      "Markus Ibert",
+      "Ron Kaniel",
+      "Stijn Van Nieuwerburgh",
+      "Roine Vestman"
+    ],
+    "journal": "The Review of Financial Studies",
+    "year": 2018,
+    "volume": "31",
+    "issue": "2",
+    "pages": "715-772",
+    "asset_classes": [
+      "Aktienfonds"
+    ],
+    "cluster_override": "02",
+    "selection_reason": "Verknüpft Managervergütung mit gemessener Anlagefähigkeit.",
+    "source_url": "https://doi.org/10.1093/rfs/hhx105",
+    "metadata_source": "https://api.crossref.org/works/10.1093/rfs/hhx105"
+  },
+  {
+    "doi": "10.1017/s0022109016000387",
+    "title": "What Is the Nature of Hedge Fund Manager Skills? Evidence from the Risk-Arbitrage Strategy",
+    "authors": [
+      "Charles Cao",
+      "Bradley A. Goldie",
+      "Bing Liang",
+      "Lubomir Petrasek"
+    ],
+    "journal": "Journal of Financial and Quantitative Analysis",
+    "year": 2016,
+    "volume": "51",
+    "issue": "3",
+    "pages": "929-957",
+    "asset_classes": [
+      "Hedgefonds",
+      "Risk Arbitrage"
+    ],
+    "cluster_override": "02",
+    "selection_reason": "Untersucht managerspezifischen Skill bei Übernahmearbitrage.",
+    "source_url": "https://doi.org/10.1017/s0022109016000387",
+    "metadata_source": "https://api.crossref.org/works/10.1017/s0022109016000387"
+  },
+  {
+    "doi": "10.1016/j.jbankfin.2026.107776",
+    "title": "Do corporate bond mutual funds exhibit investment skill? Evidence from earnings announcements",
+    "authors": [
+      "Xiao Li",
+      "Ying Wang",
+      "Jason Wei"
+    ],
+    "journal": "Journal of Banking & Finance",
+    "year": 2026,
+    "volume": "191",
+    "issue": null,
+    "pages": "107776",
+    "asset_classes": [
+      "Unternehmensanleihen"
+    ],
+    "cluster_override": "05",
+    "selection_reason": "Untersucht Skill von Anleihefonds anhand von Ergebnisankündigungen.",
+    "source_url": "https://doi.org/10.1016/j.jbankfin.2026.107776",
+    "metadata_source": "https://api.crossref.org/works/10.1016/j.jbankfin.2026.107776"
+  },
+  {
+    "doi": "10.1093/rof/rfad015",
+    "title": "Low Carbon Mutual Funds",
+    "authors": [
+      "Marco Ceccarelli",
+      "Stefano Ramelli",
+      "Alexander F Wagner"
+    ],
+    "journal": "Review of Finance",
+    "year": 2024,
+    "volume": "28",
+    "issue": "1",
+    "pages": "45-74",
+    "asset_classes": [
+      "Aktienfonds",
+      "ESG"
+    ],
+    "cluster_override": "08",
+    "selection_reason": "Ergänzt die Untersuchung kohlenstoffarmer Publikumsfonds.",
+    "source_url": "https://doi.org/10.1093/rof/rfad015",
+    "metadata_source": "https://api.crossref.org/works/10.1093/rof/rfad015"
+  },
+  {
+    "doi": "10.1016/j.jfineco.2021.07.012",
+    "title": "Fund manager skill in an era of globalization: Offshore concentration and fund performance",
+    "authors": [
+      "John Jianqiu Bai",
+      "Yuehua Tang",
+      "Chi Wan",
+      "H. Zafer Yüksel"
+    ],
+    "journal": "Journal of Financial Economics",
+    "year": 2022,
+    "volume": "145",
+    "issue": "2",
+    "pages": "18-40",
+    "asset_classes": [
+      "Internationale Aktien"
+    ],
+    "cluster_override": "02",
+    "selection_reason": "Untersucht Skill und Konzentration außerhalb des Heimatmarkts.",
+    "source_url": "https://doi.org/10.1016/j.jfineco.2021.07.012",
+    "metadata_source": "https://api.crossref.org/works/10.1016/j.jfineco.2021.07.012"
+  },
+  {
+    "doi": "10.1057/s41260-017-0053-8",
+    "title": "Assessing hedge fund performance with institutional constraints: evidence from CTA funds",
+    "authors": [
+      "Marat Molyboga",
+      "Seungho Baek",
+      "John F. O. Bilson"
+    ],
+    "journal": "Journal of Asset Management",
+    "year": 2017,
+    "volume": "18",
+    "issue": "7",
+    "pages": "547-565",
+    "asset_classes": [
+      "Managed Futures",
+      "CTA"
+    ],
+    "cluster_override": "06",
+    "selection_reason": "Bewertet Performance von CTA-Fonds unter institutionellen Anlagerestriktionen.",
+    "source_url": "https://doi.org/10.1057/s41260-017-0053-8",
+    "metadata_source": "https://api.crossref.org/works/10.1057/s41260-017-0053-8"
+  },
+  {
+    "doi": "10.1111/jfir.12466",
+    "title": "Tournament effects in equity mutual funds: Impact of economic conditions and investment styles",
+    "authors": [
+      "Stéphane Chrétien",
+      "Frank Coggins",
+      "Catherine Deslauriers"
+    ],
+    "journal": "Journal of Financial Research",
+    "year": 2026,
+    "volume": "49",
+    "issue": "1",
+    "pages": "286-325",
+    "asset_classes": [
+      "Aktienfonds"
+    ],
+    "cluster_override": "07",
+    "selection_reason": "Ergänzt Anreiz- und Turnierverhalten über Konjunktur und Anlagestile.",
+    "source_url": "https://doi.org/10.1111/jfir.12466",
+    "metadata_source": "https://api.crossref.org/works/10.1111/jfir.12466"
+  },
+  {
+    "doi": "10.1016/j.irfa.2016.07.006",
+    "title": "Fund managers' herding and the sensitivity of fund flows to past performance",
+    "authors": [
+      "Lorenzo Casavecchia"
+    ],
+    "journal": "International Review of Financial Analysis",
+    "year": 2016,
+    "volume": "47",
+    "issue": null,
+    "pages": "205-221",
+    "asset_classes": [
+      "Aktienfonds"
+    ],
+    "cluster_override": "07",
+    "selection_reason": "Verknüpft Herdenverhalten von Fondsmanagern mit der Reaktion von Mittelzuflüssen.",
+    "source_url": "https://doi.org/10.1016/j.irfa.2016.07.006",
+    "metadata_source": "https://api.crossref.org/works/10.1016/j.irfa.2016.07.006"
+  },
+  {
+    "title": "Artificial intelligence exchange-traded funds: the intersection of finance, technology and sustainability",
+    "authors": [
+      "Claudio Boido",
+      "Mauro Aliano"
+    ],
+    "journal": "Journal of Asset Management",
+    "year": 2025,
+    "volume": "26",
+    "issue": "4",
+    "pages": "345-354",
+    "cluster_override": "09",
+    "asset_classes": [
+      "ETFs",
+      "Aktienfonds"
+    ],
+    "selection_reason": "Vergleicht Risiko- und Renditeprofile börsengehandelter Fonds mit KI-Bezug.",
+    "metadata_source": "https://usiena-air.unisi.it/handle/11365/1293694",
+    "doi": "10.1057/s41260-025-00408-0",
+    "source_url": "https://doi.org/10.1057/s41260-025-00408-0"
+  },
+  {
+    "doi": "10.1017/s0022109022000618",
+    "title": "Diseconomies of Scale in Quantitative and Fundamental Investment Styles",
+    "authors": [
+      "Richard B. Evans",
+      "Martin Rohleder",
+      "Hendrik Tentesch",
+      "Marco Wilkens"
+    ],
+    "journal": "Journal of Financial and Quantitative Analysis",
+    "year": 2023,
+    "volume": "58",
+    "issue": "6",
+    "pages": "2417-2445",
+    "asset_classes": [
+      "Aktienfonds"
+    ],
+    "cluster_override": "09",
+    "selection_reason": "Direkter Vergleich quantitativer und fundamentaler aktiver Anlagestile.",
+    "source_url": "https://doi.org/10.1017/s0022109022000618",
+    "metadata_source": "https://api.crossref.org/works/10.1017/s0022109022000618"
+  },
+  {
+    "doi": "10.1007/s11573-007-0004-9",
+    "title": "Selection, market timing and style timing of equity mutual funds — evidence from Germany",
+    "authors": [
+      "Olaf Stotz"
+    ],
+    "journal": "Journal of Business Economics",
+    "year": 2007,
+    "volume": "77",
+    "issue": "1",
+    "pages": "51-73",
+    "asset_classes": [
+      "Aktienfonds"
+    ],
+    "cluster_override": "02",
+    "selection_reason": "Ergänzt Evidenz zu Auswahl, Markt- und Stil-Timing aus Deutschland.",
+    "source_url": "https://doi.org/10.1007/s11573-007-0004-9",
+    "metadata_source": "https://api.crossref.org/works/10.1007/s11573-007-0004-9"
+  }
+]

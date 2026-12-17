@@ -1,0 +1,19 @@
+{
+  "doi": "10.1111/j.1540-6261.2007.01215.x",
+  "rank": 21,
+  "status": "Teilweise",
+  "path": "",
+  "route": "",
+  "version": "",
+  "attempts": [
+    {
+      "url": "https://doi.org/10.2139/ssrn.623102",
+      "outcome": "HTTP 403"
+    }
+  ],
+  "next_step": "Manuell über FernUni prüfen",
+  "resolver": "https://doi.org/10.1111/j.1540-6261.2007.01215.x",
+  "oa_index": "Geprüft",
+  "reason": "Kein geprüfter frei abrufbarer Volltext. Lizenzierte Fassung manuell prüfen.",
+  "title_index_followup": "Abrufkandidaten: 0"
+}

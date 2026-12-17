@@ -1,0 +1,24 @@
+{
+  "doi": "10.1016/j.jfineco.2018.07.012",
+  "rank": 44,
+  "status": "Erfolg",
+  "path": "12_Behavioral_Biases_Sentiment/2019_Cai_Institutional_herding_and_its_price_impact_Evid.pdf",
+  "route": "Repositorium",
+  "version": "FEDS Working Paper 2016-091",
+  "attempts": [
+    {
+      "url": "https://www.federalreserve.gov/econresdata/feds/2016/files/2016091pap.pdf",
+      "discovery_source": "Repositorium Federal Reserve Board",
+      "outcome": "PDF geprüft"
+    }
+  ],
+  "next_step": "",
+  "resolver": "https://doi.org/10.1016/j.jfineco.2018.07.012",
+  "oa_index": "Geprüft",
+  "reason": "",
+  "url": "https://www.federalreserve.gov/econresdata/feds/2016/files/2016091pap.pdf",
+  "pages": 58,
+  "sha256": "7fe24966058ee5348e05fa1cc41fa5a8a7e663264fc48c8d218666a6a307f18c",
+  "followup_pdf": true,
+  "title_index_followup": "Abrufkandidaten: 0"
+}

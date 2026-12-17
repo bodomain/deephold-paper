@@ -1,0 +1,30 @@
+{
+  "doi": "10.1016/j.jfineco.2024.103931",
+  "rank": 30,
+  "status": "Erfolg",
+  "path": "13_FixedIncome_Fonds_Liquiditaet/2024_Kuong_Monetary_policy_and_fragility_in_corporate_bo.pdf",
+  "route": "OA",
+  "version": "Verlagsfassung",
+  "attempts": [
+    {
+      "url": "https://hdl.handle.net/2031/e60255f6-a2ec-4f71-8e80-4a51427cd758",
+      "outcome": "HTTP 403"
+    },
+    {
+      "url": "https://doi.org/10.2139/ssrn.3189813",
+      "outcome": "HTTP 403"
+    },
+    {
+      "url": "https://jfe-journal.org/wp-content/uploads/Monetary-policy-and-fragility-in-corporate-bond.pdf",
+      "discovery_source": "Website des Journal of Financial Economics",
+      "outcome": "PDF geprüft"
+    }
+  ],
+  "next_step": "",
+  "resolver": "https://doi.org/10.1016/j.jfineco.2024.103931",
+  "oa_index": "Geprüft",
+  "reason": "",
+  "url": "https://jfe-journal.org/wp-content/uploads/Monetary-policy-and-fragility-in-corporate-bond.pdf",
+  "pages": 19,
+  "sha256": "a332556e46177818dd9e55106d1b5477fd74a368e791db3ea423deb327a12982"
+}

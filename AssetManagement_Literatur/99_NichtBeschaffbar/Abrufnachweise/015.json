@@ -1,0 +1,22 @@
+{
+  "doi": "10.1016/j.jfineco.2010.05.009",
+  "rank": 15,
+  "status": "Erfolg",
+  "path": "13_FixedIncome_Fonds_Liquiditaet/2010_Chen_Measuring_the_timing_ability_and_performance_o.pdf",
+  "route": "Repositorium",
+  "version": "NBER Working Paper w15318",
+  "attempts": [
+    {
+      "url": "https://www.nber.org/system/files/working_papers/w15318/w15318.pdf",
+      "discovery_source": "https://data.nber.org/nber_paper_chapter_metadata/tsv/ref.tsv",
+      "outcome": "PDF geprüft"
+    }
+  ],
+  "next_step": "",
+  "resolver": "https://doi.org/10.1016/j.jfineco.2010.05.009",
+  "oa_index": "Geprüft",
+  "reason": "",
+  "url": "https://www.nber.org/system/files/working_papers/w15318/w15318.pdf",
+  "pages": 50,
+  "sha256": "35b8399bccd7c085292aa3770b1d09536f56469f0941ba4b640973eee246ad2a"
+}

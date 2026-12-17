@@ -1,0 +1,24 @@
+{
+  "doi": "10.2469/faj.v60.n5.2657",
+  "rank": 102,
+  "status": "Erfolg",
+  "path": "14_HedgeFunds_PrivateEquity_Alternative/2004_Fung_Hedge_Fund_Benchmarks_A_Risk_Based_Approach.pdf",
+  "route": "OA",
+  "version": "Autorenfassung",
+  "attempts": [
+    {
+      "url": "https://people.duke.edu/~dah7/HF-RF.pdf",
+      "discovery_source": "Autorenseite Duke University",
+      "outcome": "PDF geprüft"
+    }
+  ],
+  "next_step": "",
+  "resolver": "https://doi.org/10.2469/faj.v60.n5.2657",
+  "oa_index": "Geprüft",
+  "reason": "",
+  "url": "https://people.duke.edu/~dah7/HF-RF.pdf",
+  "pages": 49,
+  "sha256": "f37720e7ed5f37288ce4c15deafecbae583a1d39c56be85a4d158c85241579e9",
+  "followup_pdf": true,
+  "title_index_followup": "Abrufkandidaten: 0"
+}

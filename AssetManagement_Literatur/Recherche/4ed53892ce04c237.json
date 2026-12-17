@@ -1,0 +1,137 @@
+{
+  "journal": "Journal of Finance",
+  "provider": "Wiley",
+  "clusters": "C AND E",
+  "query": "(\"mutual fund\" OR \"active management\" OR \"active investing\" OR \"fund performance\" OR \"fund flows\" OR \"flow-performance\" OR \"redemption risk\" OR \"investor behavior\" OR \"institutional investors\" OR \"fund governance\" OR \"managerial incentives\") AND (\"behavioral finance\" OR \"overconfidence\" OR \"sentiment\" OR \"herding\" OR \"reaching for yield\" OR \"machine learning\" OR \"artificial intelligence\" OR \"big data\" OR \"text analysis\" OR \"portfolio optimization\")",
+  "window": "All years searched; selection focus 2000-2026",
+  "page_limit": 20,
+  "articles": [
+    {
+      "context": "ARTICLE Full Access full Does Herding Behavior Reveal Skill? An Analysis of Mutual Fund Performance HAO JIANG, MICHELA VERARDO, The Journal of FinanceVolume 73, Issue 5First published: 19 June 2018 Abstract",
+      "doi": "10.1111/jofi.12699",
+      "title": "Does Herding Behavior Reveal Skill? An Analysis of Mutual Fund Performance",
+      "url": "https://onlinelibrary-wiley-com.ub-proxy.fernuni-hagen.de/doi/10.1111/jofi.12699"
+    },
+    {
+      "context": "ARTICLE Full Access full Mutual Fund Performance and the Incentive to Generate Alpha DIANE DEL GUERCIO, JONATHAN REUTER, The Journal of FinanceVolume 69, Issue 4First published: 19 March 2013 Abstract",
+      "doi": "10.1111/jofi.12048",
+      "title": "Mutual Fund Performance and the Incentive to Generate Alpha",
+      "url": "https://onlinelibrary-wiley-com.ub-proxy.fernuni-hagen.de/doi/10.1111/jofi.12048"
+    },
+    {
+      "context": "Full Access full Changing Names with Style: Mutual Fund Name Changes and Their Effects on Fund Flows MICHAEL J. COOPER, HUSEYIN GULEN, P. RAGHAVENDRA RAU, The Journal of FinanceVolume 60, Issue 6First published: 10 November 2005 Abstract",
+      "doi": "10.1111/j.1540-6261.2005.00818.x",
+      "title": "Changing Names with Style: Mutual Fund Name Changes and Their Effects on Fund Flows",
+      "url": "https://onlinelibrary-wiley-com.ub-proxy.fernuni-hagen.de/doi/10.1111/j.1540-6261.2005.00818.x"
+    },
+    {
+      "context": "Full Access full Participation Costs and the Sensitivity of Fund Flows to Past Performance JENNIFER HUANG, KELSEY D. WEI, HONG YAN, The Journal of FinanceVolume 62, Issue 3First published: 08 May 2007 Abstract",
+      "doi": "10.1111/j.1540-6261.2007.01236.x",
+      "title": "Participation Costs and the Sensitivity of Fund Flows to Past Performance",
+      "url": "https://onlinelibrary-wiley-com.ub-proxy.fernuni-hagen.de/doi/10.1111/j.1540-6261.2007.01236.x"
+    },
+    {
+      "context": "Full Access full False Discoveries in Mutual Fund Performance: Measuring Luck in Estimated Alphas LAURENT BARRAS, OLIVIER SCAILLET, RUSS WERMERS, The Journal of FinanceVolume 65, Issue 1First published: 13 January 2010 Abstract",
+      "doi": "10.1111/j.1540-6261.2009.01527.x",
+      "title": "False Discoveries in Mutual Fund Performance: Measuring Luck in Estimated Alphas",
+      "url": "https://onlinelibrary-wiley-com.ub-proxy.fernuni-hagen.de/doi/10.1111/j.1540-6261.2009.01527.x"
+    },
+    {
+      "context": "Article Full Access full Mutual Fund Herding and the Impact on Stock Prices Russ Wermers, The Journal of FinanceVolume 54, Issue 2First published: 17 December 2002 Abstract",
+      "doi": "10.1111/0022-1082.00118",
+      "title": "Mutual Fund Herding and the Impact on Stock Prices",
+      "url": "https://onlinelibrary-wiley-com.ub-proxy.fernuni-hagen.de/doi/10.1111/0022-1082.00118"
+    },
+    {
+      "context": "Full Access full The Interim Trading Skills of Institutional Investors ANDY PUCKETT, XUEMIN (STERLING) YAN, The Journal of FinanceVolume 66, Issue 2First published: 21 March 2011 Abstract",
+      "doi": "10.1111/j.1540-6261.2010.01643.x",
+      "title": "The Interim Trading Skills of Institutional Investors",
+      "url": "https://onlinelibrary-wiley-com.ub-proxy.fernuni-hagen.de/doi/10.1111/j.1540-6261.2010.01643.x"
+    },
+    {
+      "context": "ARTICLE Full Access full Reaching for Yield in the Bond Market BO BECKER, VICTORIA IVASHINA, The Journal of FinanceVolume 70, Issue 5First published: 06 August 2014 Abstract",
+      "doi": "10.1111/jofi.12199",
+      "title": "Reaching for Yield in the Bond Market",
+      "url": "https://onlinelibrary-wiley-com.ub-proxy.fernuni-hagen.de/doi/10.1111/jofi.12199"
+    },
+    {
+      "context": "Full Access full Directors' Ownership in the U.S. Mutual Fund Industry QI CHEN, ITAY GOLDSTEIN, WEI JIANG, The Journal of FinanceVolume 63, Issue 6First published: 11 November 2008 Abstract",
+      "doi": "10.1111/j.1540-6261.2008.01410.x",
+      "title": "Directors' Ownership in the U.S. Mutual Fund Industry",
+      "url": "https://onlinelibrary-wiley-com.ub-proxy.fernuni-hagen.de/doi/10.1111/j.1540-6261.2008.01410.x"
+    },
+    {
+      "context": "Full Access full Can Mutual Fund “Stars” Really Pick Stocks? New Evidence from a Bootstrap Analysis ROBERT KOSOWSKI, ALLAN TIMMERMANN, RUSS WERMERS, HAL WHITE, The Journal of FinanceVolume 61, Issue 6First published: 11 January 2007 Abstract",
+      "doi": "10.1111/j.1540-6261.2006.01015.x",
+      "title": "Can Mutual Fund “Stars” Really Pick Stocks? New Evidence from a Bootstrap Analysis",
+      "url": "https://onlinelibrary-wiley-com.ub-proxy.fernuni-hagen.de/doi/10.1111/j.1540-6261.2006.01015.x"
+    },
+    {
+      "context": "Full Access full Mutual Fund Trading Pressure: Firm-Level Stock Price Impact and Timing of SEOs MOZAFFAR KHAN, LEONID KOGAN, GEORGE SERAFEIM, The Journal of FinanceVolume 67, Issue 4First published: 19 July 2012 Abstract",
+      "doi": "10.1111/j.1540-6261.2012.01750.x",
+      "title": "Mutual Fund Trading Pressure: Firm-Level Stock Price Impact and Timing of SEOs",
+      "url": "https://onlinelibrary-wiley-com.ub-proxy.fernuni-hagen.de/doi/10.1111/j.1540-6261.2012.01750.x"
+    },
+    {
+      "context": "Full Access full Favoritism in Mutual Fund Families? Evidence on Strategic Cross-Fund Subsidization JOSÉ-MIGUEL GASPAR, MASSIMO MASSA, PEDRO MATOS, The Journal of FinanceVolume 61, Issue 1First published: 20 January 2006 Abstract",
+      "doi": "10.1111/j.1540-6261.2006.00830.x",
+      "title": "Favoritism in Mutual Fund Families? Evidence on Strategic Cross-Fund Subsidization",
+      "url": "https://onlinelibrary-wiley-com.ub-proxy.fernuni-hagen.de/doi/10.1111/j.1540-6261.2006.00830.x"
+    },
+    {
+      "context": "Articles Full Access full Are Some Mutual Fund Managers Better Than Others? Cross-Sectional Patterns in Behavior and Performance Judith Chevalier, Glenn Ellison, The Journal of FinanceVolume 54, Issue 3First published: 17 December 2002 Abstract",
+      "doi": "10.1111/0022-1082.00130",
+      "title": "Are Some Mutual Fund Managers Better Than Others? Cross-Sectional Patterns in Behavior and Performance",
+      "url": "https://onlinelibrary-wiley-com.ub-proxy.fernuni-hagen.de/doi/10.1111/0022-1082.00130"
+    },
+    {
+      "context": "ARTICLE Full Access full Mutual Fund Holdings of Credit Default Swaps: Liquidity, Yield, and Risk WEI JIANG, JITAO OU, ZHONGYAN ZHU, The Journal of FinanceVolume 76, Issue 2First published: 04 December 2020 Abstract",
+      "doi": "10.1111/jofi.12996",
+      "title": "Mutual Fund Holdings of Credit Default Swaps: Liquidity, Yield, and Risk",
+      "url": "https://onlinelibrary-wiley-com.ub-proxy.fernuni-hagen.de/doi/10.1111/jofi.12996"
+    },
+    {
+      "context": "Article no Preferences for Stock Characteristics As Revealed by Mutual Fund Portfolio Holdings ERIC G. FALKENSTEIN, The Journal of FinanceVolume 51, Issue 1First published: March 1996 Abstract",
+      "doi": "10.1111/j.1540-6261.1996.tb05204.x",
+      "title": "Preferences for Stock Characteristics As Revealed by Mutual Fund Portfolio Holdings",
+      "url": "https://onlinelibrary-wiley-com.ub-proxy.fernuni-hagen.de/doi/10.1111/j.1540-6261.1996.tb05204.x"
+    },
+    {
+      "context": "ARTICLE Full Access full Selling Fast and Buying Slow: Heuristics and Trading Performance of Institutional Investors KLAKOW AKEPANIDTAWORN, RICK DI MASCIO, ALEX IMAS, LAWRENCE D.W. SCHMIDT, The Journal of FinanceVolume 78, Issue 6First published: 11 August 2023 Abstract",
+      "doi": "10.1111/jofi.13271",
+      "title": "Selling Fast and Buying Slow: Heuristics and Trading Performance of Institutional Investors",
+      "url": "https://onlinelibrary-wiley-com.ub-proxy.fernuni-hagen.de/doi/10.1111/jofi.13271"
+    },
+    {
+      "context": "Full Access full Presidential Address: The Cost of Active Investing KENNETH R. FRENCH, The Journal of FinanceVolume 63, Issue 4First published: 19 July 2008 Abstract",
+      "doi": "10.1111/j.1540-6261.2008.01368.x",
+      "title": "Presidential Address: The Cost of Active Investing",
+      "url": "https://onlinelibrary-wiley-com.ub-proxy.fernuni-hagen.de/doi/10.1111/j.1540-6261.2008.01368.x"
+    },
+    {
+      "context": "ARTICLE Full Access full The People in Your Neighborhood: Social Interactions and Mutual Fund Portfolios VERONIKA K. POOL, NOAH STOFFMAN, SCOTT E. YONKER, The Journal of FinanceVolume 70, Issue 6First published: 02 September 2014 Abstract",
+      "doi": "10.1111/jofi.12208",
+      "title": "The People in Your Neighborhood: Social Interactions and Mutual Fund Portfolios",
+      "url": "https://onlinelibrary-wiley-com.ub-proxy.fernuni-hagen.de/doi/10.1111/jofi.12208"
+    },
+    {
+      "context": "ARTICLE Full Access full Cautious Risk Takers: Investor Preferences and Demand for Active Management VALERY POLKOVNICHENKO, KELSEY D. WEI, FENG ZHAO, The Journal of FinanceVolume 74, Issue 2First published: 13 December 2018 Abstract",
+      "doi": "10.1111/jofi.12747",
+      "title": "Cautious Risk Takers: Investor Preferences and Demand for Active Management",
+      "url": "https://onlinelibrary-wiley-com.ub-proxy.fernuni-hagen.de/doi/10.1111/jofi.12747"
+    },
+    {
+      "context": "ARTICLE Full Access full Skill, Scale, and Value Creation in the Mutual Fund Industry LAURENT BARRAS, PATRICK GAGLIARDINI, OLIVIER SCAILLET, The Journal of FinanceVolume 77, Issue 1First published: 07 November 2021 Abstract",
+      "doi": "10.1111/jofi.13096",
+      "title": "Skill, Scale, and Value Creation in the Mutual Fund Industry",
+      "url": "https://onlinelibrary-wiley-com.ub-proxy.fernuni-hagen.de/doi/10.1111/jofi.13096"
+    }
+  ],
+  "http": 200,
+  "title": "The Journal of Finance",
+  "total": "420",
+  "url": "https://onlinelibrary-wiley-com.ub-proxy.fernuni-hagen.de/action/doSearch?SeriesKey=15406261&AllField=%28%22mutual+fund%22+OR+%22active+management%22+OR+%22active+investing%22+OR+%22fund+performance%22+OR+%22fund+flows%22+OR+%22flow-performance%22+OR+%22redemption+risk%22+OR+%22investor+behavior%22+OR+%22institutional+investors%22+OR+%22fund+governance%22+OR+%22managerial+incentives%22%29+AND+%28%22behavioral+finance%22+OR+%22overconfidence%22+OR+%22sentiment%22+OR+%22herding%22+OR+%22reaching+for+yield%22+OR+%22machine+learning%22+OR+%22artificial+intelligence%22+OR+%22big+data%22+OR+%22text+analysis%22+OR+%22portfolio+optimization%22%29&pageSize=20",
+  "returned": 20,
+  "checked_at": "2026-11-22T11:38:35+0100",
+  "search_id": "4ed53892ce04c237"
+}

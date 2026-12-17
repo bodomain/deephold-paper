@@ -1,0 +1,21 @@
+{
+  "doi": "10.1057/s41260-024-00373-0",
+  "rank": 124,
+  "status": "Erfolg",
+  "path": "14_HedgeFunds_PrivateEquity_Alternative/2025_Hilders_The_effect_of_sector_specialisation_on_unli.pdf",
+  "route": "OA",
+  "version": "publishedVersion",
+  "attempts": [
+    {
+      "url": "https://link.springer.com/content/pdf/10.1057/s41260-024-00373-0.pdf",
+      "outcome": "PDF geprüft"
+    }
+  ],
+  "next_step": "",
+  "resolver": "https://doi.org/10.1057/s41260-024-00373-0",
+  "oa_index": "Geprüft",
+  "url": "https://link.springer.com/content/pdf/10.1057/s41260-024-00373-0.pdf",
+  "license": "cc-by",
+  "pages": 15,
+  "sha256": "fa5c61a2b350826acfff65909c41298f5796b37d909d2199d22c7489f7afd412"
+}

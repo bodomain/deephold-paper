@@ -1,0 +1,34 @@
+{
+  "doi": "10.1093/rfs/hhx132",
+  "rank": 46,
+  "status": "Erfolg",
+  "path": "13_FixedIncome_Fonds_Liquiditaet/2018_Choi_Reaching_for_Yield_in_Corporate_Bond_Mutual_Fu.pdf",
+  "route": "OA",
+  "version": "Working Paper mit abweichendem Titel",
+  "attempts": [
+    {
+      "url": "https://doi.org/10.2139/ssrn.2527682",
+      "outcome": "HTTP 403"
+    },
+    {
+      "url": "https://www.frbsf.org/economic-research/wp-content/uploads/sites/4/S6_P1_Choi_Kronlund.pdf",
+      "discovery_source": "Federal Reserve Bank of San Francisco",
+      "outcome": "PDF-Identität oder Vollständigkeit nicht bestätigt"
+    },
+    {
+      "url": "https://www.frbsf.org/economic-research/wp-content/uploads/sites/4/S6_P1_Choi_Kronlund.pdf",
+      "discovery_source": "Federal Reserve Bank of San Francisco",
+      "outcome": "Working Paper anhand von Autoren, Thema und abweichendem Arbeitstitel identifiziert",
+      "working_title": "Reaching for Yield by Corporate Bond Mutual Funds"
+    }
+  ],
+  "next_step": "",
+  "resolver": "https://doi.org/10.1093/rfs/hhx132",
+  "oa_index": "Geprüft",
+  "reason": "",
+  "url": "https://www.frbsf.org/economic-research/wp-content/uploads/sites/4/S6_P1_Choi_Kronlund.pdf",
+  "pages": 44,
+  "sha256": "29c8e78cf0ddb5282106d08415ab4a7e211a77e3021c7ce8da827ea2ffff5b97",
+  "followup_pdf": true,
+  "title_index_followup": "Abrufkandidaten: 0"
+}

@@ -1,0 +1,24 @@
+{
+  "doi": "10.1111/fire.12201",
+  "rank": 140,
+  "status": "Teilweise",
+  "path": "",
+  "route": "",
+  "version": "",
+  "attempts": [
+    {
+      "url": "https://doi.org/10.2139/ssrn.2345381",
+      "outcome": "HTTP 403"
+    },
+    {
+      "url": "https://cafd.cufe.edu.cn/__local/C/FF/AB/9CD41C87DCD0C827CDF8BE9F72A_0FA89C3C_4A879.pdf?e=.pdf",
+      "discovery_source": "China Academy of Financial Development",
+      "outcome": "HTTPSConnectionPool(host='cafd.cufe.edu.cn', port=443): Max retries exceeded with url: /__local/C/FF/AB/9CD41C87DCD0C827CDF8BE9F72A_0FA89C3C_4A879.pdf?e=.pdf (Caused by SSLError(SSLError(1, '[SSL: UNSAFE_LEGACY_RENEGOTIA"
+    }
+  ],
+  "next_step": "Manuell über FernUni prüfen",
+  "resolver": "https://doi.org/10.1111/fire.12201",
+  "oa_index": "Geprüft",
+  "reason": "Kein geprüfter frei abrufbarer Volltext. Lizenzierte Fassung manuell prüfen.",
+  "title_index_followup": "Abrufkandidaten: 0"
+}

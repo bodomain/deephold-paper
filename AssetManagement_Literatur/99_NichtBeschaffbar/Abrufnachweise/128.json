@@ -1,0 +1,21 @@
+{
+  "doi": "10.1111/eufm.12554",
+  "rank": 128,
+  "status": "Erfolg",
+  "path": "12_Behavioral_Biases_Sentiment/2025_Kim_Bond_Fund_Herding_and_Corporate_Bond_Issuance.pdf",
+  "route": "Repositorium",
+  "version": "submittedVersion",
+  "attempts": [
+    {
+      "url": "https://wrap.warwick.ac.uk/id/eprint/190603/7/Euro%20Fin%20Management%20-%202025%20-%20Kim%20-%20Bond%20Fund%20Herding%20and%20Corporate%20Bond%20Issuance.pdf",
+      "outcome": "PDF geprüft"
+    }
+  ],
+  "next_step": "",
+  "resolver": "https://doi.org/10.1111/eufm.12554",
+  "oa_index": "Geprüft",
+  "url": "https://wrap.warwick.ac.uk/id/eprint/190603/7/Euro%20Fin%20Management%20-%202025%20-%20Kim%20-%20Bond%20Fund%20Herding%20and%20Corporate%20Bond%20Issuance.pdf",
+  "license": null,
+  "pages": 23,
+  "sha256": "8b5b5aa441790690ad57b05c715a082c0d16afa9658bcf389cc2bd6eb741e2da"
+}

@@ -1,0 +1,19 @@
+{
+  "doi": "10.1016/j.jfineco.2016.02.008",
+  "rank": 54,
+  "status": "Teilweise",
+  "path": "",
+  "route": "",
+  "version": "",
+  "attempts": [
+    {
+      "url": "https://run.unl.pt/bitstream/10362/14561/1/Ferreira_2015.pdf",
+      "outcome": "Kein anhand von Titel, Autor und PDF-Struktur bestätigter Volltext"
+    }
+  ],
+  "next_step": "Manuell über FernUni prüfen",
+  "resolver": "https://doi.org/10.1016/j.jfineco.2016.02.008",
+  "oa_index": "Geprüft",
+  "reason": "Kein geprüfter frei abrufbarer Volltext. Lizenzierte Fassung manuell prüfen.",
+  "title_index_followup": "Abrufkandidaten: 1"
+}

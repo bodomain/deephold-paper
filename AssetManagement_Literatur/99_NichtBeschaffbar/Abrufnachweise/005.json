@@ -1,0 +1,30 @@
+{
+  "doi": "10.1016/j.jfineco.2018.06.002",
+  "rank": 5,
+  "status": "Erfolg",
+  "path": "09_Fonds_Skill_Timing_Alpha/2018_Zhu_Informative_fund_size_managerial_skill_and_inve.pdf",
+  "route": "OA",
+  "version": "Working Paper",
+  "attempts": [
+    {
+      "url": "https://doi.org/10.2139/ssrn.3043561",
+      "outcome": "HTTP 403"
+    },
+    {
+      "url": "https://www.sciencedirect.com/science/article/pii/S0304405X18301508",
+      "outcome": "HTTP 403"
+    },
+    {
+      "url": "https://phildybvig.com/teaching/topicsquantfin17-1/papers/informative%20fund%20size.pdf",
+      "discovery_source": "Öffentliche Seminarunterlagen",
+      "outcome": "PDF geprüft"
+    }
+  ],
+  "next_step": "",
+  "resolver": "https://doi.org/10.1016/j.jfineco.2018.06.002",
+  "oa_index": "Geprüft",
+  "reason": "",
+  "url": "https://phildybvig.com/teaching/topicsquantfin17-1/papers/informative%20fund%20size.pdf",
+  "pages": 49,
+  "sha256": "48a2ebfbf28bd2c905fd29cc91540cc1fc42965d86d53c9c0bd0bf2543d100fb"
+}

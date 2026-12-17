@@ -1,0 +1,19 @@
+{
+  "doi": "10.1016/j.jbankfin.2007.04.023",
+  "rank": 152,
+  "status": "Teilweise",
+  "path": "",
+  "route": "",
+  "version": "",
+  "attempts": [
+    {
+      "url": "https://doi.org/10.2139/ssrn.791465",
+      "outcome": "HTTP 403"
+    }
+  ],
+  "next_step": "Manuell über FernUni prüfen",
+  "resolver": "https://doi.org/10.1016/j.jbankfin.2007.04.023",
+  "oa_index": "Geprüft",
+  "reason": "Kein geprüfter frei abrufbarer Volltext. Lizenzierte Fassung manuell prüfen.",
+  "title_index_followup": "Abrufkandidaten: 0"
+}

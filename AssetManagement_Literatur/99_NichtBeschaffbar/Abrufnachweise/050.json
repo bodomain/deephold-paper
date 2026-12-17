@@ -1,0 +1,32 @@
+{
+  "doi": "10.1016/j.jfineco.2017.06.006",
+  "rank": 50,
+  "status": "Erfolg",
+  "path": "14_HedgeFunds_PrivateEquity_Alternative/2017_Agarwal_Tail_risk_in_hedge_funds_A_unique_view_from.pdf",
+  "route": "Repositorium",
+  "version": "CFR Working Paper",
+  "attempts": [
+    {
+      "url": "https://doi.org/10.2139/ssrn.2517799",
+      "outcome": "HTTP 403"
+    },
+    {
+      "url": "https://www.sciencedirect.com/science/article/pii/S0304405X1730123X",
+      "outcome": "HTTP 403"
+    },
+    {
+      "url": "https://www.econstor.eu/bitstream/10419/113657/1/833289756.pdf",
+      "discovery_source": "Repositorium EconStor",
+      "outcome": "PDF geprüft"
+    }
+  ],
+  "next_step": "",
+  "resolver": "https://doi.org/10.1016/j.jfineco.2017.06.006",
+  "oa_index": "Geprüft",
+  "reason": "",
+  "url": "https://www.econstor.eu/bitstream/10419/113657/1/833289756.pdf",
+  "pages": 69,
+  "sha256": "10980c2096bba02402485b71ef5e454309330c093f69490c5218a7c0162d240b",
+  "followup_pdf": true,
+  "title_index_followup": "Abrufkandidaten: 0"
+}

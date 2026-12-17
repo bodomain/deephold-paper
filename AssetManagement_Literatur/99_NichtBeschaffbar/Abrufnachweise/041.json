@@ -1,0 +1,38 @@
+{
+  "doi": "10.1093/rfs/hhaa145",
+  "rank": 41,
+  "status": "Erfolg",
+  "path": "13_FixedIncome_Fonds_Liquiditaet/2021_Haddad_When_Selling_Becomes_Viral_Disruptions_in_De.pdf",
+  "route": "Repositorium",
+  "version": "NBER Working Paper w27168",
+  "attempts": [
+    {
+      "url": "https://doi.org/10.1093/rfs/hhaa145",
+      "outcome": "Öffentlicher Hinweis ohne bestätigte offene Verlagslizenz"
+    },
+    {
+      "url": "https://papers.ssrn.com/sol3/Delivery.cfm?abstractid=3590819",
+      "outcome": "HTTP 403"
+    },
+    {
+      "url": "https://doi.org/10.2139/ssrn.3590819",
+      "outcome": "HTTP 403"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7928582/",
+      "outcome": "Kein anhand von Titel, Autor und PDF-Struktur bestätigter Volltext"
+    },
+    {
+      "url": "https://www.nber.org/system/files/working_papers/w27168/w27168.pdf",
+      "discovery_source": "https://data.nber.org/nber_paper_chapter_metadata/tsv/ref.tsv",
+      "outcome": "PDF geprüft"
+    }
+  ],
+  "next_step": "",
+  "resolver": "https://doi.org/10.1093/rfs/hhaa145",
+  "oa_index": "Geprüft",
+  "reason": "",
+  "url": "https://www.nber.org/system/files/working_papers/w27168/w27168.pdf",
+  "pages": 53,
+  "sha256": "ea6836064590677925ab8a5608930dbfa8ca6cf964d5982475e24d9e9e2e7035"
+}

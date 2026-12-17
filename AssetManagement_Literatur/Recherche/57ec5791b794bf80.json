@@ -1,0 +1,42 @@
+{
+  "journal": "European Financial Management",
+  "provider": "Crossref (Verlagsmetadaten)",
+  "clusters": "A AND E",
+  "query": "(\"alpha\" OR \"excess return\" OR \"abnormal return\" OR \"risk-adjusted return\" OR \"performance evaluation\" OR \"performance attribution\" OR \"performance persistence\" OR \"benchmark\" OR \"tracking error\" OR \"information ratio\" OR \"Sharpe ratio\") AND (\"behavioral finance\" OR \"overconfidence\" OR \"sentiment\" OR \"herding\" OR \"reaching for yield\" OR \"machine learning\" OR \"artificial intelligence\" OR \"big data\" OR \"text analysis\" OR \"portfolio optimization\") [Crossref: kompakte Relevanzabfrage und lokaler Boolescher Filter]",
+  "submitted_query": "machine learning alpha portfolio management",
+  "exact_filter": "(\"alpha\" OR \"excess return\" OR \"abnormal return\" OR \"risk-adjusted return\" OR \"performance evaluation\" OR \"performance attribution\" OR \"performance persistence\" OR \"benchmark\" OR \"tracking error\" OR \"information ratio\" OR \"Sharpe ratio\") AND (\"behavioral finance\" OR \"overconfidence\" OR \"sentiment\" OR \"herding\" OR \"reaching for yield\" OR \"machine learning\" OR \"artificial intelligence\" OR \"big data\" OR \"text analysis\" OR \"portfolio optimization\")",
+  "page_limit": 35,
+  "window": "2000–2026",
+  "articles": [
+    {
+      "title": "Sustainable Portfolio Construction via Machine Learning: ESG, SDG and Sentiment",
+      "doi": "10.1111/eufm.12531",
+      "url": "https://doi.org/10.1111/eufm.12531",
+      "year": 2024,
+      "matched_terms": [
+        "benchmark",
+        "sentiment",
+        "machine learning"
+      ],
+      "container": "European Financial Management"
+    },
+    {
+      "title": "Forecasting high‐frequency excess stock returns via data analytics and machine learning",
+      "doi": "10.1111/eufm.12345",
+      "url": "https://doi.org/10.1111/eufm.12345",
+      "year": 2021,
+      "matched_terms": [
+        "excess return",
+        "machine learning"
+      ],
+      "container": "European Financial Management"
+    }
+  ],
+  "url": "https://api.crossref.org/journals/1354-7798/works?filter=from-pub-date%3A2000-01-01%2Cuntil-pub-date%3A2026-11-22%2Ctype%3Ajournal-article&rows=35&select=DOI%2Ctitle%2Cauthor%2Cpublished%2Ccontainer-title%2Cabstract%2CURL%2CISSN%2Ctype&query.bibliographic=machine+learning+alpha+portfolio+management",
+  "http": 200,
+  "index_total": 1241,
+  "examined": 35,
+  "returned": 2,
+  "checked_at": "2026-11-22T16:54:00+0100",
+  "search_id": "57ec5791b794bf80"
+}

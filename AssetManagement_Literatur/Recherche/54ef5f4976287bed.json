@@ -1,0 +1,54 @@
+{
+  "journal": "Journal of Banking & Finance",
+  "provider": "Crossref (Verlagsmetadaten)",
+  "clusters": "A AND C",
+  "query": "(\"alpha\" OR \"excess return\" OR \"abnormal return\" OR \"risk-adjusted return\" OR \"performance evaluation\" OR \"performance attribution\" OR \"performance persistence\" OR \"benchmark\" OR \"tracking error\" OR \"information ratio\" OR \"Sharpe ratio\") AND (\"mutual fund\" OR \"active management\" OR \"active investing\" OR \"fund performance\" OR \"fund flows\" OR \"flow-performance\" OR \"redemption risk\" OR \"investor behavior\" OR \"institutional investors\" OR \"fund governance\" OR \"managerial incentives\") [Crossref: kompakte Relevanzabfrage und lokaler Boolescher Filter]",
+  "submitted_query": "alpha mutual fund",
+  "exact_filter": "(\"alpha\" OR \"excess return\" OR \"abnormal return\" OR \"risk-adjusted return\" OR \"performance evaluation\" OR \"performance attribution\" OR \"performance persistence\" OR \"benchmark\" OR \"tracking error\" OR \"information ratio\" OR \"Sharpe ratio\") AND (\"mutual fund\" OR \"active management\" OR \"active investing\" OR \"fund performance\" OR \"fund flows\" OR \"flow-performance\" OR \"redemption risk\" OR \"investor behavior\" OR \"institutional investors\" OR \"fund governance\" OR \"managerial incentives\")",
+  "page_limit": 35,
+  "window": "2000–2026",
+  "articles": [
+    {
+      "title": "Revisiting mutual fund performance evaluation",
+      "doi": "10.1016/j.jbankfin.2013.01.006",
+      "url": "https://doi.org/10.1016/j.jbankfin.2013.01.006",
+      "year": 2013,
+      "matched_terms": [
+        "performance evaluation",
+        "mutual fund",
+        "fund performance"
+      ],
+      "container": "Journal of Banking &amp; Finance"
+    },
+    {
+      "title": "Informed trading around earnings and mutual fund alphas",
+      "doi": "10.1016/j.jbankfin.2015.08.008",
+      "url": "https://doi.org/10.1016/j.jbankfin.2015.08.008",
+      "year": 2015,
+      "matched_terms": [
+        "alpha",
+        "mutual fund"
+      ],
+      "container": "Journal of Banking &amp; Finance"
+    },
+    {
+      "title": "The value of coskewness in mutual fund performance evaluation",
+      "doi": "10.1016/j.jbankfin.2009.03.015",
+      "url": "https://doi.org/10.1016/j.jbankfin.2009.03.015",
+      "year": 2009,
+      "matched_terms": [
+        "performance evaluation",
+        "mutual fund",
+        "fund performance"
+      ],
+      "container": "Journal of Banking &amp; Finance"
+    }
+  ],
+  "url": "https://api.crossref.org/journals/0378-4266/works?filter=from-pub-date%3A2000-01-01%2Cuntil-pub-date%3A2026-11-22%2Ctype%3Ajournal-article&rows=35&select=DOI%2Ctitle%2Cauthor%2Cpublished%2Ccontainer-title%2Cabstract%2CURL%2CISSN%2Ctype&query.bibliographic=alpha+mutual+fund",
+  "http": 200,
+  "index_total": 182,
+  "examined": 35,
+  "returned": 3,
+  "checked_at": "2026-11-22T16:53:28+0100",
+  "search_id": "54ef5f4976287bed"
+}

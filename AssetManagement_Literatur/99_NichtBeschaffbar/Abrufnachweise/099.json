@@ -1,0 +1,30 @@
+{
+  "doi": "10.1016/j.jfineco.2004.04.001",
+  "rank": 99,
+  "status": "Erfolg",
+  "path": "14_HedgeFunds_PrivateEquity_Alternative/2004_Getmansky_An_econometric_model_of_serial_correlatio.pdf",
+  "route": "Repositorium",
+  "version": "NBER Working Paper w9571",
+  "attempts": [
+    {
+      "url": "https://dspace.mit.edu/bitstream/1721.1/1838/2/4288-03.pdf",
+      "outcome": "HTTP 429"
+    },
+    {
+      "url": "https://doi.org/10.2139/ssrn.384700",
+      "outcome": "HTTP 403"
+    },
+    {
+      "url": "https://www.nber.org/system/files/working_papers/w9571/w9571.pdf",
+      "discovery_source": "https://data.nber.org/nber_paper_chapter_metadata/tsv/ref.tsv",
+      "outcome": "PDF geprüft"
+    }
+  ],
+  "next_step": "",
+  "resolver": "https://doi.org/10.1016/j.jfineco.2004.04.001",
+  "oa_index": "Geprüft",
+  "reason": "",
+  "url": "https://www.nber.org/system/files/working_papers/w9571/w9571.pdf",
+  "pages": 90,
+  "sha256": "e603fafdce57a9e6fb0fcf7ecf79899ac9db19203e3ba8b66b42b996a1356eb9"
+}

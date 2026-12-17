@@ -1,0 +1,18 @@
+{
+  "journal": "Financial Markets and Portfolio Management",
+  "provider": "springer",
+  "clusters": "B AND D",
+  "query": "(\"manager skill\" OR \"managerial ability\" OR \"market timing\" OR \"security selection\" OR \"stock picking\" OR \"investment skill\" OR \"superior performance\" OR \"active share\") AND (\"hedge fund\" OR \"bond fund\" OR \"fixed income\" OR \"equity fund\" OR \"alternative investments\" OR \"multi-asset\" OR \"ESG\" OR \"sustainable investing\" OR \"quantitative active\" OR \"smart beta\")",
+  "window": "All years searched; selection focus 2000-2026",
+  "page_limit": 20,
+  "articles": [],
+  "http": 200,
+  "text_excerpt": "A required part of this site couldn’t load. This may be due to a browser extension, network issues, or browser settings. Please check your connection, disable any ad blockers, or try using a different browser.",
+  "title": "Client Challenge",
+  "total": null,
+  "url": "https://link-springer-com.ub-proxy.fernuni-hagen.de/search?query=%28%22manager+skill%22+OR+%22managerial+ability%22+OR+%22market+timing%22+OR+%22security+selection%22+OR+%22stock+picking%22+OR+%22investment+skill%22+OR+%22superior+performance%22+OR+%22active+share%22%29+AND+%28%22hedge+fund%22+OR+%22bond+fund%22+OR+%22fixed+income%22+OR+%22equity+fund%22+OR+%22alternative+investments%22+OR+%22multi-asset%22+OR+%22ESG%22+OR+%22sustainable+investing%22+OR+%22quantitative+active%22+OR+%22smart+beta%22%29&facet-journal-id=11408&search-within=Journal&sortBy=relevance",
+  "returned": 0,
+  "error": "Search result count not confirmed; manual follow-up",
+  "checked_at": "2026-11-22T11:41:20+0100",
+  "search_id": "426e4cfbd236d9d3"
+}

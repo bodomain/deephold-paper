@@ -1,0 +1,138 @@
+{
+  "journal": "Quantitative Finance",
+  "provider": "taylor",
+  "clusters": "B AND C",
+  "query": "(\"manager skill\" OR \"managerial ability\" OR \"market timing\" OR \"security selection\" OR \"stock picking\" OR \"investment skill\" OR \"superior performance\" OR \"active share\") AND (\"mutual fund\" OR \"active management\" OR \"active investing\" OR \"fund performance\" OR \"fund flows\" OR \"flow-performance\" OR \"redemption risk\" OR \"investor behavior\" OR \"institutional investors\" OR \"fund governance\" OR \"managerial incentives\")",
+  "window": "All years searched; selection focus 2000-2026",
+  "page_limit": 20,
+  "articles": [
+    {
+      "context": "Stock-picking and style-timing abilities: a comparative analysis of conventional and socially responsible mutual funds in the US marketFull AccessFernando Muñoz, Ruth Vicente & Luis FerruzQuantitative Finance, Volume 15, 2015 - Issue 2Research Article | Published online: 18 Nov 2013 | Views: 916 | Citations: 25AbstractFull Text",
+      "doi": "10.1080/14697688.2013.832833",
+      "title": "Stock-picking and style-timing abilities: a comparative analysis of conventional and socially responsible mutual funds in the US market",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/full/10.1080/14697688.2013.832833"
+    },
+    {
+      "context": "Market timing ability and mutual funds: a heterogeneous agent approachFull Access Bart Frijns , Aaron Gilbert & Remco C.J. Zwinkels Quantitative Finance, Volume 13, 2013 - Issue 10Research Article | Published online: 22 Jul 2013 | Views: 495 | Citations: 14AbstractFull Text",
+      "doi": "10.1080/14697688.2013.791749",
+      "title": "Market timing ability and mutual funds: a heterogeneous agent approach",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/full/10.1080/14697688.2013.791749"
+    },
+    {
+      "context": "On the long-term behavior of mutual fund returnsFull Access Luis Miguel Doncel , Pilar Grau-Carles & Jorge Sainz Quantitative Finance, Volume 9, 2009 - Issue 6Research Article | Published online: 24 Aug 2009 | Views: 199 | Citations: 4Full Text",
+      "doi": "10.1080/14697680902814209",
+      "title": "On the long-term behavior of mutual fund returns",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/full/10.1080/14697680902814209"
+    },
+    {
+      "context": "Perverse timing or biased coefficients?Full AccessMercedes Alda, María Vargas & Luis FerruzQuantitative Finance, Volume 15, 2015 - Issue 1Research Article | Published online: 18 Mar 2013 | Views: 176 | Citations: 1AbstractFull Text",
+      "doi": "10.1080/14697688.2012.745647",
+      "title": "Perverse timing or biased coefficients?",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/full/10.1080/14697688.2012.745647"
+    },
+    {
+      "context": "Performance evaluation of balanced pension plansFull Access Laura Andreu & Laurens Swinkels Quantitative Finance, Volume 12, 2012 - Issue 5Research Article | Published online: 29 Sep 2010 | Views: 226 | Citations: 2AbstractFull Text",
+      "doi": "10.1080/14697681003762289",
+      "title": "Performance evaluation of balanced pension plans",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/full/10.1080/14697681003762289"
+    },
+    {
+      "context": "Smart Alpha: active management with unstable and latent factorsFull AccessC. Boucher, A. Jasinski, P. Kouontchou & S. TokpaviQuantitative Finance, Volume 21, 2021 - Issue 6Research Article | Published online: 02 Feb 2021 | Views: 615 | Citations: 3AbstractFull Text",
+      "doi": "10.1080/14697688.2020.1868558",
+      "title": "Smart Alpha: active management with unstable and latent factors",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/full/10.1080/14697688.2020.1868558"
+    },
+    {
+      "context": "Is trading behavior stable across contexts? Evidence from style and multi-style investorsFull Access Douglas W. Blackburn , William N. Goetzmann & Andrey D. Ukhov Quantitative Finance, Volume 14, 2014 - Issue 4Research Article | Published online: 24 Jul 2013 | Views: 512 | Citations: 10AbstractFull Text",
+      "doi": "10.1080/14697688.2013.797595",
+      "title": "Is trading behavior stable across contexts? Evidence from style and multi-style investors",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/full/10.1080/14697688.2013.797595"
+    },
+    {
+      "context": "Proper fund size: a perspective from both investors and fund managersFull AccessLinlin Zhang, Jiajun Jiang & Yunbi AnQuantitative Finance, Volume 22, 2022 - Issue 5Research Article | Published online: 11 Jan 2022 | Views: 474 | Citations: 1AbstractFull Text",
+      "doi": "10.1080/14697688.2021.2009904",
+      "title": "Proper fund size: a perspective from both investors and fund managers",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/full/10.1080/14697688.2021.2009904"
+    },
+    {
+      "context": "The performance of enhanced-return index funds: evidence from bootstrap analysisFull Access An-Sing Chen , Yeh-Chung Chu & Mark T. Leung Quantitative Finance, Volume 12, 2012 - Issue 3Research Article | Published online: 14 Jul 2011 | Views: 319 | Citations: 1AbstractFull Text",
+      "doi": "10.1080/14697688.2010.547513",
+      "title": "The performance of enhanced-return index funds: evidence from bootstrap analysis",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/full/10.1080/14697688.2010.547513"
+    },
+    {
+      "context": "Time varying betas and the unconditional distribution of asset returnsFull Access C. J. Adcock , M. Ceu Cortez , M. J. Rocha Armada & F. Silva Quantitative Finance, Volume 12, 2012 - Issue 6Research Article | Published online: 15 Apr 2011 | Views: 467 | Citations: 14AbstractFull Text",
+      "doi": "10.1080/14697688.2010.544667",
+      "title": "Time varying betas and the unconditional distribution of asset returns",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/full/10.1080/14697688.2010.544667"
+    },
+    {
+      "context": "A look at side-by-side management: evidence from ETFs and mutual fundsFull Access Herminio Romero-Pérez & Javier Rodríguez Quantitative Finance, Volume 12, 2012 - Issue 11Research Article | Published online: 01 Dec 2011 | Views: 528 | Citations: 4Full Text",
+      "doi": "10.1080/14697688.2011.630322",
+      "title": "A look at side-by-side management: evidence from ETFs and mutual funds",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/full/10.1080/14697688.2011.630322"
+    },
+    {
+      "context": "Traditional investment versus absolute return programmesFull Access Hillary Till & Joseph Eagleeye Quantitative Finance, Volume 3, 2003 - Issue 3Published online: 19 Aug 2006 | Views: 99 | Citations: 6AbstractFull Text",
+      "doi": "10.1088/1469-7688/3/3/605",
+      "title": "Traditional investment versus absolute return programmes",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/abs/10.1088/1469-7688/3/3/605"
+    },
+    {
+      "context": "Examining the profitability of automatic trading strategies with a focus on trend indicatorsFull AccessErhard Reschenhofer & Thomas SinkovicsQuantitative Finance, Volume 17, 2017 - Issue 7Research Article | Published online: 05 Jan 2017 | Views: 494 | Citations: 6Full Text",
+      "doi": "10.1080/14697688.2016.1262055",
+      "title": "Examining the profitability of automatic trading strategies with a focus on trend indicators",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/full/10.1080/14697688.2016.1262055"
+    },
+    {
+      "context": "Dicing with the market: randomized procedures for evaluation of mutual fundsFull Access Francesco Lisi Quantitative Finance, Volume 11, 2011 - Issue 2Research Article | Published online: 22 Jan 2011 | Views: 211 | Citations: 5Full Text",
+      "doi": "10.1080/14697688.2010.513337",
+      "title": "Dicing with the market: randomized procedures for evaluation of mutual funds",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/full/10.1080/14697688.2010.513337"
+    },
+    {
+      "context": "Evaluating style investment—Does a fund market defined along equity styles add value?Full Access Woo Chang Kim & John M. Mulvey Quantitative Finance, Volume 9, 2009 - Issue 6Research Article | Published online: 24 Aug 2009 | Views: 384 | Citations: 11Full Text",
+      "doi": "10.1080/14697680903190179",
+      "title": "Evaluating style investment—Does a fund market defined along equity styles add value?",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/full/10.1080/14697680903190179"
+    },
+    {
+      "context": "Asset Management: A Systematic Approach to Factor InvestingFull AccessRobert M. AndersonQuantitative Finance, Volume 15, 2015 - Issue 6Book Review | Published online: 01 Dec 2014 | Views: 3119Full Text",
+      "doi": "10.1080/14697688.2014.983540",
+      "title": "Asset Management: A Systematic Approach to Factor Investing",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/full/10.1080/14697688.2014.983540"
+    },
+    {
+      "context": "Implied volatility sentiment: a tale of two tailsFull AccessLuiz Félix, Roman Kräussl & Philip StorkQuantitative Finance, Volume 20, 2020 - Issue 5Research Article | Published online: 29 Jan 2020 | Views: 887 | Citations: 8AbstractFull Text",
+      "doi": "10.1080/14697688.2019.1696018",
+      "title": "Implied volatility sentiment: a tale of two tails",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/full/10.1080/14697688.2019.1696018"
+    },
+    {
+      "context": "Exploring parsimonious principles that unify active portfolio selection (II): validationOpen AccessWing Cheung Quantitative Finance, Volume 26, 2026 - Issue 5Research Article | Published online: 01 May 2026 | Views: 1082AbstractFull Text",
+      "doi": "10.1080/14697688.2026.2645380",
+      "title": "Exploring parsimonious principles that unify active portfolio selection (II): validation",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/full/10.1080/14697688.2026.2645380"
+    },
+    {
+      "context": "Theoretical decompositions of the cross-sectional dispersion of stock returnsFull AccessAndrew Grant & Steve SatchellQuantitative Finance, Volume 16, 2016 - Issue 2Published online: 01 Feb 2016 | Views: 477 | Citations: 5Full Text",
+      "doi": "10.1080/14697688.2015.1080853",
+      "title": "Theoretical decompositions of the cross-sectional dispersion of stock returns",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/full/10.1080/14697688.2015.1080853"
+    },
+    {
+      "context": "Constructing long-short stock portfolio with a new listwise learn-to-rank algorithmFull AccessXin Zhang, Lan Wu & Zhixue ChenQuantitative Finance, Volume 22, 2022 - Issue 2Research Article | Published online: 21 Jul 2021 | Views: 797 | Citations: 10AbstractFull Text",
+      "doi": "10.1080/14697688.2021.1939117",
+      "title": "Constructing long-short stock portfolio with a new listwise learn-to-rank algorithm",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/full/10.1080/14697688.2021.1939117"
+    }
+  ],
+  "http": 200,
+  "text_excerpt": "Journals Close Journals Menu Browse all journals Browse all journals A-Z Open access journals Open Select (hybrid) journals Browse all books Explore Taylor & Francis eBooks Publish Find a journal Search calls for papers Journal Suggester Open access publishing Find guidance on Author Services Browse by subject Area Studies Arts Behavioral Sciences Bioscience Built Environment Communication Studies Computer Science Earth Sciences Economics, Finance, Business & Industry Education Engineering & Technology Environment & Agriculture Environment and Sustainability Food Science & Technology Geography Global Development Health and Social Care Humanities Information Science Language & Literature Law Mathematics & Statistics Medicine, Dentistry, Nursing & Allied Health Museum and Heritage Studies Physical Sciences Politics & International Relations Social Sciences Sports and Leisure Tourism, Hospitality and Events Urban Studies Search Close Search Menu Publish Why publish with us? Find a journal Search calls for papers Journal Suggester Step-by-step guide Open access publishing We're here to help Find guidance on Author Services Access provided by FernUniversitaet Login | Register Log in or Register Login Register Cart Add to Cart Search, Browse, or PublishClose Menu Search Close search Journals Browse by subject Social Sciences & Humanities Area Studies Arts Communication Studies Economics, Finance, Business & Industry Education Geography Humanities Language & Literature Law Museum an",
+  "title": "Search results | Taylor & Francis Online",
+  "total": "57",
+  "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/action/doSearch?AllField=%28%22manager+skill%22+OR+%22managerial+ability%22+OR+%22market+timing%22+OR+%22security+selection%22+OR+%22stock+picking%22+OR+%22investment+skill%22+OR+%22superior+performance%22+OR+%22active+share%22%29+AND+%28%22mutual+fund%22+OR+%22active+management%22+OR+%22active+investing%22+OR+%22fund+performance%22+OR+%22fund+flows%22+OR+%22flow-performance%22+OR+%22redemption+risk%22+OR+%22investor+behavior%22+OR+%22institutional+investors%22+OR+%22fund+governance%22+OR+%22managerial+incentives%22%29&SeriesKey=rquf20&pageSize=20",
+  "returned": 20,
+  "checked_at": "2026-11-22T11:41:51+0100",
+  "search_id": "b2a3e4ce0c8cd936"
+}

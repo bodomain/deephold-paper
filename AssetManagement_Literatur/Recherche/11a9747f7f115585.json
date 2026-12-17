@@ -1,0 +1,65 @@
+{
+  "journal": "Journal of Financial and Quantitative Analysis",
+  "provider": "Crossref (Verlagsmetadaten)",
+  "clusters": "B AND D",
+  "query": "(\"manager skill\" OR \"managerial ability\" OR \"market timing\" OR \"security selection\" OR \"stock picking\" OR \"investment skill\" OR \"superior performance\" OR \"active share\") AND (\"hedge fund\" OR \"bond fund\" OR \"fixed income\" OR \"equity fund\" OR \"alternative investments\" OR \"multi-asset\" OR \"ESG\" OR \"sustainable investing\" OR \"quantitative active\" OR \"smart beta\") [Crossref: kompakte Relevanzabfrage und lokaler Boolescher Filter]",
+  "submitted_query": "market timing hedge fund",
+  "exact_filter": "(\"manager skill\" OR \"managerial ability\" OR \"market timing\" OR \"security selection\" OR \"stock picking\" OR \"investment skill\" OR \"superior performance\" OR \"active share\") AND (\"hedge fund\" OR \"bond fund\" OR \"fixed income\" OR \"equity fund\" OR \"alternative investments\" OR \"multi-asset\" OR \"ESG\" OR \"sustainable investing\" OR \"quantitative active\" OR \"smart beta\")",
+  "page_limit": 35,
+  "window": "2000–2026",
+  "articles": [
+    {
+      "title": "Do Market Timing Hedge Funds Time the Market?",
+      "doi": "10.1017/s0022109000003410",
+      "url": "https://doi.org/10.1017/s0022109000003410",
+      "year": 2007,
+      "matched_terms": [
+        "market timing",
+        "hedge fund"
+      ],
+      "container": "Journal of Financial and Quantitative Analysis"
+    },
+    {
+      "title": "Beta Active Hedge Fund Management",
+      "doi": "10.1017/s0022109018000388",
+      "url": "https://doi.org/10.1017/s0022109018000388",
+      "year": 2018,
+      "matched_terms": [
+        "market timing",
+        "superior performance",
+        "hedge fund"
+      ],
+      "container": "Journal of Financial and Quantitative Analysis"
+    },
+    {
+      "title": "Hedge Fund Return Predictability Under the Magnifying Glass",
+      "doi": "10.1017/s0022109013000422",
+      "url": "https://doi.org/10.1017/s0022109013000422",
+      "year": 2013,
+      "matched_terms": [
+        "superior performance",
+        "hedge fund"
+      ],
+      "container": "Journal of Financial and Quantitative Analysis"
+    },
+    {
+      "title": "What Is the Nature of Hedge Fund Manager Skills? Evidence from the Risk-Arbitrage Strategy",
+      "doi": "10.1017/s0022109016000387",
+      "url": "https://doi.org/10.1017/s0022109016000387",
+      "year": 2016,
+      "matched_terms": [
+        "manager skill",
+        "superior performance",
+        "hedge fund"
+      ],
+      "container": "Journal of Financial and Quantitative Analysis"
+    }
+  ],
+  "url": "https://api.crossref.org/journals/0022-1090/works?filter=from-pub-date%3A2000-01-01%2Cuntil-pub-date%3A2026-11-22%2Ctype%3Ajournal-article&rows=35&select=DOI%2Ctitle%2Cauthor%2Cpublished%2Ccontainer-title%2Cabstract%2CURL%2CISSN%2Ctype&query.bibliographic=market+timing+hedge+fund",
+  "http": 200,
+  "index_total": 310,
+  "examined": 35,
+  "returned": 4,
+  "checked_at": "2026-11-22T16:53:31+0100",
+  "search_id": "11a9747f7f115585"
+}

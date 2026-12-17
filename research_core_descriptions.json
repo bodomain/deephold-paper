@@ -1,0 +1,218 @@
+{
+  "10.1093/rfs/hhp057": [
+    "02_Skill_Timing",
+    "Active Share misst den Anteil eines Fondsportfolios, der von den Beständen seiner Benchmark abweicht. Bei US-Aktienfonds prognostiziert ein hoher Wert bessere spätere Performance, während indexnahe aktive Fonds hinter ihren Benchmarks zurückbleiben.",
+    "https://academic.oup.com/rfs/article-abstract/22/9/3329/1574080?login=false"
+  ],
+  "10.1016/j.jfineco.2015.05.002": [
+    "02_Skill_Timing",
+    "Die Studie misst Fähigkeit über den in Geldbeträgen geschaffenen Mehrwert statt über Alpha allein. Sie findet große und über längere Zeit anhaltende Unterschiede zwischen Fonds sowie einen Zusammenhang zwischen erkennbarer Fähigkeit, verwaltetem Vermögen und Vergütung.",
+    "https://www.sciencedirect.com/science/article/abs/pii/S0304405X15000628"
+  ],
+  "10.1111/jofi.12509": [
+    "02_Skill_Timing",
+    "Aktive Aktienfonds erzielen nach Phasen höherer eigener Handelsaktivität bessere benchmarkbereinigte Renditen. Der Zusammenhang fällt bei weniger liquiden Aktien und bei mutmaßlich fähigeren Fonds stärker aus und spricht für die Nutzung zeitlich wechselnder Anlagechancen."
+  ],
+  "10.1111/0022-1082.00410": [
+    "04_PerformanceEvaluation_Attribution",
+    "Die Studie prüft Renditedaten der CRSP-Fondsdatenbank und vergleicht sie mit Morningstar. Fehlende Renditen, fehlerhafte Fusionsmonate und Unterschiede bei kleinen beziehungsweise älteren Fonds können gemessene Fondsperformance nach oben verzerren."
+  ],
+  "10.1111/j.1540-6261.2010.01579.x": [
+    "04_PerformanceEvaluation_Attribution",
+    "Fondsfamilien können zunächst mehrere Fonds privat testen und erst erfolgreiche Varianten öffentlich anbieten. Die außergewöhnliche Performance während dieser Inkubationsphase verschwindet danach und verzerrt historische Renditen; Alters- und Tickerfilter können diese Verzerrung begrenzen."
+  ],
+  "10.1111/j.1540-6261.1996.tb02690.x": [
+    "10_Foundational",
+    "Bedingte Performancemessung berücksichtigt öffentlich verfügbare Informationen und zeitlich veränderliche Risiken. Die Anwendung auf Investmentfonds zeigt, dass solche Anpassungen konventionelle Timingtests und die Einschätzung durchschnittlicher Fondsperformance wesentlich beeinflussen."
+  ],
+  "10.1111/j.1540-6261.1992.tb04692.x": [
+    "10_Foundational",
+    "Die Arbeit prüft die Fortdauer von Fondsperformance mit Benchmarks, die nach Wertpapiermerkmalen gebildet werden. Die gefundenen beständigen Performanceunterschiede sind mit der Fähigkeit einzelner Manager vereinbar, abnormale Renditen zu erzielen."
+  ],
+  "10.1111/0022-1082.00319": [
+    "04_PerformanceEvaluation_Attribution",
+    "Ein bayesianisches Verfahren bewertet aktive Fonds aus Sicht eines Anlegers, der zwischen Indexfonds, aktiven Fonds und einer risikofreien Anlage wählt. Selbst ausgesprochen skeptische Vorannahmen über Managerfähigkeit können in der empirischen Anwendung relevante Allokationen zu aktiven Fonds zulassen."
+  ],
+  "10.1093/rfs/hhi007": [
+    "01_Alpha_ExcessReturn",
+    "Mit täglichen Renditen und quartalsweisen Ranglisten finden die Autoren kurzfristige Persistenz bei gut abschneidenden Fonds. Über längere Auswertungszeiträume verschwindet die beobachtete Überrendite, sodass das Messintervall für den Nachweis von Fähigkeit entscheidend ist.",
+    "https://academic.oup.com/rfs/article-abstract/18/2/569/1599880"
+  ],
+  "10.1111/j.1540-6261.1997.tb02724.x": [
+    "10_Foundational",
+    "Bestandsbasierte Benchmarks gleichen Aktien nach Größe, Buch-Markt-Verhältnis und vergangener Rendite ab. Die daraus entwickelten Maße trennen Aktienauswahl von Merkmalstiming und zeigen bei Investmentfonds eher Auswahlfähigkeit als erfolgreiches Timing dieser Merkmale."
+  ],
+  "10.1111/j.1540-6261.1968.tb00815.x": [
+    "10_Foundational",
+    null
+  ],
+  "10.1093/rfs/hhs182": [
+    "02_Skill_Timing",
+    "Ein niedriges Bestimmtheitsmaß einer Mehrfaktorregression dient als Maß für eigenständigere Aktienauswahl. Es prognostiziert bessere spätere Fondsperformance, insbesondere zusammen mit einem hohen vergangenen Alpha."
+  ],
+  "10.1017/s0022109010000426": [
+    "02_Skill_Timing",
+    "Die Studie untersucht Fondstransaktionen vor Ergebnisbekanntgaben, um die Informationsgrundlage erfolgreicher Aktienauswahl sichtbar zu machen. Zuletzt gekaufte Aktien schlagen zuletzt verkaufte Aktien rund um die folgenden Bekanntgaben; Fondsmanager scheinen dabei Informationen über künftige Unternehmensgewinne zu nutzen."
+  ],
+  "10.1093/rof/rfr007": [
+    "02_Skill_Timing",
+    "Monatliche vollständige Fondsbestände ermöglichen Timingtests mit höherer Frequenz und breiterer Wertpapierabdeckung. Positive Ergebnisse eines Einfaktormodells verschwinden bei mehreren Risikofaktoren; insbesondere die Branchenrotation bei Technologieaktien trägt zu negativem Timing bei."
+  ],
+  "10.1111/j.1540-6261.2007.01215.x": [
+    "02_Skill_Timing",
+    "Die Autoren messen, wie stark Fondsmanager ihre Bestände an Änderungen öffentlicher Informationen ausrichten. Geringere Abhängigkeit von solchen Informationen geht mit besseren Performancemaßen einher und dient als Indikator eigenständiger Informationsverarbeitung."
+  ],
+  "10.1111/1540-6261.00438": [
+    "04_PerformanceEvaluation_Attribution",
+    "Die Untersuchung findet Hinweise, dass Fondsmanager zum Quartalsende durch späte Käufe bereits gehaltener Aktien deren Kurse anheben. Die resultierende künstliche Performance ist besonders bei kleinen Aktien und starken anlegerseitigen Erfolgsanreizen ausgeprägt."
+  ],
+  "10.1111/jofi.12140": [
+    "02_Skill_Timing",
+    "Ein dynamisches Modell aktiver Fondsmanager verbindet Vergütung, Mittelzuflüsse und zeitlich veränderliche Portfoliorisiken. Die empirische Schätzung zeigt ausgeprägte Unterschiede in Fähigkeit, Risikopräferenzen und leistungsabhängigen Anreizen zwischen Managern."
+  ],
+  "10.1111/0022-1082.00397": [
+    "04_PerformanceEvaluation_Attribution",
+    "Simulierte Fonds mit realistischen Eigenschaften zeigen, dass verbreitete Performancemaße selbst erhebliche abnormale Renditen nur schwach erkennen. Ereignisstudien tatsächlicher Fondsaktienkäufe und -verkäufe können die Teststärke gegenüber reinen Fondsrenditetests erhöhen."
+  ],
+  "10.1111/j.1540-6261.2008.01368.x": [
+    "04_PerformanceEvaluation_Attribution",
+    "Die Arbeit schätzt Gebühren, Betriebskosten und Handelskosten aktiver US-Aktienanlagen gegenüber einer passiven Anlage. Die Ergebnisse verdeutlichen, wie stark die Suche nach Überrenditen die tatsächlich bei Anlegern verbleibende Rendite verringert."
+  ],
+  "10.1093/rfs/hhl041": [
+    "04_PerformanceEvaluation_Attribution",
+    "Die Differenz zwischen tatsächlicher Fondsrendite und der Rendite zuletzt offengelegter Bestände erfasst nicht direkt beobachtete Managementhandlungen. Diese Renditelücke zeigt beständige wertschaffende beziehungsweise wertvernichtende Aktivitäten und prognostiziert spätere Fondsperformance.",
+    "https://academic.oup.com/rfs/article-abstract/21/6/2379/1572062?login=true"
+  ],
+  "10.1093/rfs/hhr001": [
+    "02_Skill_Timing",
+    "Ein bestandsbasiertes Maß erfasst Veränderungen des Risikos aktiver Fonds. Fonds mit starken Risikoerhöhungen schneiden schlechter ab als Fonds mit stabilen Risiken, was eher auf Anreizprobleme oder geringere Fähigkeit als auf erfolgreiches Timing hinweist.",
+    "https://academic.oup.com/rfs/article-abstract/24/8/2575/1570676"
+  ],
+  "10.1093/rfs/hhm049": [
+    "04_PerformanceEvaluation_Attribution",
+    "Ein Kalmanfilter verfolgt zeitlich veränderliche Faktorladungen und Alphas aktiver Fonds. Gegenüber herkömmlichen Regressionsmodellen verbessert er Prognosen und begrenzt fälschliche Fähigkeitsnachweise bei dynamischen Risiken.",
+    "https://academic.oup.com/rfs/article-abstract/21/1/233/1575478?login=true"
+  ],
+  "10.1093/rof/rfm018": [
+    "04_PerformanceEvaluation_Attribution",
+    "Vergangene Prognosequalität dient als Filter, bevor ein Modell für einen bestimmten Fonds weitere Alpha-Prognosen abgeben darf. Die Verbindung solcher Rücktests mit unterschiedlichen Schätzverfahren verbessert die Prognose späterer Fondsperformance und reduziert extreme Rangplätze aufgrund von Schätzfehlern."
+  ],
+  "10.1016/j.jfineco.2005.05.010": [
+    "02_Skill_Timing",
+    "Die Autoren bilden Fondsportfolios unter Berücksichtigung vorhersehbarer Managerfähigkeit, Risikoladungen und Benchmarkrenditen. In der empirischen Auswertung trägt insbesondere zeitlich veränderliche Managerfähigkeit zu einer besseren Performance außerhalb des Schätzzeitraums bei.",
+    "https://www.sciencedirect.com/science/article/pii/S0304405X06000031"
+  ],
+  "10.1016/j.jfineco.2006.09.006": [
+    "02_Skill_Timing",
+    "Neue Timingmaße berechnen Fondsbetas aus tatsächlich gehaltenen Aktien und ihren Gewichten. Diese Bestandsinformationen begrenzen Verzerrungen herkömmlicher Renditetests und liefern empirische Hinweise auf Markttiming aktiver Fonds.",
+    "https://www.sciencedirect.com/science/article/abs/pii/S0304405X0700116X"
+  ],
+  "10.1111/j.1540-6261.2008.01417.x": [
+    "02_Skill_Timing",
+    "Die Arbeit untersucht, wie wachsende Vermögen die Portfoliowahl aktiver Fonds verändern. Große Fonds und Small-Cap-Fonds reagieren häufiger mit breiterer Diversifikation, die besonders bei Small-Cap-Fonds mit besserer Performance zusammenhängt."
+  ],
+  "10.1016/j.jfineco.2008.02.011": [
+    "04_PerformanceEvaluation_Attribution",
+    "Viele US-Aktienfonds benennen im Prospekt Vergleichsindizes, die nicht ihrem tatsächlichen Anlagestil entsprechen. Die Performance gegenüber solchen Benchmarks beeinflusst dennoch die Mittelzuflüsse und ist mit strategischer Benchmarkwahl durch Fonds vereinbar.",
+    "https://www.sciencedirect.com/science/article/pii/S0304405X08002109"
+  ],
+  "10.1093/rapstu/rat005": [
+    "01_Alpha_ExcessReturn",
+    "Die internationale Untersuchung institutioneller Portfolios vergleicht aktive und passive Verwaltung. Aktives Management erzielt außerhalb der USA, besonders in Schwellenländern, höhere Renditen; der Nutzen hängt somit von Markteffizienz und Anlegerkompetenz ab.",
+    "https://academic.oup.com/raps/article-abstract/3/2/200/1508552"
+  ],
+  "10.1111/jofi.12048": [
+    "01_Alpha_ExcessReturn",
+    "Die Studie trennt direkt vertriebene Fonds von über Vermittler verkauften Fonds. Wo Anleger stärker auf risikobereinigte Renditen reagieren, investieren Anbieter mehr in aktives Management; die Unterperformance gegenüber Indexfonds konzentriert sich auf den Vermittlervertrieb."
+  ],
+  "10.1016/j.jfineco.2014.11.008": [
+    "02_Skill_Timing",
+    "Mit wachsender aktiver Fondsbranche sinkt die Fähigkeit einzelner Fonds, passive Benchmarks zu schlagen. Zugleich steigen die geschätzten Fähigkeiten über die Zeit, ohne dass sich dies angesichts des Branchenwachstums entsprechend in den beobachteten Renditen niederschlägt.",
+    "https://www.sciencedirect.com/science/article/pii/S0304405X14002542"
+  ],
+  "10.1016/j.jfineco.2016.02.008": [
+    "01_Alpha_ExcessReturn",
+    "Internationale Fondsdaten zeigen, dass explizite Indexfonds den Wettbewerb unter aktiven Anbietern verstärken. In Märkten mit mehr solcher Konkurrenz sind aktive Fonds eigenständiger, kostengünstiger und weisen höhere Alphas auf als in Märkten mit stärkerem verdecktem Indexieren.",
+    "https://novaresearch.unl.pt/en/publications/indexing-and-active-fund-management-international-evidence/"
+  ],
+  "10.1016/j.jfineco.2016.08.003": [
+    "02_Skill_Timing",
+    "Hohe Abweichungen vom Benchmarkportfolio gehen vor allem dann mit Überrenditen einher, wenn Manager ihre Aktien lange halten. Häufig handelnde Fonds schneiden dagegen auch bei hohem Active Share schwächer ab; die Kombination von Aktivität und Geduld ist daher entscheidend.",
+    "https://www.sciencedirect.com/science/article/abs/pii/S0304405X16301441"
+  ],
+  "10.2469/faj.v69.n1.6": [
+    "04_PerformanceEvaluation_Attribution",
+    "Anhand von Fondsbeständen und Transaktionsdaten werden Handelskosten einschließlich ihrer Preiswirkung geschätzt. Diese oft wenig sichtbaren Kosten belasten die Performance und lassen sich näherungsweise durch einen um Positionsgrößen bereinigten Portfolioumschlag abbilden.",
+    "https://www.tandfonline.com/doi/abs/10.2469/faj.v69.n1.6"
+  ],
+  "10.1093/rfs/hhl008": [
+    "02_Skill_Timing",
+    "Die Studie unterscheidet bewertungsgetriebene Transaktionen von Geschäften, die durch Anlegerzuflüsse oder Rückgaben ausgelöst werden. Käufe gegen starke Abflüsse weisen deutlich bessere spätere Renditen auf als Käufe zur Anlage überschüssiger Liquidität.",
+    "https://academic.oup.com/rfs/article-abstract/20/1/125/1588222"
+  ],
+  "10.1257/0002828043052277": [
+    "02_Skill_Timing",
+    "Die Rendite aktiver Fonds nimmt mit dem zuvor verwalteten Vermögen ab, besonders bei kleinen und illiquiden Aktien. Die Ergebnisse verbinden Kapazitätsgrenzen mit Liquiditäts- und Organisationsproblemen, während größere Fondsfamilien nicht dieselben Nachteile aufweisen."
+  ],
+  "10.1086/592415": [
+    "02_Skill_Timing",
+    "Gemeinsame Bildungsnetzwerke verbinden Fondsmanager mit Unternehmensleitungsorganen. Manager gewichten verbundene Unternehmen stärker und erzielen mit diesen Beteiligungen bessere Renditen, insbesondere rund um Unternehmensnachrichten, was für Informationsvorteile durch Netzwerke spricht.",
+    "https://www.journals.uchicago.edu/doi/full/10.1086/592415?mobileUi=0"
+  ],
+  "10.1086/322088": [
+    "02_Skill_Timing",
+    "Fondsmanager erzielen bei geografisch nahe gelegenen Unternehmen höhere abnormale Renditen. Die Muster sind mit lokalen Informationsvorteilen vereinbar und fallen bei bestimmten Fonds mit konzentrierten regionalen Anlagen besonders deutlich aus.",
+    "https://www.journals.uchicago.edu/doi/abs/10.1086/322088"
+  ],
+  "10.1016/s0304-405x(02)00064-8": [
+    "04_PerformanceEvaluation_Attribution",
+    "Renditen passiver Anlagen außerhalb der eigentlichen Benchmark können Alpha- und Sharpe-Ratio-Schätzungen präziser machen. Die Anwendung auf Aktienfonds führt teilweise zu deutlich anderen Performancemaßen und Ranglisten als herkömmliche Schätzungen.",
+    "https://www.sciencedirect.com/science/article/pii/S0304405X02000648"
+  ],
+  "10.2469/faj.v69.n4.7": [
+    "02_Skill_Timing",
+    "Active Share und Tracking Error unterscheiden verschiedene Arten aktiver Aktienfonds. Besonders aktive Aktienauswähler übertreffen ihre Benchmarks auch nach Gebühren, während verdeckt indexierende Fonds unterdurchschnittlich abschneiden.",
+    "https://www.tandfonline.com/doi/abs/10.2469/faj.v69.n4.7"
+  ],
+  "10.1111/j.1540-6261.2009.01550.x": [
+    "01_Alpha_ExcessReturn",
+    "Die Untersuchung institutioneller US-Aktienportfolios verwendet Daten ohne Überlebensverzerrung. Nach Kontrolle von Markt-, Größen-, Bewertungs- und Momentumfaktoren sind durchschnittliche Alphas nicht von null zu unterscheiden; die Performancepersistenz ist schwach."
+  ],
+  "10.1111/jofi.12208": [
+    "02_Skill_Timing",
+    "Fondsmanager aus denselben Wohngegenden halten und handeln ähnlichere Aktien als andere Manager derselben Stadt. Die Renditen von Nachbartransaktionen sprechen dafür, dass soziale Kontakte wertvolle Anlageinformationen übertragen."
+  ],
+  "10.1016/j.jfineco.2022.10.006": [
+    "04_PerformanceEvaluation_Attribution",
+    "Mit längeren Anlagezeiträumen sinkt bei US-Aktienfonds der Anteil, der eine investierbare Marktbenchmark übertrifft. Positives kurzfristiges Alpha garantiert keine positive langfristige abnormale Rendite, weil Aufzinsung und Renditeschiefe die Anlegerergebnisse verändern.",
+    "https://www.sciencedirect.com/science/article/abs/pii/S0304405X22002264"
+  ],
+  "10.1016/j.jfineco.2018.06.002": [
+    "02_Skill_Timing",
+    "Ein verbessertes empirisches Verfahren findet negative Größeneffekte auf aktive Fondsperformance. Da Vermögen und Alpha damit zusammenhängen, sollte Fähigkeit anhand des geschaffenen Geldwerts statt ausschließlich anhand einer Renditekennzahl gemessen werden.",
+    "https://www.sciencedirect.com/science/article/pii/S0304405X18301508"
+  ],
+  "10.1111/jofi.13096": [
+    "02_Skill_Timing",
+    "Ein gemeinsames, um Verzerrungen bereinigtes Verfahren schätzt Fähigkeit, Skalierbarkeit und Wertschöpfung einzelner Fonds. Gute Anlageideen sind schwerer zu skalieren; dennoch schafft die Mehrheit der Fonds einen positiven Geldwert und nähert sich nach einer Anpassungsphase ihrem optimalen Umfang."
+  ],
+  "10.1093/rfs/hhy014": [
+    "04_PerformanceEvaluation_Attribution",
+    "Ein Modell mit zufälligen Effekten bündelt Informationen aus der fondsübergreifenden Alpha-Verteilung, um das Rauschen einzelner Schätzungen zu verringern. Simulationen und Prognosen außerhalb des Schätzzeitraums zeigen genauere Einschätzungen künftiger Fondsalphas.",
+    "https://academic.oup.com/rfs/article-abstract/31/7/2499/4841739"
+  ],
+  "10.2469/faj.v72.n2.2": [
+    "04_PerformanceEvaluation_Attribution",
+    "Die Replikation früherer Active-Share-Analysen berücksichtigt die Zuordnung zu unterschiedlichen Benchmarks. Innerhalb vergleichbarer Benchmarkgruppen sagt Active Share die Fondsrendite nicht zuverlässig voraus, weshalb seine Eignung als alleiniger Auswahlmaßstab begrenzt erscheint.",
+    "https://rpc.cfainstitute.org/research/financial-analysts-journal/2016/deactivating-active-share"
+  ],
+  "10.1017/s0022109022000618": [
+    "02_Skill_Timing",
+    "Institutionelle Einzelmandate mit fundamentaler Aktienauswahl weisen stärkere Größennachteile auf als quantitative Mandate. Höhere Diversifikation und Liquidität sowie schnellere Informationsverarbeitung helfen, die geringeren Skalierungsprobleme quantitativer Strategien zu erklären."
+  ],
+  "10.2307/2676208": [
+    "02_Skill_Timing",
+    "Von Fonds gekaufte Aktien erzielen höhere spätere Renditen als verkaufte Aktien, obwohl häufig gehaltene Aktien insgesamt keine Überrendite aufweisen. Wachstumsfonds zeigen stärkere Auswahlfähigkeit; historische Fondsperformance identifiziert gute spätere Aktienauswahl hingegen nur schwach.",
+    "https://www.cambridge.org/core/journals/journal-of-financial-and-quantitative-analysis/issue/journal-jfq-volume-35-issue-3/7EFC5AE4809E8284AC283043E7295172"
+  ]
+}

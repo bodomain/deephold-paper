@@ -1,0 +1,53 @@
+{
+  "inputs": [
+    {
+      "name": "qs",
+      "type": "search"
+    },
+    {
+      "name": "pub",
+      "type": "search"
+    },
+    {
+      "name": "date",
+      "type": "search"
+    },
+    {
+      "name": "authors",
+      "type": "search"
+    },
+    {
+      "name": "affiliations",
+      "type": "search"
+    },
+    {
+      "name": "volume",
+      "type": "search"
+    },
+    {
+      "name": "issue",
+      "type": "search"
+    },
+    {
+      "name": "page",
+      "type": "search"
+    },
+    {
+      "name": "title",
+      "type": "search"
+    },
+    {
+      "name": "references",
+      "type": "search"
+    },
+    {
+      "name": "docId",
+      "type": "search"
+    }
+  ],
+  "links": [],
+  "status": 200,
+  "text": "Skip to main contentBrought to you by:Universitaetsbibliothek HagenScienceDirectJournals & BooksHelpMy accountFernUniversität in HagenQuick search form fieldFind articles with these termsWhen autosuggest results are available use up and down arrows to review and enter to select.Search form fieldsIn this journal or book titleWhen autosuggest results are available use up and down arrows to review and enter to select.Year(s)Author(s)Author affiliationVolume(s)Issue(s)Page(s)Title, abstract or author-specified keywordsTitleReferencesISSN or ISBNJournal or book title: Journal of Financial Economics Advanced searchAbout ScienceDirectRemote accessContact and supportTerms and conditionsPrivacy policyCookie settingsAll content on this site: Copyright © 2026 Elsevier B.V., its licensors, and contributors. All rights are reserved, including those for text and data mining, AI training, and similar technologies. For all open access content, the relevant licensing terms apply.",
+  "title": "Keywords((\"alpha\" OR \"excess return\" OR \"abnormal return\" OR \"risk-adjusted return\" OR \"performance evaluation\" OR \"performance attribution\" OR \"performance persistence\" OR \"benchmark\" OR \"tracking error\" OR \"information ratio\" OR \"Sharpe ratio\") AND (\"mutual fund\" OR \"active management\" OR \"active investing\" OR \"fund performance\" OR \"fund flows\" OR \"flow-performance\" OR \"redemption risk\" OR \"investor behavior\" OR \"institutional investors\" OR \"fund governance\" OR \"managerial incentives\")) Journal or book title(Journal of Financial Economics) Content ID(271671) - Search | ScienceDirect.com",
+  "url": "https://www-sciencedirect-com.ub-proxy.fernuni-hagen.de/search?qs=%28%22alpha%22+OR+%22excess+return%22+OR+%22abnormal+return%22+OR+%22risk-adjusted+return%22+OR+%22performance+evaluation%22+OR+%22performance+attribution%22+OR+%22performance+persistence%22+OR+%22benchmark%22+OR+%22tracking+error%22+OR+%22information+ratio%22+OR+%22Sharpe+ratio%22%29+AND+%28%22mutual+fund%22+OR+%22active+management%22+OR+%22active+investing%22+OR+%22fund+performance%22+OR+%22fund+flows%22+OR+%22flow-performance%22+OR+%22redemption+risk%22+OR+%22investor+behavior%22+OR+%22institutional+investors%22+OR+%22fund+governance%22+OR+%22managerial+incentives%22%29&pub=Journal+of+Financial+Economics&cid=271671"
+}

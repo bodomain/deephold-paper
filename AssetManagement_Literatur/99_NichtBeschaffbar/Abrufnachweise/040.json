@@ -1,0 +1,31 @@
+{
+  "doi": "10.1093/rfs/hhaa120",
+  "rank": 40,
+  "status": "Erfolg",
+  "path": "13_FixedIncome_Fonds_Liquiditaet/2021_Anand_Mutual_Fund_Trading_Style_and_Bond_Market_Fra.pdf",
+  "route": "OA",
+  "version": "Akzeptiertes Manuskript",
+  "attempts": [
+    {
+      "url": "https://doi.org/10.2139/ssrn.3003189",
+      "outcome": "HTTP 403"
+    },
+    {
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3003189",
+      "outcome": "HTTP 403"
+    },
+    {
+      "url": "https://cpb-us-w2.wpmucdn.com/people.smu.edu/dist/6/414/files/2020/07/Mutual-Fund-Trading-Style-and-Bond-Market-Fragility-2020-1.pdf",
+      "discovery_source": "Autorenseite Southern Methodist University",
+      "outcome": "PDF geprüft"
+    }
+  ],
+  "next_step": "",
+  "resolver": "https://doi.org/10.1093/rfs/hhaa120",
+  "oa_index": "Geprüft",
+  "reason": "",
+  "url": "https://cpb-us-w2.wpmucdn.com/people.smu.edu/dist/6/414/files/2020/07/Mutual-Fund-Trading-Style-and-Bond-Market-Fragility-2020-1.pdf",
+  "pages": 71,
+  "sha256": "8f167d2a5bcd267537b4efba815022b26112dffaaa6922352b892a3794331b4a",
+  "followup_pdf": true
+}

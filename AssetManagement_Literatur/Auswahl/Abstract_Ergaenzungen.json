@@ -1,0 +1,126 @@
+{
+  "3": {
+    "text": "Ein aus Unternehmensberichten abgeleiteter Index misst, wie stark US-Aktienfonds auf multinationale Unternehmen mit Aktivitäten in bestimmten Auslandsmärkten setzen. Fonds im obersten Dezil erzielen im Vergleich zum untersten ein um 2,95 Prozentpunkte höheres jährliches Vierfaktor-Alpha.",
+    "source": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3544394"
+  },
+  "6": {
+    "text": "Registerdaten aus Schweden zeigen, dass die Vergütung von Fondsmanagern nur schwach auf Anlageergebnisse reagiert. Firmenumsätze, Gewinne und unternehmensspezifische Faktoren erklären einen erheblichen Teil der Vergütung.",
+    "source": "https://doi.org/10.1093/rfs/hhx105"
+  },
+  "31": {
+    "text": "Die Studie prognostiziert die Illiquidität von US-Unternehmensanleihen. Maschinelle Lernverfahren, besonders Gradient Boosting mit Regressionsbäumen, verbessern die Prognose gegenüber der historischen Illiquidität als Referenz.",
+    "source": "https://doi.org/10.1080/0015198x.2024.2350952"
+  },
+  "32": {
+    "text": "Nach Einführung einer Morningstar-Klimakennzahl verzeichneten als kohlenstoffarm eingestufte Fonds höhere Nachfrage. Fondsmanager reduzierten vor allem Positionen mit hohem Klimarisiko, deren Renditen eng mit dem bestehenden Portfolio zusammenhingen.",
+    "source": "https://doi.org/10.1093/rof/rfad015"
+  },
+  "33": {
+    "text": "Die meisten internationalen US-Anleihefonds nutzen Devisentermingeschäfte, sichern damit im Mittel aber nur 18 Prozent ihrer Währungsexponierung ab. Die Absicherung geht mit geringerer Renditeschwankung einher, ohne erkennbaren Nachteil bei abnormalen Renditen.",
+    "source": "https://doi.org/10.1111/jofi.13381"
+  },
+  "39": {
+    "text": "Aktive Fonds für chinesische A-Aktien übertreffen in der untersuchten Stichprobe die Marktindizes. Die besten Fonds erzielen auch nach Risikobereinigung persistente Überschussrenditen.",
+    "source": "https://doi.org/10.3905/jpm.2022.1.389"
+  },
+  "58": {
+    "text": "Ein theoretisches Matching-Modell erklärt, warum erfolgreiche Private-Equity-Manager trotz hoher Nachfrage das Fondsvolumen begrenzen können. Eine geringere Größe senkt die Kosten der Unternehmensauswahl und kann helfen, attraktive Beteiligungen anzuziehen.",
+    "source": "https://doi.org/10.1093/rof/rfu045"
+  },
+  "116": {
+    "text": "US-Hochzinsanleihefonds verringern ihre Positionen vor negativen Ergebnisüberraschungen. Fonds, deren Handel diese Ereignisse besser vorhersagt, erzielen höhere abnormale Renditen nach Gebühren.",
+    "source": "https://www.sciencedirect.com/science/article/pii/S0378426626001500"
+  },
+  "118": {
+    "text": "Der Vergleich von 7.591 Private-Equity-Transaktionen mit M&A-Bewertungsmultiplikatoren liefert Hinweise, dass Fondsmanager durch die Wahl von Ein- und Ausstiegszeitpunkten Wert schaffen. Übliche Public-Market-Equivalent-Maße bilden diese Fähigkeit laut Studie nur unzureichend ab.",
+    "source": "https://doi.org/10.1016/j.jbankfin.2022.106424"
+  },
+  "119": {
+    "text": "Hedgefonds übertreffen bei Fusionsarbitrage eine naive Vergleichsstrategie um 3,7 Prozentpunkte pro Jahr auf risikobereinigter Basis. Die Autoren führen den Vorteil auf die Steuerung von Abwärtsrisiken zurück.",
+    "source": "https://doi.org/10.1017/s0022109016000387"
+  },
+  "121": {
+    "text": "Deutsche Aktienfonds erzielten von 1989 bis 2005 im Mittel ein negatives risikobereinigtes Ergebnis, dessen Höhe vom Anlagestil abhing. Markt-Timing trug im Mittel wenig bei, während beim Value-Faktor Hinweise auf erfolgreiches Stil-Timing zu finden waren.",
+    "source": "https://doi.org/10.1007/s11573-007-0004-9"
+  },
+  "122": {
+    "text": "Die Studie untersucht, wie Fondsmanager ihr Risiko in Reaktion auf die relative Jahresperformance verändern. Modelle mit flexibleren Anlagestilen zeigen häufiger, dass zurückliegende Fonds ihr Risiko erhöhen.",
+    "source": "https://doi.org/10.1111/jfir.12466"
+  },
+  "123": {
+    "text": "Aktive Renditen von Anleihefonds bewegen sich häufig gemeinsam. Bei Aggregate- und Unternehmensanleihefonds erklären negative Durationsexponierung und positive Kreditspread-Exponierung einen großen Teil der Unterschiede.",
+    "source": "https://doi.org/10.3905/jfi.2026.008"
+  },
+  "124": {
+    "text": "In einer Stichprobe von 634 europäischen, nicht börsennotierten Immobilienfonds geht sektorale Spezialisierung im Durchschnitt mit höheren Renditen einher. Rezessionen belasten die Fondsperformance über die untersuchten Modellspezifikationen hinweg.",
+    "source": "https://doi.org/10.1057/s41260-024-00373-0"
+  },
+  "125": {
+    "text": "Anhand von mehr als 53.000 Transaktionen untersucht die Studie die sektorale Umschichtung von Private-Equity-Fonds in drei globalen Krisen. Einige Sektoren verzeichneten während aller drei Schocks mehr Transaktionen.",
+    "source": "https://doi.org/10.1057/s41260-025-00406-2"
+  },
+  "126": {
+    "text": "Die Studie vergleicht 94 börsengehandelte Fonds mit Bezug zu künstlicher Intelligenz. Sie untersucht unter anderem, wie sich diese Fonds in Risiko, Performance und Nachhaltigkeitsmerkmalen unterscheiden.",
+    "source": "https://usiena-air.unisi.it/handle/11365/1293694"
+  },
+  "127": {
+    "text": "Aus Textdaten gewonnene tägliche Stimmungs-, ESG- und SDG-Scores fließen in monatlich optimierte Portfolios ein. In beiden untersuchten Aktienuniversen schneiden die optimierten Portfolios besser ab als gleichgewichtete Vergleichsportfolios.",
+    "source": "https://doi.org/10.1111/eufm.12531"
+  },
+  "129": {
+    "text": "Untersucht werden die Verringerung des Portfolio-CO₂-Fußabdrucks und das Abstimmungsverhalten bei Klimaanträgen. Die fünf größten Vermögensverwalter schneiden über die gesamte Stichprobe bei beiden Maßnahmen schwach ab, verbessern sich aber in jüngeren Jahren.",
+    "source": "https://doi.org/10.1057/s41260-023-00345-w"
+  },
+  "130": {
+    "text": "Kleine feste Beimischungen aktiver Rohstoff-Futures-Momentumstrategien können die Performance passiver Kernportfolios verbessern. Der Beitrag stammt in der Studie vor allem aus geringerem Portfoliorisiko.",
+    "source": "https://doi.org/10.1057/s41260-024-00352-5"
+  },
+  "131": {
+    "text": "Für EURO-STOXX-50-Aktien kombiniert die Studie LSTM-Renditeprognosen mit ESG-Scores. Die Ergebnisse zeigen Spielraum für Verbesserungen bei Rendite und ESG-Profil sowie einen vom Marktumfeld abhängigen Zielkonflikt zwischen Sharpe Ratio und ESG-Score.",
+    "source": "https://doi.org/10.1080/20430795.2024.2377551"
+  },
+  "132": {
+    "text": "Hedgefonds und Publikumsfonds handeln beide auf Basis von Momentum. In der Stichprobe erzielen Manager mit besserem Momentum-Timing höhere risikobereinigte Renditen, wobei die durchschnittliche Timing-Fähigkeit bei Hedgefonds stärker ausgeprägt ist.",
+    "source": "https://doi.org/10.1111/eufm.12406"
+  },
+  "134": {
+    "text": "Aktive US-Publikumsfonds verzeichnen nach dem Beitritt zu den UN Principles for Responsible Investment Zuflüsse. Im Durchschnitt zeigen die untersuchten Fonds anschließend weder bessere ESG-Scores noch höhere Renditen.",
+    "source": "https://doi.org/10.1287/mnsc.2022.4394"
+  },
+  "137": {
+    "text": "Die Studie betrachtet Fonds, deren Manager gleichzeitig aktive ETFs betreuen. Bei ähnlichen Anlagezielen sinken die Zuflüsse zu den Publikumsfonds, ihre durchschnittliche Rendite bleibt gegenüber vergleichbaren Fonds ähnlich.",
+    "source": "https://doi.org/10.1111/fire.12299"
+  },
+  "139": {
+    "text": "Vier Lernverfahren prognostizieren Hedgefondsrenditen aus fondsspezifischen Merkmalen. Die darauf basierende Auswahl übertrifft in den meisten Tests die Vergleichsindizes, wobei tiefe neuronale Netze im Modellvergleich gut abschneiden.",
+    "source": "https://doi.org/10.1287/mnsc.2020.3696"
+  },
+  "141": {
+    "text": "Ein Simulationsverfahren prüft die Persistenz von Managed-Futures-Fonds unter realistischen institutionellen Auswahlregeln und Meldeverzögerungen. Für die bestplatzierten Manager zeigt sich eine statistisch und wirtschaftlich relevante Persistenz.",
+    "source": "https://doi.org/10.1057/s41260-017-0053-8"
+  },
+  "142": {
+    "text": "Bei schwacher Fondsperformance ziehen Anleger weniger Kapital ab, wenn Fondsmanager im Einklang mit anderen Managern handeln. Dieser Zusammenhang bietet eine Erklärung für geringere Entlassungsrisiken bei gleichlaufendem Handelsverhalten.",
+    "source": "https://www.sciencedirect.com/science/article/abs/pii/S1057521916301168"
+  },
+  "146": {
+    "text": "Die Untersuchung unterteilt alternative Publikumsfonds in globale Allokation, Multistrategie und Replikation. Die Gruppen unterscheiden sich bei Marktexponierung und Performance von privaten Hedgefonds, und nur wenige Fonds weisen positives Alpha aus.",
+    "source": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2498695"
+  },
+  "148": {
+    "text": "Eine Querschnitts-Bootstrapanalyse für 1990 bis 2009 findet Hinweise auf Underperformance bei Immobilien-Publikumsfonds. Die Zuflüsse zeigen sowohl Persistenz als auch eine Tendenz, vergangener Performance zu folgen.",
+    "source": "https://doi.org/10.1111/jfir.12019"
+  },
+  "155": {
+    "text": "US-Fonds für Schwellenländeranleihen übertreffen von 1996 bis 2005 vergleichbare inländische und globale Anleihefonds. Sie bieten zudem Diversifikationsvorteile, während sich ein Vorteil aktiver Fonds bei der Gesamtrendite nach Risikobereinigung nicht bestätigt.",
+    "source": "https://pure.psu.edu/en/publications/emerging-market-bond-funds-a-comprehensive-analysis/"
+  },
+  "158": {
+    "text": "Ein neuronales Netz approximiert dynamische Portfoliostrategien mit Hebelgrenzen und einer passiven Benchmark. Die Autoren prüfen das Verfahren gegen eine analytische Lösung in simulierten Daten und untersuchen eine Anlage mit vier Vermögenswerten in einem Hochinflationsszenario.",
+    "source": "https://doi.org/10.1080/14697688.2024.2357733"
+  },
+  "159": {
+    "text": "Die Autoren übertragen Regularisierung und Kreuzvalidierung auf die Portfoliooptimierung. Sie begrenzen die Stichprobenvarianz geschätzter Risiko- und Renditegrößen und entwickeln Näherungsverfahren für Mittelwert-Varianz- und Mean-CVaR-Portfolios.",
+    "source": "https://doi.org/10.1287/mnsc.2016.2644"
+  }
+}

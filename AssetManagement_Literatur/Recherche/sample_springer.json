@@ -1,0 +1,254 @@
+{
+  "inputs": [
+    {
+      "name": "query",
+      "type": "text"
+    },
+    {
+      "name": "content-type",
+      "type": "checkbox"
+    },
+    {
+      "name": "content-type",
+      "type": "checkbox"
+    },
+    {
+      "name": "openAccess",
+      "type": "checkbox"
+    },
+    {
+      "name": "date",
+      "type": "radio"
+    },
+    {
+      "name": "date",
+      "type": "radio"
+    },
+    {
+      "name": "date",
+      "type": "radio"
+    },
+    {
+      "name": "date",
+      "type": "radio"
+    },
+    {
+      "name": "date",
+      "type": "radio"
+    },
+    {
+      "name": "dateFrom",
+      "type": "text"
+    },
+    {
+      "name": "dateTo",
+      "type": "text"
+    },
+    {
+      "name": "language",
+      "type": "checkbox"
+    },
+    {
+      "name": "taxonomy",
+      "type": "checkbox"
+    },
+    {
+      "name": "taxonomy",
+      "type": "checkbox"
+    },
+    {
+      "name": "taxonomy",
+      "type": "checkbox"
+    },
+    {
+      "name": "taxonomy",
+      "type": "checkbox"
+    },
+    {
+      "name": "taxonomy",
+      "type": "checkbox"
+    },
+    {
+      "name": "taxonomy",
+      "type": "checkbox"
+    },
+    {
+      "name": "taxonomy",
+      "type": "checkbox"
+    },
+    {
+      "name": "taxonomy",
+      "type": "checkbox"
+    },
+    {
+      "name": "taxonomy",
+      "type": "checkbox"
+    },
+    {
+      "name": "taxonomy",
+      "type": "checkbox"
+    },
+    {
+      "name": "taxonomy",
+      "type": "checkbox"
+    },
+    {
+      "name": "taxonomy",
+      "type": "checkbox"
+    },
+    {
+      "name": "taxonomy",
+      "type": "checkbox"
+    },
+    {
+      "name": "taxonomy",
+      "type": "checkbox"
+    },
+    {
+      "name": "taxonomy",
+      "type": "checkbox"
+    },
+    {
+      "name": "taxonomy",
+      "type": "checkbox"
+    },
+    {
+      "name": "facet-discipline",
+      "type": "checkbox"
+    },
+    {
+      "name": "facet-sub-discipline",
+      "type": "checkbox"
+    },
+    {
+      "name": "facet-sub-discipline",
+      "type": "checkbox"
+    },
+    {
+      "name": "facet-sub-discipline",
+      "type": "checkbox"
+    },
+    {
+      "name": "sustainableDevelopmentGoal",
+      "type": "checkbox"
+    },
+    {
+      "name": "sustainableDevelopmentGoal",
+      "type": "checkbox"
+    },
+    {
+      "name": "sustainableDevelopmentGoal",
+      "type": "checkbox"
+    },
+    {
+      "name": "sustainableDevelopmentGoal",
+      "type": "checkbox"
+    },
+    {
+      "name": "sustainableDevelopmentGoal",
+      "type": "checkbox"
+    },
+    {
+      "name": "sustainableDevelopmentGoal",
+      "type": "checkbox"
+    },
+    {
+      "name": "sustainableDevelopmentGoal",
+      "type": "checkbox"
+    },
+    {
+      "name": "sustainableDevelopmentGoal",
+      "type": "checkbox"
+    },
+    {
+      "name": "query",
+      "type": "search"
+    }
+  ],
+  "links": [
+    {
+      "title": "UK mutual funds: performance persistence and portfolio size",
+      "url": "https://link-springer-com.ub-proxy.fernuni-hagen.de/article/10.1057/s41260-023-00310-7"
+    },
+    {
+      "title": "Company visits and mutual fund performance: new evidence on managerial skills",
+      "url": "https://link-springer-com.ub-proxy.fernuni-hagen.de/article/10.1057/s41260-022-00273-1"
+    },
+    {
+      "title": "Fund family versus mutual fund performance: evidence from the Indian investors’ perspective",
+      "url": "https://link-springer-com.ub-proxy.fernuni-hagen.de/article/10.1057/s41260-022-00301-0"
+    },
+    {
+      "title": "Selection ability, timing ability, and performance persistence of Indian fixed income mutual funds",
+      "url": "https://link-springer-com.ub-proxy.fernuni-hagen.de/article/10.1057/s41260-021-00253-x"
+    },
+    {
+      "title": "‘Benchmarking’ the benchmarks: How do risk-adjusted returns of Australian mutual funds and indexes measure up?",
+      "url": "https://link-springer-com.ub-proxy.fernuni-hagen.de/article/10.1057/jam.2015.29"
+    },
+    {
+      "title": "Mutual fund performance and management location",
+      "url": "https://link-springer-com.ub-proxy.fernuni-hagen.de/article/10.1057/jam.2013.23"
+    },
+    {
+      "title": "Investment flows: Retail versus institutional mutual funds",
+      "url": "https://link-springer-com.ub-proxy.fernuni-hagen.de/article/10.1057/jam.2015.38"
+    },
+    {
+      "title": "An examination of ex ante fund performance: identifying indicators of future performance",
+      "url": "https://link-springer-com.ub-proxy.fernuni-hagen.de/article/10.1057/s41260-019-00118-4"
+    },
+    {
+      "title": "Family status and mutual fund performance",
+      "url": "https://link-springer-com.ub-proxy.fernuni-hagen.de/article/10.1057/jam.2014.19"
+    },
+    {
+      "title": "Benchmark-adjusted performance of US equity mutual funds and the issue of prospectus benchmarks",
+      "url": "https://link-springer-com.ub-proxy.fernuni-hagen.de/article/10.1057/s41260-018-0101-z"
+    },
+    {
+      "title": "Effects of size on the exchange-traded funds performance",
+      "url": "https://link-springer-com.ub-proxy.fernuni-hagen.de/article/10.1057/s41260-023-00321-4"
+    },
+    {
+      "title": "On the precision of public information and mutual fund performance",
+      "url": "https://link-springer-com.ub-proxy.fernuni-hagen.de/article/10.1057/jam.2015.7"
+    },
+    {
+      "title": "Indian fund managers’ corporate and peer network centrality and fund performance",
+      "url": "https://link-springer-com.ub-proxy.fernuni-hagen.de/article/10.1057/s41260-026-00453-3"
+    },
+    {
+      "title": "A refinement to the Sharpe ratio and information ratio",
+      "url": "https://link-springer-com.ub-proxy.fernuni-hagen.de/article/10.1057/palgrave.jam.2240158"
+    },
+    {
+      "title": "Assessing hedge fund performance with institutional constraints: evidence from CTA funds",
+      "url": "https://link-springer-com.ub-proxy.fernuni-hagen.de/article/10.1057/s41260-017-0053-8"
+    },
+    {
+      "title": "Timid performance fees in mutual funds",
+      "url": "https://link-springer-com.ub-proxy.fernuni-hagen.de/article/10.1057/s41260-017-0061-8"
+    },
+    {
+      "title": "The market timing ability of bond mutual funds",
+      "url": "https://link-springer-com.ub-proxy.fernuni-hagen.de/article/10.1057/s41260-024-00371-2"
+    },
+    {
+      "title": "Does size affect mutual fund performance? A general approach",
+      "url": "https://link-springer-com.ub-proxy.fernuni-hagen.de/article/10.1057/jam.2011.30"
+    },
+    {
+      "title": "Which investors support the transition toward a low-carbon economy? Exit and Voice in mutual funds",
+      "url": "https://link-springer-com.ub-proxy.fernuni-hagen.de/article/10.1057/s41260-023-00345-w"
+    },
+    {
+      "title": "Performance and investment styles of green mutual funds: a cross-country analysis",
+      "url": "https://link-springer-com.ub-proxy.fernuni-hagen.de/article/10.1057/s41260-025-00403-5"
+    }
+  ],
+  "status": 200,
+  "text": "Skip to main content Log in Menu Find a journal Publish with us Track your research Search Saved research Cart Search Search for articles, journals, books, authors, videos Search Search Advanced search Search help Want to try a new way to search? Ask a research question. Filters Showing 1-20 of 502 results Content type Article (502) Research article (478) Publishing model Open access (55) Date published Last 3 months Last 6 months Last 12 months Last 24 months Custom dates Start year (Y​Y​Y​Y) End year (Y​Y​Y​Y) Please match the four-digit year format, e.g. 2025. Please ensure the End year is greater than or equal to Start year. Languages English (502) Subjects Financial market dynamics and investor behavior (303) Quantitative finance (233) Behavioral finance (167) Capital markets (164) Investment appraisal (132) Microfinance (128) Mathematical finance (97) Statistical finance (97) Analysis (85) Risk theory (84) Financial economics (75) Financial econometrics (58) Market psychology (58) Investments and securities (55) Performance assessment (47) Risk management (44) Disciplines Finance (502) Subdisciplines Finance, general (502) Financial services (502) Risk management (502) Sustainable Development Goals (SDGs) Learn more about Springer Nature's SDG Programme Climate action (6) Affordable and clean energy (5) Industry, innovation and infrastructure (5) Decent work and economic growth (3) Peace, justice, and strong institutions (3) Gender equality (1) Partnerships for the goals (1) Responsible consumption and production (1) Accessibility Clear selected Update results Download results (.csv) RSS feed Filters Sort by (updates page) Remove filter Article Remove filter Journal of Asset Management Search Results Showing 1-20 of 502 results Article Full access UK mutual funds: performance persistence and portfolio size We re-examine performance persistence amongst UK mutual funds. Specifically, we investigate performance persistence amongst small portfolios of past... Keith Cuthbertson, Dirk Nitzsche, Niall O’Sullivan in Journal of Asset Management 04 May 2023 Open access Article Full access Company visits and mutual fund performance: new evidence on managerial skills This study shows that the use of private information obtained during company visits is related to managerial skills. We construct a novel measure of... Yanan Li, Wenjun Wang in Journal of Asset Management 08 July 2022 Article Full access Fund family versus mutual fund performance: evidence from the Indian investors’ perspective We evaluate investors' learning from past fund performance and subsequent capital allocation decisions in mutual funds in an emerging market setup.... Yogesh Chauhan, Ajay Kumar Mishra, Bhavik Parikh in Journal of Asset Management 22 January 2023 Article Full access Selection ability, timing ability, and performance persistence of Indian fixed income mutual funds In this study, we evaluate performance of the Indian fixed income mutual funds using a comprehensive sample of funds over a period from April 2015 to... Mayank Patel, Vinodh Madhavan, Supratim Das Gupta in Journal of Asset Management 20 January 2022 Article Full access ‘Benchmarking’ the benchmarks: How do risk-adjusted returns of Australian mutual funds and indexes measure up? The primary aim of this study is to investigate whether equity fund managers are selecting appropriate self-nominated benchmark indexes for their... Bruce A Costa, Keith Jakob, ... Elisabeth Sinnewe in Journal of Asset Management 10 September 2015 Article Full access Mutual fund performance and management location In this article we develop and explore the most comprehensive database of fund manager performance delineated by location. We use this database and... Andrew Clare, Dirk Nitzsche, Meadhbh Sherman in Journal of Asset Management 01 December 2013 Article Full access Investment flows: Retail versus institutional mutual funds In this study, I compare the fund selection criteria used by investors in retail mutual funds with the criteria of investors in institutional mutual... Galla Salganik-Shoshan in Journal of Asset Management 10 December 2015 Article Full access An examination of ex ante fund performance: identifying indicators of future performance Although there has been a substantial flow of money over the last 20 years into indexed funds and ETFs, the vast majority of equity investment in... Andrew Clare, Mariana Clare in Journal of Asset Management 20 March 2019 Article Full access Family status and mutual fund performance Using a large and long sample of US and European mutual funds, we examine the impact that membership of a fund family has on performance. We test for... Andrew Clare, Niall O'Sullivan, Meadhbh Sherman in Journal of Asset Management 01 May 2014 Article Full access Benchmark-adjusted performance of US equity mutual funds and the issue of prospectus benchmarks This study examines the impact of mismatch between prospectus benchmark and fund objectives on benchmark-adjusted fund performance and ranking in a... Irina Bezhentseva Mateus, Cesario Mateus, Natasa Todorovic in Journal of Asset Management 01 January 2019 Article Full access Effects of size on the exchange-traded funds performance This study investigates the effects of size on the risk-adjusted fund performance of US-publicly listed index-tracking passive equity exchange-traded... Kiran Paudel, Atsuyuki Naka in Journal of Asset Management 31 July 2023 Article Full access On the precision of public information and mutual fund performance I show that mutual fund managers who adjust their portfolio holdings based on changes in the variation of analyst forecasts achieve significantly... Gerald Abdesaken in Journal of Asset Management 01 March 2015 Article Full access Indian fund managers’ corporate and peer network centrality and fund performance Sayantan Kundu, Sudipta Majumdar in Journal of Asset Management 10 April 2026 Article Full access A refinement to the Sharpe ratio and information ratio By modifying the denominator, both the Sharpe ratio and information ratio provide correct rankings during periods of negative excess returns. Craig Israelsen in Journal of Asset Management 01 April 2005 Article Full access Assessing hedge fund performance with institutional constraints: evidence from CTA funds Standard tests for persistence in hedge fund performance are not consistent with investment practices because they ignore performance reporting... Marat Molyboga, Seungho Baek, John F. O. Bilson in Journal of Asset Management 20 June 2017 Article Full access Timid performance fees in mutual funds In this study, we empirically explore the implications of a non-standard mutual fund performance fee structure. This contract deviates from the... Teresa Corzo Santamaría, Carlos Martinez de Ibarreta, Juan Rodriguez Calvo in Journal of Asset Management 07 September 2017 Article Full access The market timing ability of bond mutual funds We apply the nonparametric methodology of Jiang (Journal of Empirical Finance 10:399–425, 2003) to examine whether bond mutual funds can time the... Zhengnan Yin, Niall O’Sullivan, Meadhbh Sherman in Journal of Asset Management 17 September 2024 Open access Article Full access Does size affect mutual fund performance? A general approach In this article, we study the potential relationship between mutual fund size and performance in a general framework. We sequentially test for a... Laurent Bodson, Laurent Cavenaile, Danielle Sougné in Journal of Asset Management 19 May 2011 Article Full access Which investors support the transition toward a low-carbon economy? Exit and Voice in mutual funds Reducing portfolio carbon footprints (Exit) and voting in favor of climate-related shareholder proposals (Voice) are among the main actions that... Jonas Zink in Journal of Asset Management 20 March 2024 Open access Article Full access Performance and investment styles of green mutual funds: a cross-country analysis The global rise of sustainable investments has sparked debate on integrating financial and environmental criteria in portfolio selection, yet... Lagan Jindal in Journal of Asset Management 08 June 2025 Did you find what you were looking for? Share feedback. 1 2 3 4 5 … 26 Next page Search Search by keyword or author Search Navigation Find a journal Publish with us Track your research Footer Navigation Discover content Journals A-Z Books A-Z Subjects A-Z Publish with us Journal finder Publish your research Language editing Open access publishing Products and services Our products Librarians Societies Partners and advertisers Our brands Springer Nature Portfolio BMC Palgrave Macmillan Apress Discover Corporate Navigation Your privacy choices/Manage cookies Your US state privacy rights Accessibility statement Terms and conditions Privacy policy Help and support Legal notice Cancel contracts here Withdrawal from contracts here 132.176.108.150 Palgrave Connect - eBooks E+F - CY 2000- German National Library of (3994313832) - FernUniversität in Hagen (2000012677) - Nationallizenz Ebooks Medicine (3000137282) - Nationallizenz Ebooks Chemistry and Materials Science 2005-2008 (3000262839) - Nationalkonsortium Nature Journals Read und Publish 2025-2028 (3007627987) - GER NRW 1004 (3000131369) - Nationallizenz periodicals archive (3000137278) - Nationallizenz Lecture Notes-Archiv (3000262825) - DEAL DE / Springer Compact clearinghouse University of Freiburg _ (3003169293) - Max Planck Gesellschaft zur Förderung der Wissenschaften e.V., Max Planck (3902408896) - DEAL Open Access Services (DEAS) gGmbH (3902044458) © 2026 Springer Nature",
+  "title": "Search research articles and books | Springer Nature Link",
+  "url": "https://link-springer-com.ub-proxy.fernuni-hagen.de/search?query=%28%22alpha%22+OR+%22excess+return%22+OR+%22abnormal+return%22+OR+%22risk-adjusted+return%22+OR+%22performance+evaluation%22+OR+%22performance+attribution%22+OR+%22performance+persistence%22+OR+%22benchmark%22+OR+%22tracking+error%22+OR+%22information+ratio%22+OR+%22Sharpe+ratio%22%29+AND+%28%22mutual+fund%22+OR+%22active+management%22+OR+%22active+investing%22+OR+%22fund+performance%22+OR+%22fund+flows%22+OR+%22flow-performance%22+OR+%22redemption+risk%22+OR+%22investor+behavior%22+OR+%22institutional+investors%22+OR+%22fund+governance%22+OR+%22managerial+incentives%22%29&facet-journal-id=41260&search-within=Journal&sortBy=relevance"
+}

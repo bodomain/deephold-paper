@@ -1,0 +1,137 @@
+{
+  "journal": "Journal of Finance",
+  "provider": "Wiley",
+  "clusters": "A AND D",
+  "query": "(\"alpha\" OR \"excess return\" OR \"abnormal return\" OR \"risk-adjusted return\" OR \"performance evaluation\" OR \"performance attribution\" OR \"performance persistence\" OR \"benchmark\" OR \"tracking error\" OR \"information ratio\" OR \"Sharpe ratio\") AND (\"hedge fund\" OR \"bond fund\" OR \"fixed income\" OR \"equity fund\" OR \"alternative investments\" OR \"multi-asset\" OR \"ESG\" OR \"sustainable investing\" OR \"quantitative active\" OR \"smart beta\")",
+  "window": "All years searched; selection focus 2000-2026",
+  "page_limit": 20,
+  "articles": [
+    {
+      "context": "ARTICLE Full Access full Incentives and Endogenous Risk Taking: A Structural View on Hedge Fund Alphas ANDREA BURASCHI, ROBERT KOSOWSKI, WORRAWAT SRITRAKUL, The Journal of FinanceVolume 69, Issue 6First published: 08 April 2014 Abstract",
+      "doi": "10.1111/jofi.12167",
+      "title": "Incentives and Endogenous Risk Taking: A Structural View on Hedge Fund Alphas",
+      "url": "https://onlinelibrary-wiley-com.ub-proxy.fernuni-hagen.de/doi/10.1111/jofi.12167"
+    },
+    {
+      "context": "Full Access full Hedge Fund Risk Dynamics: Implications for Performance Appraisal NICOLAS P.B. BOLLEN, ROBERT E. WHALEY, The Journal of FinanceVolume 64, Issue 2First published: 13 March 2009 Abstract",
+      "doi": "10.1111/j.1540-6261.2009.01455.x",
+      "title": "Hedge Fund Risk Dynamics: Implications for Performance Appraisal",
+      "url": "https://onlinelibrary-wiley-com.ub-proxy.fernuni-hagen.de/doi/10.1111/j.1540-6261.2009.01455.x"
+    },
+    {
+      "context": "Full Access full Do Hot Hands Exist among Hedge Fund Managers? An Empirical Evaluation RAVI JAGANNATHAN, ALEXEY MALAKHOV, DMITRY NOVIKOV, The Journal of FinanceVolume 65, Issue 1First published: 13 January 2010 Abstract",
+      "doi": "10.1111/j.1540-6261.2009.01528.x",
+      "title": "Do Hot Hands Exist among Hedge Fund Managers? An Empirical Evaluation",
+      "url": "https://onlinelibrary-wiley-com.ub-proxy.fernuni-hagen.de/doi/10.1111/j.1540-6261.2009.01528.x"
+    },
+    {
+      "context": "Free Access free Hedge Fund Activism, Corporate Governance, and Firm Performance ALON BRAV, WEI JIANG, FRANK PARTNOY, RANDALL THOMAS, The Journal of FinanceVolume 63, Issue 4First published: 19 July 2008 Abstract",
+      "doi": "10.1111/j.1540-6261.2008.01373.x",
+      "title": "Hedge Fund Activism, Corporate Governance, and Firm Performance",
+      "url": "https://onlinelibrary-wiley-com.ub-proxy.fernuni-hagen.de/doi/10.1111/j.1540-6261.2008.01373.x"
+    },
+    {
+      "context": "Full Access full The Secondary Market for Hedge Funds and the Closed Hedge Fund Premium TARUN RAMADORAI, The Journal of FinanceVolume 67, Issue 2First published: 27 March 2012 Abstract",
+      "doi": "10.1111/j.1540-6261.2012.01723.x",
+      "title": "The Secondary Market for Hedge Funds and the Closed Hedge Fund Premium",
+      "url": "https://onlinelibrary-wiley-com.ub-proxy.fernuni-hagen.de/doi/10.1111/j.1540-6261.2012.01723.x"
+    },
+    {
+      "context": "Full Access full On the High-Frequency Dynamics of Hedge Fund Risk Exposures ANDREW J. PATTON, TARUN RAMADORAI, The Journal of FinanceVolume 68, Issue 2First published: 26 November 2012 Abstract",
+      "doi": "10.1111/jofi.12008",
+      "title": "On the High-Frequency Dynamics of Hedge Fund Risk Exposures",
+      "url": "https://onlinelibrary-wiley-com.ub-proxy.fernuni-hagen.de/doi/10.1111/jofi.12008"
+    },
+    {
+      "context": "ARTICLE Full Access full The Cost of Capital for Alternative Investments JAKUB W. JUREK, ERIK STAFFORD, The Journal of FinanceVolume 70, Issue 5First published: 18 March 2015 Abstract",
+      "doi": "10.1111/jofi.12269",
+      "title": "The Cost of Capital for Alternative Investments",
+      "url": "https://onlinelibrary-wiley-com.ub-proxy.fernuni-hagen.de/doi/10.1111/jofi.12269"
+    },
+    {
+      "context": "ARTICLE Full Access full Indirect Incentives of Hedge Fund Managers JONGHA LIM, BERK A. SENSOY, MICHAEL S. WEISBACH, The Journal of FinanceVolume 71, Issue 2First published: 21 December 2015 Abstract",
+      "doi": "10.1111/jofi.12384",
+      "title": "Indirect Incentives of Hedge Fund Managers",
+      "url": "https://onlinelibrary-wiley-com.ub-proxy.fernuni-hagen.de/doi/10.1111/jofi.12384"
+    },
+    {
+      "context": "article Full Access full High-Water Marks and Hedge Fund Management Contracts William N. Goetzmann, Jonathan E. Ingersoll, Stephen A. Ross, The Journal of FinanceVolume 58, Issue 4First published: 15 July 2003 Abstract",
+      "doi": "10.1111/1540-6261.00581",
+      "title": "High-Water Marks and Hedge Fund Management Contracts",
+      "url": "https://onlinelibrary-wiley-com.ub-proxy.fernuni-hagen.de/doi/10.1111/1540-6261.00581"
+    },
+    {
+      "context": "ARTICLE Full Access full Sentiment Trading and Hedge Fund Returns YONG CHEN, BING HAN, JING PAN, The Journal of FinanceVolume 76, Issue 4First published: 08 April 2021 Abstract",
+      "doi": "10.1111/jofi.13025",
+      "title": "Sentiment Trading and Hedge Fund Returns",
+      "url": "https://onlinelibrary-wiley-com.ub-proxy.fernuni-hagen.de/doi/10.1111/jofi.13025"
+    },
+    {
+      "context": "Full Access full Do Hedge Fund Managers Misreport Returns? Evidence from the Pooled Distribution NICOLAS P.B. BOLLEN, VERONIKA K. POOL, The Journal of FinanceVolume 64, Issue 5First published: 28 September 2009 Abstract",
+      "doi": "10.1111/j.1540-6261.2009.01500.x",
+      "title": "Do Hedge Fund Managers Misreport Returns? Evidence from the Pooled Distribution",
+      "url": "https://onlinelibrary-wiley-com.ub-proxy.fernuni-hagen.de/doi/10.1111/j.1540-6261.2009.01500.x"
+    },
+    {
+      "context": "Full Access full Role of Managerial Incentives and Discretion in Hedge Fund Performance VIKAS AGARWAL, NAVEEN D. DANIEL, NARAYAN Y. NAIK, The Journal of FinanceVolume 64, Issue 5First published: 28 September 2009 Abstract",
+      "doi": "10.1111/j.1540-6261.2009.01499.x",
+      "title": "Role of Managerial Incentives and Discretion in Hedge Fund Performance",
+      "url": "https://onlinelibrary-wiley-com.ub-proxy.fernuni-hagen.de/doi/10.1111/j.1540-6261.2009.01499.x"
+    },
+    {
+      "context": "ARTICLE Full Access full Change You Can Believe In? Hedge Fund Data Revisions ANDREW J. PATTON, TARUN RAMADORAI, MICHAEL STREATFIELD, The Journal of FinanceVolume 70, Issue 3First published: 27 January 2015 Abstract",
+      "doi": "10.1111/jofi.12240",
+      "title": "Change You Can Believe In? Hedge Fund Data Revisions",
+      "url": "https://onlinelibrary-wiley-com.ub-proxy.fernuni-hagen.de/doi/10.1111/jofi.12240"
+    },
+    {
+      "context": "Original Article Full Access full Currency Management by International Fixed-Income Mutual Funds CLEMENS SIALM, QIFEI ZHU, The Journal of FinanceVolume 79, Issue 6First published: 25 August 2024 Abstract",
+      "doi": "10.1111/jofi.13381",
+      "title": "Currency Management by International Fixed-Income Mutual Funds",
+      "url": "https://onlinelibrary-wiley-com.ub-proxy.fernuni-hagen.de/doi/10.1111/jofi.13381"
+    },
+    {
+      "context": "ARTICLE Full Access full The Economics of Hedge Fund Startups: Theory and Empirical Evidence CHARLES CAO, GRANT FARNSWORTH, HONG ZHANG, The Journal of FinanceVolume 76, Issue 3First published: 05 February 2021 Abstract",
+      "doi": "10.1111/jofi.13009",
+      "title": "The Economics of Hedge Fund Startups: Theory and Empirical Evidence",
+      "url": "https://onlinelibrary-wiley-com.ub-proxy.fernuni-hagen.de/doi/10.1111/jofi.13009"
+    },
+    {
+      "context": "Shorter Paper no Performance Persistence STEPHEN J. BROWN, WILLIAM N. GOETZMANN, The Journal of FinanceVolume 50, Issue 2First published: June 1995 Abstract",
+      "doi": "10.1111/j.1540-6261.1995.tb04800.x",
+      "title": "Performance Persistence",
+      "url": "https://onlinelibrary-wiley-com.ub-proxy.fernuni-hagen.de/doi/10.1111/j.1540-6261.1995.tb04800.x"
+    },
+    {
+      "context": "Shorter Paper Full Access full Careers and Survival: Competition and Risk in the Hedge Fund and CTA Industry Stephen J. Brown, William N. Goetzmann, James Park, The Journal of FinanceVolume 56, Issue 5First published: 17 December 2002 Abstract",
+      "doi": "10.1111/0022-1082.00392",
+      "title": "Careers and Survival: Competition and Risk in the Hedge Fund and CTA Industry",
+      "url": "https://onlinelibrary-wiley-com.ub-proxy.fernuni-hagen.de/doi/10.1111/0022-1082.00392"
+    },
+    {
+      "context": "Full Access full Mandatory Disclosure and Operational Risk: Evidence from Hedge Fund Registration STEPHEN BROWN, WILLIAM GOETZMANN, BING LIANG, CHRISTOPHER SCHWARZ, The Journal of FinanceVolume 63, Issue 6First published: 11 November 2008 Abstract",
+      "doi": "10.1111/j.1540-6261.2008.01413.x",
+      "title": "Mandatory Disclosure and Operational Risk: Evidence from Hedge Fund Registration",
+      "url": "https://onlinelibrary-wiley-com.ub-proxy.fernuni-hagen.de/doi/10.1111/j.1540-6261.2008.01413.x"
+    },
+    {
+      "context": "Full Access full Uncovering Hedge Fund Skill from the Portfolio Holdings They Hide VIKAS AGARWAL, WEI JIANG, YUEHUA TANG, BAOZHONG YANG, The Journal of FinanceVolume 68, Issue 2First published: 26 November 2012 Abstract",
+      "doi": "10.1111/jofi.12012",
+      "title": "Uncovering Hedge Fund Skill from the Portfolio Holdings They Hide",
+      "url": "https://onlinelibrary-wiley-com.ub-proxy.fernuni-hagen.de/doi/10.1111/jofi.12012"
+    },
+    {
+      "context": "Article no Fundamental Economic Variables, Expected Returns, and Bond Fund Performance EDWIN J. ELTON, MARTIN J. GRUBER, CHRISTOPHER R. BLAKE, The Journal of FinanceVolume 50, Issue 4First published: September 1995 Abstract",
+      "doi": "10.1111/j.1540-6261.1995.tb04056.x",
+      "title": "Fundamental Economic Variables, Expected Returns, and Bond Fund Performance",
+      "url": "https://onlinelibrary-wiley-com.ub-proxy.fernuni-hagen.de/doi/10.1111/j.1540-6261.1995.tb04056.x"
+    }
+  ],
+  "http": 200,
+  "title": "The Journal of Finance",
+  "total": "549",
+  "url": "https://onlinelibrary-wiley-com.ub-proxy.fernuni-hagen.de/action/doSearch?SeriesKey=15406261&AllField=%28%22alpha%22+OR+%22excess+return%22+OR+%22abnormal+return%22+OR+%22risk-adjusted+return%22+OR+%22performance+evaluation%22+OR+%22performance+attribution%22+OR+%22performance+persistence%22+OR+%22benchmark%22+OR+%22tracking+error%22+OR+%22information+ratio%22+OR+%22Sharpe+ratio%22%29+AND+%28%22hedge+fund%22+OR+%22bond+fund%22+OR+%22fixed+income%22+OR+%22equity+fund%22+OR+%22alternative+investments%22+OR+%22multi-asset%22+OR+%22ESG%22+OR+%22sustainable+investing%22+OR+%22quantitative+active%22+OR+%22smart+beta%22%29&pageSize=20",
+  "returned": 20,
+  "checked_at": "2026-11-22T11:38:28+0100",
+  "search_id": "a607e6e012633723"
+}

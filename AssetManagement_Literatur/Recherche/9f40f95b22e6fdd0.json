@@ -1,0 +1,69 @@
+{
+  "journal": "Management Science",
+  "provider": "Crossref (Verlagsmetadaten)",
+  "clusters": "A AND C",
+  "query": "(\"alpha\" OR \"excess return\" OR \"abnormal return\" OR \"risk-adjusted return\" OR \"performance evaluation\" OR \"performance attribution\" OR \"performance persistence\" OR \"benchmark\" OR \"tracking error\" OR \"information ratio\" OR \"Sharpe ratio\") AND (\"mutual fund\" OR \"active management\" OR \"active investing\" OR \"fund performance\" OR \"fund flows\" OR \"flow-performance\" OR \"redemption risk\" OR \"investor behavior\" OR \"institutional investors\" OR \"fund governance\" OR \"managerial incentives\") [Crossref: kompakte Relevanzabfrage und lokaler Boolescher Filter]",
+  "submitted_query": "alpha mutual fund",
+  "exact_filter": "(\"alpha\" OR \"excess return\" OR \"abnormal return\" OR \"risk-adjusted return\" OR \"performance evaluation\" OR \"performance attribution\" OR \"performance persistence\" OR \"benchmark\" OR \"tracking error\" OR \"information ratio\" OR \"Sharpe ratio\") AND (\"mutual fund\" OR \"active management\" OR \"active investing\" OR \"fund performance\" OR \"fund flows\" OR \"flow-performance\" OR \"redemption risk\" OR \"investor behavior\" OR \"institutional investors\" OR \"fund governance\" OR \"managerial incentives\")",
+  "page_limit": 35,
+  "window": "2000–2026",
+  "articles": [
+    {
+      "title": "Smartphone Trading Technology, Investor Behavior, and Mutual Fund Performance",
+      "doi": "10.1287/mnsc.2021.02099",
+      "url": "https://doi.org/10.1287/mnsc.2021.02099",
+      "year": 2024,
+      "matched_terms": [
+        "abnormal return",
+        "mutual fund",
+        "fund performance",
+        "investor behavior"
+      ],
+      "container": "Management Science"
+    },
+    {
+      "title": "The Beta Anomaly and Mutual Fund Performance",
+      "doi": "10.1287/mnsc.2022.4639",
+      "url": "https://doi.org/10.1287/mnsc.2022.4639",
+      "year": 2024,
+      "matched_terms": [
+        "alpha",
+        "benchmark",
+        "mutual fund",
+        "fund performance"
+      ],
+      "container": "Management Science"
+    },
+    {
+      "title": "Adjusting to the Information Environment: News Tangibility and Mutual Fund Performance",
+      "doi": "10.1287/mnsc.2017.2835",
+      "url": "https://doi.org/10.1287/mnsc.2017.2835",
+      "year": 2019,
+      "matched_terms": [
+        "risk-adjusted return",
+        "mutual fund",
+        "fund performance"
+      ],
+      "container": "Management Science"
+    },
+    {
+      "title": "Mismarking in Mutual Funds",
+      "doi": "10.1287/mnsc.2022.4366",
+      "url": "https://doi.org/10.1287/mnsc.2022.4366",
+      "year": 2023,
+      "matched_terms": [
+        "alpha",
+        "Sharpe ratio",
+        "mutual fund"
+      ],
+      "container": "Management Science"
+    }
+  ],
+  "url": "https://api.crossref.org/journals/0025-1909/works?filter=from-pub-date%3A2000-01-01%2Cuntil-pub-date%3A2026-11-22%2Ctype%3Ajournal-article&rows=35&select=DOI%2Ctitle%2Cauthor%2Cpublished%2Ccontainer-title%2Cabstract%2CURL%2CISSN%2Ctype&query.bibliographic=alpha+mutual+fund",
+  "http": 200,
+  "index_total": 77,
+  "examined": 35,
+  "returned": 4,
+  "checked_at": "2026-11-22T16:53:36+0100",
+  "search_id": "9f40f95b22e6fdd0"
+}

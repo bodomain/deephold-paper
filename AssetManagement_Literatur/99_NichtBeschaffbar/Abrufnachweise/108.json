@@ -1,0 +1,24 @@
+{
+  "doi": "10.1111/j.1540-6261.1997.tb02724.x",
+  "rank": 108,
+  "status": "Erfolg",
+  "path": "10_PerformanceEvaluation_Attribution/1997_DANIEL_Measuring_Mutual_Fund_Performance_with_Chara.pdf",
+  "route": "OA",
+  "version": "Verlagsfassung auf Autorenseite (Scan)",
+  "attempts": [
+    {
+      "url": "https://terpconnect.umd.edu/~wermers/dgtw.pdf",
+      "discovery_source": "Autorenseite University of Maryland",
+      "outcome": "Scan visuell geprüft. Titelseite bestätigt alle Autoren und Seitenbereich 1035–1058. PDF umfasst 25 Seiten einschließlich Deckblatt."
+    }
+  ],
+  "next_step": "",
+  "resolver": "https://doi.org/10.1111/j.1540-6261.1997.tb02724.x",
+  "oa_index": "Geprüft",
+  "reason": "",
+  "url": "https://terpconnect.umd.edu/~wermers/dgtw.pdf",
+  "pages": 25,
+  "sha256": "8f82d106168b57b356042f0143956dfbcb3724e498e738d85969401215d33146",
+  "followup_pdf": true,
+  "title_index_followup": "Abrufkandidaten: 0"
+}

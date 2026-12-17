@@ -1,0 +1,314 @@
+{
+  "inputs": [
+    {
+      "name": "AllField",
+      "type": "search"
+    },
+    {
+      "name": "AllField",
+      "type": "search"
+    },
+    {
+      "name": "AllField",
+      "type": "search"
+    },
+    {
+      "name": "",
+      "type": "text"
+    },
+    {
+      "name": "access",
+      "type": "checkbox"
+    },
+    {
+      "name": "openAccess",
+      "type": "checkbox"
+    },
+    {
+      "name": "",
+      "type": "submit"
+    },
+    {
+      "name": "text1",
+      "type": "search"
+    },
+    {
+      "name": "",
+      "type": "submit"
+    },
+    {
+      "name": "collection",
+      "type": "text"
+    },
+    {
+      "name": "saveSearchName",
+      "type": "text"
+    },
+    {
+      "name": "collection",
+      "type": "text"
+    },
+    {
+      "name": "",
+      "type": "checkbox"
+    },
+    {
+      "name": "10.1080/0015198X.2025.2521233",
+      "type": "checkbox"
+    },
+    {
+      "name": "10.2469/faj.v57.n1.2416",
+      "type": "checkbox"
+    },
+    {
+      "name": "10.2469/faj.v26.n6.25",
+      "type": "checkbox"
+    },
+    {
+      "name": "10.2469/faj.v58.n1.2511",
+      "type": "checkbox"
+    },
+    {
+      "name": "10.2469/faj.v69.n4.7",
+      "type": "checkbox"
+    },
+    {
+      "name": "10.1080/0015198X.2022.2100232",
+      "type": "checkbox"
+    },
+    {
+      "name": "10.2469/faj.v55.n3.2274",
+      "type": "checkbox"
+    },
+    {
+      "name": "10.1080/0015198X.2023.2182600",
+      "type": "checkbox"
+    },
+    {
+      "name": "10.1080/0015198X.2020.1809224",
+      "type": "checkbox"
+    },
+    {
+      "name": "10.2469/faj.v73.n3.2",
+      "type": "checkbox"
+    },
+    {
+      "name": "10.2469/faj.v42.n4.67",
+      "type": "checkbox"
+    },
+    {
+      "name": "10.2469/faj.v64.n6.6",
+      "type": "checkbox"
+    },
+    {
+      "name": "10.1080/0015198X.2025.2589733",
+      "type": "checkbox"
+    },
+    {
+      "name": "10.2469/faj.v49.n1.42",
+      "type": "checkbox"
+    },
+    {
+      "name": "10.1080/0015198X.2020.1822705",
+      "type": "checkbox"
+    },
+    {
+      "name": "10.2469/faj.v69.n1.6",
+      "type": "checkbox"
+    },
+    {
+      "name": "10.2469/faj.v56.n2.2349",
+      "type": "checkbox"
+    },
+    {
+      "name": "10.1080/0015198X.2021.1921564",
+      "type": "checkbox"
+    },
+    {
+      "name": "10.1080/0015198X.2023.2259287",
+      "type": "checkbox"
+    },
+    {
+      "name": "10.2469/faj.v58.n3.2538",
+      "type": "checkbox"
+    },
+    {
+      "name": "formatOption",
+      "type": "radio"
+    },
+    {
+      "name": "formatOption",
+      "type": "radio"
+    },
+    {
+      "name": "formatOption",
+      "type": "radio"
+    }
+  ],
+  "links": [
+    {
+      "title": "Measuring Mutual Fund Flows",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/full/10.1080/0015198X.2025.2521233"
+    },
+    {
+      "title": "Full Text",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/full/10.1080/0015198X.2025.2521233"
+    },
+    {
+      "title": "Mutual Fund Performance and Manager Style",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/abs/10.2469/faj.v57.n1.2416"
+    },
+    {
+      "title": "Full Text",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/full/10.2469/faj.v57.n1.2416"
+    },
+    {
+      "title": "Mutual Fund Performance Evaluation: Conventional vs. Unconventional",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/abs/10.2469/faj.v26.n6.25"
+    },
+    {
+      "title": "Full Text",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/full/10.2469/faj.v26.n6.25"
+    },
+    {
+      "title": "Explaining After-Tax Mutual Fund Performance",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/abs/10.2469/faj.v58.n1.2511"
+    },
+    {
+      "title": "Full Text",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/full/10.2469/faj.v58.n1.2511"
+    },
+    {
+      "title": "Active Share and Mutual Fund Performance",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/abs/10.2469/faj.v69.n4.7"
+    },
+    {
+      "title": "Full Text",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/full/10.2469/faj.v69.n4.7"
+    },
+    {
+      "title": "Maximum Drawdown as Predictor of Mutual Fund Performance and Flows",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/full/10.1080/0015198X.2022.2100232"
+    },
+    {
+      "title": "Full Text",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/full/10.1080/0015198X.2022.2100232"
+    },
+    {
+      "title": "Mutual Fund Performance: Does Fund Size Matter?",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/abs/10.2469/faj.v55.n3.2274"
+    },
+    {
+      "title": "Full Text",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/full/10.2469/faj.v55.n3.2274"
+    },
+    {
+      "title": "Managerial Multitasking in the Mutual Fund Industry",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/full/10.1080/0015198X.2023.2182600"
+    },
+    {
+      "title": "Full Text",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/full/10.1080/0015198X.2023.2182600"
+    },
+    {
+      "title": "Factor Exposure Variation and Mutual Fund Performance",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/full/10.1080/0015198X.2020.1809224"
+    },
+    {
+      "title": "Full Text",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/full/10.1080/0015198X.2020.1809224"
+    },
+    {
+      "title": "Do Social Responsibility Screens Matter When Assessing Mutual Fund Performance?",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/full/10.2469/faj.v73.n3.2"
+    },
+    {
+      "title": "Full Text",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/full/10.2469/faj.v73.n3.2"
+    },
+    {
+      "title": "Mutual Fund Performance and Market Capitalization",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/abs/10.2469/faj.v42.n4.67"
+    },
+    {
+      "title": "Full Text",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/full/10.2469/faj.v42.n4.67"
+    },
+    {
+      "title": "Hedge Fund Performance Persistence: A New Approach",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/abs/10.2469/faj.v64.n6.6"
+    },
+    {
+      "title": "Full Text",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/full/10.2469/faj.v64.n6.6"
+    },
+    {
+      "title": "Mutual Fund Selection When Borrowing Is Restricted: On the Virtues of the Generalized Geometric Mean",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/full/10.1080/0015198X.2025.2589733"
+    },
+    {
+      "title": "Full Text",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/full/10.1080/0015198X.2025.2589733"
+    },
+    {
+      "title": "On Studies of Mutual Fund Performance, 1962–1991",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/abs/10.2469/faj.v49.n1.42"
+    },
+    {
+      "title": "Full Text",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/full/10.2469/faj.v49.n1.42"
+    },
+    {
+      "title": "Should Mutual Fund Investors Time Volatility?",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/full/10.1080/0015198X.2020.1822705"
+    },
+    {
+      "title": "Full Text",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/full/10.1080/0015198X.2020.1822705"
+    },
+    {
+      "title": "Shedding Light on “Invisible” Costs: Trading Costs and Mutual Fund Performance",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/abs/10.2469/faj.v69.n1.6"
+    },
+    {
+      "title": "Full Text",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/full/10.2469/faj.v69.n1.6"
+    },
+    {
+      "title": "The Mutual Fund Business (a review)",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/full/10.2469/faj.v56.n2.2349"
+    },
+    {
+      "title": "Full Text",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/full/10.2469/faj.v56.n2.2349"
+    },
+    {
+      "title": "Hedge Fund Performance: End of an Era?",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/full/10.1080/0015198X.2021.1921564"
+    },
+    {
+      "title": "Full Text",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/full/10.1080/0015198X.2021.1921564"
+    },
+    {
+      "title": "Are All Short-Term Institutional Investors Informed?",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/full/10.1080/0015198X.2023.2259287"
+    },
+    {
+      "title": "Full Text",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/full/10.1080/0015198X.2023.2259287"
+    },
+    {
+      "title": "A Sensible Mutual Fund Selection Model",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/abs/10.2469/faj.v58.n3.2538"
+    },
+    {
+      "title": "Full Text",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/full/10.2469/faj.v58.n3.2538"
+    }
+  ],
+  "status": 200,
+  "text": "Journals Close Journals Menu Browse all journals Browse all journals A-Z Open access journals Open Select (hybrid) journals Browse all books Explore Taylor & Francis eBooks Publish Find a journal Search calls for papers Journal Suggester Open access publishing Find guidance on Author Services Browse by subject Area Studies Arts Behavioral Sciences Bioscience Built Environment Communication Studies Computer Science Earth Sciences Economics, Finance, Business & Industry Education Engineering & Technology Environment & Agriculture Environment and Sustainability Food Science & Technology Geography Global Development Health and Social Care Humanities Information Science Language & Literature Law Mathematics & Statistics Medicine, Dentistry, Nursing & Allied Health Museum and Heritage Studies Physical Sciences Politics & International Relations Social Sciences Sports and Leisure Tourism, Hospitality and Events Urban Studies Search Close Search Menu Publish Why publish with us? Find a journal Search calls for papers Journal Suggester Step-by-step guide Open access publishing We're here to help Find guidance on Author Services Access provided by FernUniversitaet Login | Register Log in or Register Login Register Cart Add to Cart Search, Browse, or PublishClose Menu Search Close search Journals Browse by subject Social Sciences & Humanities Area Studies Arts Communication Studies Economics, Finance, Business & Industry Education Geography Humanities Language & Literature Law Museum and Heritage Studies Politics & International Relations Social Sciences Sports and Leisure Tourism, Hospitality and Events Physical Sciences & Engineering Computer Science Engineering & Technology Food Science & Technology Information Science Mathematics & Statistics Physical Sciences Medicine, Health & Life Sciences Behavioral Sciences Bioscience Health and Social Care Medicine, Dentistry, Nursing & Allied Health Earth & Environmental Sciences Built Environment Earth Sciences Environment & Agriculture Environment and Sustainability Global Development Urban Studies Browse all journals A-Z Open access journals Open Select (hybrid) journals Explore Taylor & Francis eBooks Publish Why publish with us? Find a journal Search calls for papers Journal Suggester Step-by-step guide Open access publishing Find guidance on Author Services Home Search Your download is now in progress and you may close this window Did you know that with a free Taylor & Francis Online account you can gain access to the following benefits? Choose new content alerts to be informed about new research of interest to you Easy remote access to your institution's subscriptions on any device, from any location Save your searches and schedule alerts to send you new results Export your search results into a .csv file to support your research Have an account? Login now Don't have an account? Register for free Save your searches and schedule alerts to send you new results. Register for free Login now View all benefits of registration Choose new content alerts to be informed about new research of interest to you Export your search results into a .csv file to support your research Save your searches and schedule alerts to send you new results Advanced search Filters × Show filters More subjects within No subjects within Only show content I have full access to Only show Open Access Selected filters Clear all filters Financial Analysts Journal Remove selected filter: Article Type Research Article (496) Editorial (23) Comment (10) Book Review (9) Discussion (4) Show more Letter (3) Reply (2) Note (1) Other (1) Show less Publication date Last Year (17) Last 6 Months (9) Last 3 Months (6) Choose date range: From: After year To: Before year Modify your search Advanced Search in Where should we search? Search for What are we searching for? Search results Filters Save search Export results Search results Showing 1-20 of 549 results for search: [[All: \"alpha\"] OR [All: \"excess return\"] OR [All: \"abnormal return\"] OR [All: \"risk-adjusted return\"] OR [All: \"performance evaluation\"] OR [All: \"performance attribution\"] OR [All: \"performance persistence\"] OR [All: \"benchmark\"] OR [All: \"tracking error\"] OR [All: \"information ratio\"] OR [All: \"sharpe ratio\"]] AND [[All: \"mutual fund\"] OR [All: \"active management\"] OR [All: \"active investing\"] OR [All: \"fund performance\"] OR [All: \"fund flows\"] OR [All: \"flow-performance\"] OR [All: \"redemption risk\"] OR [All: \"investor behavior\"] OR [All: \"institutional investors\"] OR [All: \"fund governance\"] OR [All: \"managerial incentives\"]] AND [in Journal: Financial Analysts Journal] Save this search Save your search Search name Frequency of alerts Save your search Export search results Filters Show filters Modify your search Articles549 Select to download all citations or PDFs Download citations Download PDFs Order by Relevance Order by Relevance Newest first Oldest first Most cited Most read Number of results: 20 per page 10 per page 20 per page 50 per page Measuring Mutual Fund FlowsFull AccessJames J. Li & Lu ZhengFinancial Analysts Journal, Volume 81, 2025 - Issue 3Research Article | Published online: 14 Jul 2025 | Views: 2459 | Citations: 2AbstractFull TextMutual Fund Performance and Manager StyleFull AccessJames L. DavisFinancial Analysts Journal, Volume 57, 2001 - Issue 1Research Article | Published online: 02 Jan 2019 | Views: 605 | Citations: 91AbstractSummaryFull TextMutual Fund Performance Evaluation: Conventional vs. UnconventionalFull AccessJohn C. BogleFinancial Analysts Journal, Volume 26, 1970 - Issue 6Research Article | Published online: 31 Dec 2018 | Views: 21 | Citations: 8Full TextExplaining After-Tax Mutual Fund PerformanceFull AccessJames D. Peterson, Paul A. Pietranico, Mark W. Riepe & Fran XuFinancial Analysts Journal, Volume 58, 2002 - Issue 1Research Article | Published online: 02 Jan 2019 | Views: 109 | Citations: 12AbstractSummaryFull TextActive Share and Mutual Fund PerformanceFull AccessAntti PetajistoFinancial Analysts Journal, Volume 69, 2013 - Issue 4Research Article | Published online: 28 Dec 2018 | Views: 2190 | Citations: 173AbstractSummaryFull TextMaximum Drawdown as Predictor of Mutual Fund Performance and FlowsFull AccessTimothy Riley CFA & Qing YanFinancial Analysts Journal, Volume 78, 2022 - Issue 4Research Article | Published online: 23 Aug 2022 | Views: 5699 | Citations: 21AbstractFull TextMutual Fund Performance: Does Fund Size Matter?Full AccessDaniel C. Indro, Christine X. Jiang, Michael Y. Hu & Wayne Y. LeeFinancial Analysts Journal, Volume 55, 1999 - Issue 3Research Article | Published online: 02 Jan 2019 | Views: 1090 | Citations: 173AbstractFull TextManagerial Multitasking in the Mutual Fund IndustryFull AccessVikas Agarwal, Linlin Ma & Kevin MullallyFinancial Analysts Journal, Volume 79, 2023 - Issue 2Research Article | Published online: 17 Apr 2023 | Views: 1865 | Citations: 14AbstractFull TextFactor Exposure Variation and Mutual Fund PerformanceFull AccessManuel Ammann, Sebastian Fischer & Florian WeigertFinancial Analysts Journal, Volume 76, 2020 - Issue 4Research Article | Published online: 08 Oct 2020 | Views: 1690 | Citations: 1AbstractFull TextDo Social Responsibility Screens Matter When Assessing Mutual Fund Performance?Full AccessMarie Brière, Jonathan Peillex & Loredana Ureche-RangauFinancial Analysts Journal, Volume 73, 2017 - Issue 3Research Article | Published online: 26 Dec 2018 | Views: 871 | Citations: 20AbstractFull TextMutual Fund Performance and Market CapitalizationFull AccessGerald P. Madden, Kenneth P. Nunn Jr. & Alan WiemannFinancial Analysts Journal, Volume 42, 1986 - Issue 4Research Article | Published online: 31 Dec 2018 | Views: 17 | Citations: 4Full TextHedge Fund Performance Persistence: A New ApproachFull AccessNicole M. BoysonFinancial Analysts Journal, Volume 64, 2008 - Issue 6Research Article | Published online: 31 Dec 2018 | Views: 334 | Citations: 71AbstractSummaryFull TextMutual Fund Selection When Borrowing Is Restricted: On the Virtues of the Generalized Geometric MeanOpen AccessMoshe LevyFinancial Analysts Journal, Volume 82, 2026 - Issue 1Research Article | Published online: 08 Jan 2026 | Views: 2245AbstractFull TextOn Studies of Mutual Fund Performance, 1962–1991Full AccessRichard A. IppolitoFinancial Analysts Journal, Volume 49, 1993 - Issue 1Research Article | Published online: 31 Dec 2018 | Views: 47 | Citations: 71Full TextShould Mutual Fund Investors Time Volatility?Full AccessFeifei Wang CFA, Xuemin (Sterling) Yan & Lingling ZhengFinancial Analysts Journal, Volume 77, 2021 - Issue 1Research Article | Published online: 11 Nov 2020 | Views: 2190 | Citations: 4AbstractFull TextShedding Light on “Invisible” Costs: Trading Costs and Mutual Fund PerformanceFull AccessRoger Edelen, Richard Evans & Gregory KadlecFinancial Analysts Journal, Volume 69, 2013 - Issue 1Research Article | Published online: 28 Dec 2018 | Views: 539 | Citations: 83AbstractSummaryFull TextThe Mutual Fund Business (a review)Full AccessMark S. Rzepczynski | Financial Analysts Journal, Volume 56, 2000 - Issue 2Book Review | Published online: 02 Jan 2019 | Views: 83AbstractFull TextHedge Fund Performance: End of an Era?Full AccessNicolas P.B. Bollen, Juha Joenväärä & Mikko KauppilaFinancial Analysts Journal, Volume 77, 2021 - Issue 3Research Article | Published online: 10 Jun 2021 | Views: 5091 | Citations: 36AbstractFull TextAre All Short-Term Institutional Investors Informed?Full AccessMustafa O. Caglayan, Umut Celiker & Mete Tepe CFAFinancial Analysts Journal, Volume 80, 2024 - Issue 1Research Article | Published online: 16 Oct 2023 | Views: 1158 | Citations: 6AbstractFull TextA Sensible Mutual Fund Selection ModelFull AccessHakan Saraoglu & Miranda Lam Detzler CFAFinancial Analysts Journal, Volume 58, 2002 - Issue 3Research Article | Published online: 02 Jan 2019 | Views: 260 | Citations: 24AbstractSummaryFull Text 1 2 3 4 5 … Download citations Choose format RIS (ProCit, Reference Manager) BibTeX RefWorks Direct Export Download citations Financial Analysts Journal (Vol., Iss., ) Access Rights Only articles that you have access rights to view will be downloaded. The green tick (full access) and orange padlock (open access) icons indicate that you have full access. Do you want to proceed? Yes, download zip file No, cancel download Information for Authors R&D professionals Editors Librarians Societies Open access Overview Open journals Open Select Dove Medical Press F1000Research Opportunities Reprints and e-prints Advertising solutions Accelerated publication Corporate access solutions Help and information Help and contact Newsroom All journals Books Keep up to date Register to receive personalised research and resources by email Sign me up Copyright © 2026Informa UK Limited Privacy policy Cookies Terms & conditions Accessibility Registered in England & Wales No. 010729545 Howick Place | London | SW1P 1WG",
+  "title": "Search results | Taylor & Francis Online",
+  "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/action/doSearch?AllField=%28%22alpha%22+OR+%22excess+return%22+OR+%22abnormal+return%22+OR+%22risk-adjusted+return%22+OR+%22performance+evaluation%22+OR+%22performance+attribution%22+OR+%22performance+persistence%22+OR+%22benchmark%22+OR+%22tracking+error%22+OR+%22information+ratio%22+OR+%22Sharpe+ratio%22%29+AND+%28%22mutual+fund%22+OR+%22active+management%22+OR+%22active+investing%22+OR+%22fund+performance%22+OR+%22fund+flows%22+OR+%22flow-performance%22+OR+%22redemption+risk%22+OR+%22investor+behavior%22+OR+%22institutional+investors%22+OR+%22fund+governance%22+OR+%22managerial+incentives%22%29&SeriesKey=ufaj20&pageSize=20"
+}

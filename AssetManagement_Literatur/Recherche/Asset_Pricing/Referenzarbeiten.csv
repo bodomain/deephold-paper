@@ -1,0 +1,61 @@
+﻿DOI,Titel,Journal,Assetklassen,Schwerpunkt
+10.1111/jofi.12021,Value and Momentum Everywhere,Journal of Finance,Assetklassenübergreifend,Value und Momentum
+10.1016/j.jfineco.2011.11.003,Time series momentum,Journal of Financial Economics,Assetklassenübergreifend,Zeitreihenmomentum
+10.1016/j.jfineco.2017.11.002,Carry,Journal of Financial Economics,Assetklassenübergreifend,Carry
+10.1016/j.jfineco.2013.10.005,Betting against beta,Journal of Financial Economics,Assetklassenübergreifend,Leverage und Low Beta
+10.1111/jofi.12513,Volatility‐Managed Portfolios,Journal of Finance,Assetklassenübergreifend,Volatilitätssteuerung
+10.1111/jofi.13395,A Multifactor Perspective on Volatility‐Managed Portfolios,Journal of Finance,Assetklassenübergreifend,Volatilitätssteuerung im Mehrfaktorenmodell
+10.1111/jofi.13119,Common Risk Factors in Cryptocurrency,Journal of Finance,Krypto,Krypto-Risikofaktoren
+10.1093/rfs/hhaa113,Risks and Returns of Cryptocurrency,Review of Financial Studies,Krypto,Krypto-Renditen und Risiko
+10.1093/rapstu/raac007,The Cross-Section of Cryptocurrency Returns,Review of Asset Pricing Studies,Krypto,Querschnitt von Kryptorenditen
+10.1111/jofi.12096,An Anatomy of Commodity Futures Risk Premia,Journal of Finance,Rohstoffe | Derivate,Rohstoff-Futures-Risikoprämien
+10.1111/jofi.12845,A Tale of Two Premiums: The Role of Hedgers and Speculators in Commodity Futures Markets,Journal of Finance,Rohstoffe | Derivate,Hedger und Spekulanten in Rohstoffmärkten
+10.2469/faj.v62.n2.4083,Facts and Fantasies about Commodity Futures,Financial Analysts Journal,Rohstoffe | Derivate,Rohstoff-Futures und Diversifikation
+10.1093/rfs/hhr068,Common Risk Factors in Currency Markets,Review of Financial Studies,Währungen,Währungsfaktoren
+10.1016/j.jfineco.2012.06.009,Currency momentum strategies,Journal of Financial Economics,Währungen,Währungsmomentum
+10.1017/s0022109017000801,Crash Risk in Currency Returns,Journal of Financial and Quantitative Analysis,Währungen,Währungscrashrisiko
+10.1093/rof/rfae002,Common risk factors in cross-sectional FX options returns,Review of Finance,Währungen | Derivate,Risikoprämien in FX-Optionen
+10.1016/j.jfineco.2004.04.002,The cross-section of expected corporate bond returns: Betas or characteristics?,Journal of Financial Economics,Anleihen und Kredit,Querschnitt erwarteter Unternehmensanleiherenditen
+10.1111/j.1540-6261.2011.01655.x,The Illiquidity of Corporate Bonds,Journal of Finance,Anleihen und Kredit,Illiquidität von Unternehmensanleihen
+10.1287/mnsc.2016.2602,Bond Risk Premia and Gaussian Term Structure Models,Management Science,Anleihen und Kredit,Zinsstruktur und Anleiherisikoprämien
+10.1017/s0022109010000700,The Term Structure of Bond Market Liquidity and Its Implications for Expected Bond Returns,Journal of Financial and Quantitative Analysis,Anleihen und Kredit,Liquidität und erwartete Anleiherenditen
+10.1111/j.1540-6261.2007.01217.x,Limits of Arbitrage: Theory and Evidence from the Mortgage‐Backed Securities Market,Journal of Finance,Immobilien | Anleihen und Kredit,Arbitragegrenzen bei MBS
+10.1057/s41260-023-00309-0,Common risk factors and risk–return trade-off for REITs and treasuries,Journal of Asset Management,Immobilien | Anleihen und Kredit,Gemeinsame Faktoren von REITs und Treasuries
+10.1111/jofi.12947,The Causal Effect of Limits to Arbitrage on Asset Pricing Anomalies,Journal of Finance,Aktien,Arbitragegrenzen und Anomalien
+10.1111/j.1540-6261.2006.00885.x,Investor Sentiment and the Cross‐Section of Stock Returns,Journal of Finance,Aktien,Anlegerstimmung und Aktienreturns
+10.1111/j.1540-6261.2008.01371.x,Dissecting Anomalies,Journal of Finance,Aktien,Zerlegung von Aktienanomalien
+10.1093/rfs/hhy131,Replicating Anomalies,Review of Financial Studies,Aktien,Replikation von Anomalien
+10.1111/jofi.13249,Is There a Replication Crisis in Finance?,Journal of Finance,Aktien,Internationale Evidenz zur Replikation
+10.1111/jofi.12365,Does Academic Research Destroy Stock Return Predictability?,Journal of Finance,Aktien,Renditeprognosen nach Veröffentlichung
+10.1111/jofi.12718,Anomalies and News,Journal of Finance,Aktien,Anomalien und Nachrichten
+10.1016/j.jfineco.2014.10.010,A five-factor asset pricing model,Journal of Financial Economics,Aktien,Fama-French-Fünffaktorenmodell
+10.1093/rfs/hhv043,Dissecting Anomalies with a Five-Factor Model,Review of Financial Studies,Aktien,Anomalien im Fünffaktorenmodell
+10.1016/j.jfineco.2013.01.003,The other side of value: The gross profitability premium,Journal of Financial Economics,Aktien,Bruttoprofitabilität und Value
+10.1016/j.jfineco.2015.12.002,Momentum crashes,Journal of Financial Economics,Aktien,Momentum-Crashes
+10.1016/j.jfineco.2018.05.006,"Size matters, if you control your junk",Journal of Financial Economics,Aktien,Größeneffekt und Qualität
+10.1111/jofi.13131,Factor Momentum and the Momentum Factor,Journal of Finance,Aktien,Faktor-Momentum
+10.1016/j.jfineco.2019.08.004,Time series momentum: Is it there?,Journal of Financial Economics,Assetklassenübergreifend,Replikation von Zeitreihenmomentum
+10.1093/rfs/hhaa009,Empirical Asset Pricing via Machine Learning,Review of Financial Studies,Aktien,Maschinelles Lernen und erwartete Renditen
+10.1093/rfs/hhz072,Hedging Climate Change News,Review of Financial Studies,Aktien,Klimarisiken und Absicherungsportfolios
+10.1111/j.1540-6261.2006.00836.x,The Cross‐Section of Volatility and Expected Returns,Journal of Finance,Aktien,Idiosynkratische Volatilität und erwartete Renditen
+10.1093/rfs/hhm030,Liquidity and Expected Returns: Lessons from Emerging Markets,Review of Financial Studies,Aktien,Liquiditätsprämie in Emerging Markets
+10.1016/j.jfineco.2010.08.014,Maxing out: Stocks as lotteries and the cross-section of expected returns,Journal of Financial Economics,Aktien,Lotterieeigenschaften und erwartete Renditen
+10.1111/1540-6261.00521,Asset Pricing with Conditioning Information: A New Test,Journal of Finance,Aktien,Asset Pricing mit bedingter Information
+10.1111/1540-6261.00437,The Equity Premium,Journal of Finance,Aktien,Eigenkapitalprämie
+10.1111/jofi.13225,Model Comparison with Transaction Costs,Journal of Finance,Aktien,Transaktionskosten und Asset-Pricing-Modelle
+10.1287/mnsc.2024.06968,Dissecting Anomalies in Conditional Asset Pricing,Management Science,Aktien,Bedingte Faktormodelle und Anomalien
+10.1111/j.1540-6261.1952.tb01525.x,PORTFOLIO SELECTION*,Journal of Finance,Assetklassenübergreifend,Grundlagen der Portfolioselektion
+10.1111/j.1540-6261.1964.tb02865.x,CAPITAL ASSET PRICES: A THEORY OF MARKET EQUILIBRIUM UNDER CONDITIONS OF RISK*,Journal of Finance,Assetklassenübergreifend,CAPM-Grundlagen
+10.1111/j.1540-6261.1970.tb00518.x,EFFICIENT CAPITAL MARKETS: A REVIEW OF THEORY AND EMPIRICAL WORK*,Journal of Finance,Aktien,Grundlagen der Markteffizienz
+10.1111/j.1540-6261.1993.tb04702.x,Returns to Buying Winners and Selling Losers: Implications for Stock Market Efficiency,Journal of Finance,Aktien,Relatives Aktienmomentum
+10.1016/0304-405x(93)90023-5,Common risk factors in the returns on stocks and bonds,Journal of Financial Economics,Aktien | Anleihen und Kredit,Fama-French-Faktoren
+10.1086/260061,"Risk, Return, and Equilibrium: Empirical Tests",Journal of Political Economy,Aktien,Zweistufige Querschnittstests
+10.1561/104.00000112,Open Source Cross-Sectional Asset Pricing,Critical Finance Review,Aktien,Offene Replikationsdaten für Aktienanomalien
+10.1093/qje/qjz012,"The Rate of Return on Everything, 1870–2015*",Quarterly Journal of Economics,Assetklassenübergreifend | Immobilien,"Historische Renditen von Immobilien, Aktien und Anleihen"
+10.1257/0002828053828581,Bond Risk Premia,American Economic Review,Anleihen und Kredit,Prognose von Staatsanleiherisikoprämien
+10.3905/jpm.2017.44.1.015,A Century of Evidence on Trend-Following Investing,Journal of Portfolio Management,Assetklassenübergreifend,Langfristige Evidenz zu Trendfolge
+10.3905/jpm.2014.40.5.075,"Fact, Fiction, and Momentum Investing",Journal of Portfolio Management,Aktien,Replikation und praktische Grenzen von Momentum
+10.2469/faj.v67.n1.4,Benchmarks as Limits to Arbitrage: Understanding the Low-Volatility                     Anomaly,Financial Analysts Journal,Aktien,Low-Volatility-Anomalie und Benchmarkanreize
+10.1111/j.1540-6261.1997.tb03807.x,The Limits of Arbitrage,Journal of Finance,Aktien,Grundlagen zu Arbitragegrenzen
+10.1016/s0304-405x(98)00027-0,"A model of investor sentiment1We are grateful to the NSF for financial support, and to Oliver Blanchard, Alon Brav, John Campbell (a referee), John Cochrane, Edward Glaeser, J.B. Heaton, Danny Kahneman, David Laibson, Owen Lamont, Drazen Prelec, Jay Ritter (a referee), Ken Singleton, Dick Thaler, an anonymous referee, and the editor, Bill Schwert, for comments.1",Journal of Financial Economics,Aktien,Grundmodell von Anlegerstimmung
+10.1093/rfs/hhn098,Market Liquidity and Funding Liquidity,Review of Financial Studies,Assetklassenübergreifend,Markt- und Finanzierungsliquidität

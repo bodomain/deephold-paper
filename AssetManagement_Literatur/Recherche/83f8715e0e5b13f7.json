@@ -1,0 +1,138 @@
+{
+  "journal": "Financial Analysts Journal",
+  "provider": "taylor",
+  "clusters": "A AND D",
+  "query": "(\"alpha\" OR \"excess return\" OR \"abnormal return\" OR \"risk-adjusted return\" OR \"performance evaluation\" OR \"performance attribution\" OR \"performance persistence\" OR \"benchmark\" OR \"tracking error\" OR \"information ratio\" OR \"Sharpe ratio\") AND (\"hedge fund\" OR \"bond fund\" OR \"fixed income\" OR \"equity fund\" OR \"alternative investments\" OR \"multi-asset\" OR \"ESG\" OR \"sustainable investing\" OR \"quantitative active\" OR \"smart beta\")",
+  "window": "All years searched; selection focus 2000-2026",
+  "page_limit": 20,
+  "articles": [
+    {
+      "context": "Hedge Fund Performance: End of an Era?Full AccessNicolas P.B. Bollen, Juha Joenväärä & Mikko KauppilaFinancial Analysts Journal, Volume 77, 2021 - Issue 3Research Article | Published online: 10 Jun 2021 | Views: 5091 | Citations: 36AbstractFull Text",
+      "doi": "10.1080/0015198X.2021.1921564",
+      "title": "Hedge Fund Performance: End of an Era?",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/full/10.1080/0015198X.2021.1921564"
+    },
+    {
+      "context": "Hedge Fund Performance Persistence: A New ApproachFull AccessNicole M. BoysonFinancial Analysts Journal, Volume 64, 2008 - Issue 6Research Article | Published online: 31 Dec 2018 | Views: 334 | Citations: 71AbstractSummaryFull Text",
+      "doi": "10.2469/faj.v64.n6.6",
+      "title": "Hedge Fund Performance Persistence: A New Approach",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/abs/10.2469/faj.v64.n6.6"
+    },
+    {
+      "context": "A Reassessment of Hedge Fund Returns Using Daily Return DataFull AccessChristos Antoniadis & Spyros SkourasFinancial Analysts Journal, Volume 82, 2026 - Issue 2Research Article | Published online: 10 Apr 2026 | Views: 1394AbstractFull Text",
+      "doi": "10.1080/0015198X.2026.2640981",
+      "title": "A Reassessment of Hedge Fund Returns Using Daily Return Data",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/full/10.1080/0015198X.2026.2640981"
+    },
+    {
+      "context": "Hedge-Fund Benchmarks: Information Content and BiasesFull AccessWilliam Fung & David A. HsiehFinancial Analysts Journal, Volume 58, 2002 - Issue 1Research Article | Published online: 02 Jan 2019 | Views: 305 | Citations: 161AbstractSummaryFull Text",
+      "doi": "10.2469/faj.v58.n1.2507",
+      "title": "Hedge-Fund Benchmarks: Information Content and Biases",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/abs/10.2469/faj.v58.n1.2507"
+    },
+    {
+      "context": "Flows, Price Pressure, and Hedge Fund ReturnsFull AccessKatja Ahoniemi & Petri JylhäFinancial Analysts Journal, Volume 70, 2014 - Issue 5Research Article | Published online: 28 Dec 2018 | Views: 209 | Citations: 8AbstractSummaryFull Text",
+      "doi": "10.2469/faj.v70.n5.1",
+      "title": "Flows, Price Pressure, and Hedge Fund Returns",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/abs/10.2469/faj.v70.n5.1"
+    },
+    {
+      "context": "The Returns to Hedge Fund ActivismFull AccessAlon Brav, Wei Jiang, Frank Partnoy & Randall S. ThomasFinancial Analysts Journal, Volume 64, 2008 - Issue 6Research Article | Published online: 31 Dec 2018 | Views: 521 | Citations: 44AbstractSummaryFull Text",
+      "doi": "10.2469/faj.v64.n6.7",
+      "title": "The Returns to Hedge Fund Activism",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/abs/10.2469/faj.v64.n6.7"
+    },
+    {
+      "context": "Predictability in Hedge Fund Returns (corrected)Full AccessNoël Amenc, Sina El Bied & Lionel MartelliniFinancial Analysts Journal, Volume 59, 2003 - Issue 5Research Article | Published online: 02 Jan 2019 | Views: 198 | Citations: 95AbstractSummaryFull Text",
+      "doi": "10.2469/faj.v59.n5.2562",
+      "title": "Predictability in Hedge Fund Returns (corrected)",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/abs/10.2469/faj.v59.n5.2562"
+    },
+    {
+      "context": "Hedge Fund Benchmarks: A Risk-Based ApproachFull AccessWilliam Fung & David A. HsiehFinancial Analysts Journal, Volume 60, 2004 - Issue 5Research Article | Published online: 04 Apr 2019 | Views: 1880 | Citations: 636AbstractSummaryFull Text",
+      "doi": "10.2469/faj.v60.n5.2657",
+      "title": "Hedge Fund Benchmarks: A Risk-Based Approach",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/abs/10.2469/faj.v60.n5.2657"
+    },
+    {
+      "context": "Identifying Hedge Fund Skill by Using Peer CohortsFull AccessDavid Forsberg, David R. Gallagher & Geoffrey J. WarrenFinancial Analysts Journal, Volume 77, 2021 - Issue 2Research Article | Published online: 02 Apr 2021 | Views: 1853 | Citations: 5AbstractFull Text",
+      "doi": "10.1080/0015198X.2021.1875716",
+      "title": "Identifying Hedge Fund Skill by Using Peer Cohorts",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/full/10.1080/0015198X.2021.1875716"
+    },
+    {
+      "context": "Hidden Survivorship in Hedge Fund ReturnsFull AccessRajesh K. Aggarwal & Philippe JorionFinancial Analysts Journal, Volume 66, 2010 - Issue 2Research Article | Published online: 31 Dec 2018 | Views: 156 | Citations: 50AbstractSummaryFull Text",
+      "doi": "10.2469/faj.v66.n2.1",
+      "title": "Hidden Survivorship in Hedge Fund Returns",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/abs/10.2469/faj.v66.n2.1"
+    },
+    {
+      "context": "Media Coverage and Hedge Fund ReturnsFull AccessGideon Ozik CFA & Ronnie SadkaFinancial Analysts Journal, Volume 69, 2013 - Issue 3Research Article | Published online: 28 Dec 2018 | Views: 148 | Citations: 7AbstractSummaryFull Text",
+      "doi": "10.2469/faj.v69.n3.1",
+      "title": "Media Coverage and Hedge Fund Returns",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/abs/10.2469/faj.v69.n3.1"
+    },
+    {
+      "context": "Hedge Fund Performance: 1990–1999Full AccessBing LiangFinancial Analysts Journal, Volume 57, 2001 - Issue 1Research Article | Published online: 02 Jan 2019 | Views: 501 | Citations: 102AbstractSummaryFull Text",
+      "doi": "10.2469/faj.v57.n1.2415",
+      "title": "Hedge Fund Performance: 1990–1999",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/abs/10.2469/faj.v57.n1.2415"
+    },
+    {
+      "context": "Hedge Fund Risk Fundamentals (a review)Full AccessMurad J. Antia CFA | Financial Analysts Journal, Volume 61, 2005 - Issue 1Book Review | Published online: 02 Jan 2019 | Views: 142AbstractFull Text",
+      "doi": "10.2469/faj.v61.n1.2688",
+      "title": "Hedge Fund Risk Fundamentals (a review)",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/full/10.2469/faj.v61.n1.2688"
+    },
+    {
+      "context": "Asset Allocation: Risk Models for Alternative InvestmentsFull AccessNiels Pedersen, Sébastien Page CFA & Fei He CFAFinancial Analysts Journal, Volume 70, 2014 - Issue 3Research Article | Published online: 28 Dec 2018 | Views: 1180 | Citations: 30AbstractSummaryFull Text",
+      "doi": "10.2469/faj.v70.n3.4",
+      "title": "Asset Allocation: Risk Models for Alternative Investments",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/abs/10.2469/faj.v70.n3.4"
+    },
+    {
+      "context": "Evolutionary Finance for Multi-Asset InvestorsOpen AccessMichael Schnetzer & Thorsten HensFinancial Analysts Journal, Volume 78, 2022 - Issue 3Research Article | Published online: 17 Jun 2022 | Views: 8958 | Citations: 2AbstractFull Text",
+      "doi": "10.1080/0015198X.2022.2071581",
+      "title": "Evolutionary Finance for Multi-Asset Investors",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/full/10.1080/0015198X.2022.2071581"
+    },
+    {
+      "context": "Maturity-Matched Bond Fund PerformanceFull AccessMarkus Natter, Martin Rohleder & Marco WilkensFinancial Analysts Journal, Volume 77, 2021 - Issue 2Research Article | Published online: 25 Feb 2021 | Views: 1672 | Citations: 5AbstractFull Text",
+      "doi": "10.1080/0015198X.2020.1865695",
+      "title": "Maturity-Matched Bond Fund Performance",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/full/10.1080/0015198X.2020.1865695"
+    },
+    {
+      "context": "Growth in Alternative InvestmentsFull AccessThomas J. Healey & Donald J. HardyFinancial Analysts Journal, Volume 53, 1997 - Issue 4Research Article | Published online: 02 Jan 2019 | Views: 198 | Citations: 6AbstractFull Text",
+      "doi": "10.2469/faj.v53.n4.2100",
+      "title": "Growth in Alternative Investments",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/abs/10.2469/faj.v53.n4.2100"
+    },
+    {
+      "context": "Battle for Alphas: Hedge Funds versus Long-Only PortfoliosFull AccessDuen-Li KaoFinancial Analysts Journal, Volume 58, 2002 - Issue 2Research Article | Published online: 02 Jan 2019 | Views: 152 | Citations: 36AbstractSummaryFull Text",
+      "doi": "10.2469/faj.v58.n2.2520",
+      "title": "Battle for Alphas: Hedge Funds versus Long-Only Portfolios",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/abs/10.2469/faj.v58.n2.2520"
+    },
+    {
+      "context": "Global Equity Fund Performance: An Attribution ApproachFull AccessDavid R. Gallagher, Graham Harman, Camille H. Schmidt & Geoffrey J. WarrenFinancial Analysts Journal, Volume 73, 2017 - Issue 1Research Article | Published online: 26 Dec 2018 | Views: 549 | Citations: 8AbstractFull Text",
+      "doi": "10.2469/faj.v73.n1.1",
+      "title": "Global Equity Fund Performance: An Attribution Approach",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/abs/10.2469/faj.v73.n1.1"
+    },
+    {
+      "context": "Portfolio Optimization with Tracking-Error ConstraintsFull AccessPhilippe JorionFinancial Analysts Journal, Volume 59, 2003 - Issue 5Research Article | Published online: 02 Jan 2019 | Views: 1201 | Citations: 199AbstractSummaryFull Text",
+      "doi": "10.2469/faj.v59.n5.2565",
+      "title": "Portfolio Optimization with Tracking-Error Constraints",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/abs/10.2469/faj.v59.n5.2565"
+    }
+  ],
+  "http": 200,
+  "text_excerpt": "Journals Close Journals Menu Browse all journals Browse all journals A-Z Open access journals Open Select (hybrid) journals Browse all books Explore Taylor & Francis eBooks Publish Find a journal Search calls for papers Journal Suggester Open access publishing Find guidance on Author Services Browse by subject Area Studies Arts Behavioral Sciences Bioscience Built Environment Communication Studies Computer Science Earth Sciences Economics, Finance, Business & Industry Education Engineering & Technology Environment & Agriculture Environment and Sustainability Food Science & Technology Geography Global Development Health and Social Care Humanities Information Science Language & Literature Law Mathematics & Statistics Medicine, Dentistry, Nursing & Allied Health Museum and Heritage Studies Physical Sciences Politics & International Relations Social Sciences Sports and Leisure Tourism, Hospitality and Events Urban Studies Search Close Search Menu Publish Why publish with us? Find a journal Search calls for papers Journal Suggester Step-by-step guide Open access publishing We're here to help Find guidance on Author Services Access provided by FernUniversitaet Login | Register Log in or Register Login Register Cart Add to Cart Search, Browse, or PublishClose Menu Search Close search Journals Browse by subject Social Sciences & Humanities Area Studies Arts Communication Studies Economics, Finance, Business & Industry Education Geography Humanities Language & Literature Law Museum an",
+  "title": "Search results | Taylor & Francis Online",
+  "total": "457",
+  "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/action/doSearch?AllField=%28%22alpha%22+OR+%22excess+return%22+OR+%22abnormal+return%22+OR+%22risk-adjusted+return%22+OR+%22performance+evaluation%22+OR+%22performance+attribution%22+OR+%22performance+persistence%22+OR+%22benchmark%22+OR+%22tracking+error%22+OR+%22information+ratio%22+OR+%22Sharpe+ratio%22%29+AND+%28%22hedge+fund%22+OR+%22bond+fund%22+OR+%22fixed+income%22+OR+%22equity+fund%22+OR+%22alternative+investments%22+OR+%22multi-asset%22+OR+%22ESG%22+OR+%22sustainable+investing%22+OR+%22quantitative+active%22+OR+%22smart+beta%22%29&SeriesKey=ufaj20&pageSize=20",
+  "returned": 20,
+  "checked_at": "2026-11-22T11:41:26+0100",
+  "search_id": "83f8715e0e5b13f7"
+}

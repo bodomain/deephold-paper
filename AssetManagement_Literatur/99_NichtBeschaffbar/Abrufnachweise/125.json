@@ -1,0 +1,21 @@
+{
+  "doi": "10.1057/s41260-025-00406-2",
+  "rank": 125,
+  "status": "Erfolg",
+  "path": "14_HedgeFunds_PrivateEquity_Alternative/2025_Wehking_Sector_based_portfolio_changes_of_private_e.pdf",
+  "route": "OA",
+  "version": "publishedVersion",
+  "attempts": [
+    {
+      "url": "https://link.springer.com/content/pdf/10.1057/s41260-025-00406-2.pdf",
+      "outcome": "PDF geprüft"
+    }
+  ],
+  "next_step": "",
+  "resolver": "https://doi.org/10.1057/s41260-025-00406-2",
+  "oa_index": "Geprüft",
+  "url": "https://link.springer.com/content/pdf/10.1057/s41260-025-00406-2.pdf",
+  "license": "cc-by",
+  "pages": 10,
+  "sha256": "e25821bcee753628a016c6014f5d83c4d41d4618882122200d78d3fdb789679a"
+}

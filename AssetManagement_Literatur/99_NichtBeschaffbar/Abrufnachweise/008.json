@@ -1,0 +1,24 @@
+{
+  "doi": "10.2469/faj.v72.n2.2",
+  "rank": 8,
+  "status": "Teilweise",
+  "path": "",
+  "route": "",
+  "version": "",
+  "attempts": [
+    {
+      "url": "https://doi.org/10.2139/ssrn.2597122",
+      "outcome": "HTTP 403"
+    },
+    {
+      "url": "https://www.aqr.com/-/media/AQR/Documents/Insights/Working-Papers/AQR-Deactivating-Active-Share.pdf",
+      "discovery_source": "AQR Capital Management",
+      "outcome": "PDF-Identität oder Vollständigkeit nicht bestätigt"
+    }
+  ],
+  "next_step": "Manuell über FernUni prüfen",
+  "resolver": "https://doi.org/10.2469/faj.v72.n2.2",
+  "oa_index": "Geprüft",
+  "reason": "Kein geprüfter frei abrufbarer Volltext. Lizenzierte Fassung manuell prüfen.",
+  "title_index_followup": "Abrufkandidaten: 0"
+}

@@ -1,0 +1,29 @@
+{
+  "doi": "10.1111/eufm.12531",
+  "rank": 127,
+  "status": "Teilweise",
+  "path": "",
+  "route": "",
+  "version": "",
+  "attempts": [
+    {
+      "url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/eufm.12531",
+      "outcome": "HTTP 403"
+    },
+    {
+      "url": "https://eprints.gla.ac.uk/340154/1/340154.pdf",
+      "discovery_source": "Repositorium University of Glasgow",
+      "outcome": "HTTPSConnectionPool(host='eprints.gla.ac.uk', port=443): Read timed out. (read timeout=5)"
+    },
+    {
+      "url": "https://eprints.gla.ac.uk/id/eprint/340154/1/340154.pdf",
+      "discovery_source": "Repositorium University of Glasgow",
+      "outcome": "HTTPSConnectionPool(host='eprints.gla.ac.uk', port=443): Read timed out. (read timeout=5)"
+    }
+  ],
+  "next_step": "Manuell über FernUni prüfen",
+  "resolver": "https://doi.org/10.1111/eufm.12531",
+  "oa_index": "Geprüft",
+  "reason": "Kein geprüfter frei abrufbarer Volltext. Lizenzierte Fassung manuell prüfen.",
+  "title_index_followup": "Abrufkandidaten: 1"
+}

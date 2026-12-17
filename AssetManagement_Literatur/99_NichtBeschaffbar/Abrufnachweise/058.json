@@ -1,0 +1,28 @@
+{
+  "doi": "10.1093/rof/rfu045",
+  "rank": 58,
+  "status": "Erfolg",
+  "path": "14_HedgeFunds_PrivateEquity_Alternative/2015_Marquez_Private_Equity_Fund_Returns_and_Performance.pdf",
+  "route": "OA",
+  "version": "Verlagsfassung (Advance Access) auf Autorenseite",
+  "attempts": [
+    {
+      "url": "https://doi.org/10.2139/ssrn.1364744",
+      "outcome": "HTTP 403"
+    },
+    {
+      "url": "https://web.ics.purdue.edu/~myavuz/marquez_nanda_yavuz_RoF_2015.pdf",
+      "discovery_source": "Autorenseite Purdue University",
+      "outcome": "PDF geprüft"
+    }
+  ],
+  "next_step": "",
+  "resolver": "https://doi.org/10.1093/rof/rfu045",
+  "oa_index": "Geprüft",
+  "reason": "",
+  "url": "https://web.ics.purdue.edu/~myavuz/marquez_nanda_yavuz_RoF_2015.pdf",
+  "pages": 41,
+  "sha256": "168e7ab376439d103e2ca9b432b9c5bbb5de7d9df9f717254e3e15467873804d",
+  "followup_pdf": true,
+  "title_index_followup": "Abrufkandidaten: 0"
+}

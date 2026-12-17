@@ -1,0 +1,20 @@
+{
+  "doi": "10.1111/j.1540-6261.2008.01375.x",
+  "rank": 88,
+  "status": "Teilweise",
+  "path": "",
+  "route": "",
+  "version": "",
+  "attempts": [
+    {
+      "url": "https://citeseerx.ist.psu.edu/document?doi=562fe700b763e74e53ed8dd3ec56aca61522e4d8&repid=rep1&type=pdf",
+      "discovery_source": "Repositorium CiteSeerX Penn State",
+      "outcome": "404 Client Error: NOT FOUND for url: https://web.archive.org/web/20251230112235/https://citeseerx.ist.psu.edu//document?doi=562fe700b763e74e53ed8dd3ec56aca61522e4d8&repid=rep1&type=pdf"
+    }
+  ],
+  "next_step": "Manuell über FernUni prüfen",
+  "resolver": "https://doi.org/10.1111/j.1540-6261.2008.01375.x",
+  "oa_index": "Geprüft",
+  "reason": "Kein geprüfter frei abrufbarer Volltext. Lizenzierte Fassung manuell prüfen.",
+  "title_index_followup": "Abrufkandidaten: 0"
+}

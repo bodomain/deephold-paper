@@ -1,0 +1,24 @@
+{
+  "doi": "10.1016/j.jfineco.2025.104221",
+  "rank": 25,
+  "status": "Teilweise",
+  "path": "",
+  "route": "",
+  "version": "",
+  "attempts": [
+    {
+      "url": "https://doi.org/10.2139/ssrn.3867988",
+      "outcome": "HTTP 403"
+    },
+    {
+      "url": "https://belkcollegeofbusiness.charlotte.edu/financeseminar/wp-content/uploads/sites/1305/2022/12/PaperDraft_Yang.pdf",
+      "discovery_source": "UNC Charlotte Finance Seminar",
+      "outcome": "HTTPSConnectionPool(host='belkcollegeofbusiness.charlotte.edu', port=443): Max retries exceeded with url: /financeseminar/wp-content/uploads/sites/1305/2022/12/PaperDraft_Yang.pdf (Caused by SSLError(SSLCertVerificationE"
+    }
+  ],
+  "next_step": "Manuell über FernUni prüfen",
+  "resolver": "https://doi.org/10.1016/j.jfineco.2025.104221",
+  "oa_index": "Geprüft",
+  "reason": "Kein geprüfter frei abrufbarer Volltext. Lizenzierte Fassung manuell prüfen.",
+  "title_index_followup": "Abrufkandidaten: 0"
+}

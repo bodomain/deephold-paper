@@ -1,0 +1,41 @@
+[
+  {
+    "institution_context": "        Universitaetsbibliothek Hagen",
+    "journal_id": 4221,
+    "journal_page": "https://onlinelibrary-wiley-com.ub-proxy.fernuni-hagen.de/journal/1468036x",
+    "pdf_http": 200,
+    "pdf_ok": true,
+    "pdf_url": "https://onlinelibrary-wiley-com.ub-proxy.fernuni-hagen.de/doi/pdfdirect/10.1111/eufm.70109",
+    "sample_journal": "European Financial Management",
+    "sample_title": "The Real Effects of Credit Ratings on Credit Default Swap Market: The Sovereign Ceiling Channel",
+    "sample_url": "https://onlinelibrary-wiley-com.ub-proxy.fernuni-hagen.de/doi/10.1111/eufm.70109",
+    "title": "European Financial Management - Wiley Online Library",
+    "checked_at": "2026-11-22T11:32:52+0100"
+  },
+  {
+    "institution_context": "        Universitaetsbibliothek Hagen",
+    "journal_id": 15866,
+    "journal_page": "https://onlinelibrary-wiley-com.ub-proxy.fernuni-hagen.de/journal/14756803",
+    "pdf_http": 200,
+    "pdf_ok": true,
+    "pdf_url": "https://onlinelibrary-wiley-com.ub-proxy.fernuni-hagen.de/doi/pdfdirect/10.1111/jfir.70080",
+    "sample_journal": "Journal of Financial Research",
+    "sample_title": "Military experience and ethical restraint: Evidence from CEO insider trading",
+    "sample_url": "https://onlinelibrary-wiley-com.ub-proxy.fernuni-hagen.de/doi/10.1111/jfir.70080",
+    "title": "Journal of Financial Research - Wiley Online Library",
+    "checked_at": "2026-11-22T11:33:02+0100"
+  },
+  {
+    "institution_context": "        Universitaetsbibliothek Hagen",
+    "journal_id": 24762,
+    "journal_page": "https://onlinelibrary-wiley-com.ub-proxy.fernuni-hagen.de/journal/15406288",
+    "pdf_http": 200,
+    "pdf_ok": true,
+    "pdf_url": "https://onlinelibrary-wiley-com.ub-proxy.fernuni-hagen.de/doi/pdfdirect/10.1111/fire.70091",
+    "sample_journal": "Financial Review",
+    "sample_title": "Biodiversity Risk and Corporate Credit Ratings",
+    "sample_url": "https://onlinelibrary-wiley-com.ub-proxy.fernuni-hagen.de/doi/10.1111/fire.70091",
+    "title": "Financial Review - Wiley Online Library",
+    "checked_at": "2026-11-22T11:33:12+0100"
+  }
+]

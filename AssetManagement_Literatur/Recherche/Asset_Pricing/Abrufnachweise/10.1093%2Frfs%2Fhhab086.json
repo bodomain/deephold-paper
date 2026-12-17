@@ -1,0 +1,19 @@
+{
+  "DOI": "10.1093/rfs/hhab086",
+  "Titel": "Asset Pricing with Fading Memory",
+  "Autoren": "Stefan Nagel | Zhengyang Xu",
+  "Jahr": "2021",
+  "Journal": "Review of Financial Studies",
+  "Assetklassen": "Aktien",
+  "DOI_Link": "https://doi.org/10.1093/rfs/hhab086",
+  "FernUni_EZB": "https://ezb.ur.de/detail.phtml?jour_id=3652&bibid=FUH",
+  "Status": "Erfolg",
+  "Dateiname_Pfad": "01_Theorie_SDF/2021_Nagel_Asset_Pricing_with_Fading_Memory.pdf",
+  "Datei_Quelle": "https://www.nber.org/system/files/working_papers/w26255/w26255.pdf",
+  "Fassung": "NBER Working Paper w26255",
+  "SHA256": "add8f36b1d5cdbc443b738ff5d23e49fa666060044263d473a4a58cec27aaaa8",
+  "Seiten_PDF": 74,
+  "Recherchequellen": "https://www.nber.org/research/data/nber-working-papers-and-chapters-metadata",
+  "Versuche": "PDF geprüft: https://www.nber.org/system/files/working_papers/w26255/w26255.pdf",
+  "Abrufnachweis": "Recherche/Asset_Pricing/Abrufnachweise/10.1093%2Frfs%2Fhhab086.json"
+}

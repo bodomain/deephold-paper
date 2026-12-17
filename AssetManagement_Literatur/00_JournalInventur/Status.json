@@ -1,0 +1,21 @@
+{
+  "journal_entries": 28,
+  "status": {
+    "Vollzugriff": 22,
+    "Teilzugriff": 5,
+    "kein Zugriff": 1
+  },
+  "subject_search_started": true,
+  "archive_migration_started": true,
+  "approval": "Vom Nutzer freigegeben: Okay, mach weiter mit Schritt 2.",
+  "approved_at": "2026-11-22T11:37:27+0100",
+  "subject_search_completed": true,
+  "search_report": "AssetManagement_Literatur/Recherche/Bericht_Schritt_2.md",
+  "selection_completed": true,
+  "selected_papers": 159,
+  "selection_report": "AssetManagement_Literatur/Auswahl/Bericht_Schritt_3.md",
+  "archive_migration_completed": true,
+  "public_acquisition_completed": true,
+  "archive_manual_remaining": 68,
+  "archive_report": "AssetManagement_Literatur/Archiv_Bericht.md"
+}

@@ -1,0 +1,34 @@
+{
+  "doi": "10.1093/rof/rfr007",
+  "rank": 14,
+  "status": "Erfolg",
+  "path": "09_Fonds_Skill_Timing_Alpha/2012_Elton_An_Examination_of_Mutual_Fund_Timing_Ability.pdf",
+  "route": "OA",
+  "version": "Verlagsfassung (Advance Access) auf Autorenseite",
+  "attempts": [
+    {
+      "url": "https://doi.org/10.1093/rof/rfr007",
+      "outcome": "Öffentlicher Hinweis ohne bestätigte offene Verlagslizenz"
+    },
+    {
+      "url": "https://doi.org/10.2139/ssrn.1343246",
+      "outcome": "HTTP 403"
+    },
+    {
+      "url": "https://doi.org/10.2139/ssrn.1435529",
+      "outcome": "HTTP 403"
+    },
+    {
+      "url": "https://pages.stern.nyu.edu/eelton/MutualFundTimingAbility.pdf",
+      "discovery_source": "NYU Stern",
+      "outcome": "PDF geprüft"
+    }
+  ],
+  "next_step": "",
+  "resolver": "https://doi.org/10.1093/rof/rfr007",
+  "oa_index": "Geprüft",
+  "reason": "",
+  "url": "https://pages.stern.nyu.edu/eelton/MutualFundTimingAbility.pdf",
+  "pages": 27,
+  "sha256": "bc19b97aa17cb495ba4599c664cc7f2f786c3a3a556d71424e1c411a880a0b08"
+}

@@ -1,0 +1,26 @@
+{
+  "doi": "10.2469/faj.v69.n4.7",
+  "rank": 13,
+  "status": "Erfolg",
+  "path": "09_Fonds_Skill_Timing_Alpha/2013_Petajisto_Active_Share_and_Mutual_Fund_Performance.pdf",
+  "route": "OA",
+  "version": "Verlagsfassung auf Autorenseite",
+  "attempts": [
+    {
+      "url": "https://doi.org/10.2139/ssrn.1685942",
+      "outcome": "HTTP 403"
+    },
+    {
+      "url": "https://www.petajisto.net/papers/petajisto%202013%20faj%20-%20active%20share.pdf",
+      "discovery_source": "Öffentliche Autorenseite bzw. Universitätsseminar",
+      "outcome": "PDF geprüft"
+    }
+  ],
+  "next_step": "",
+  "resolver": "https://doi.org/10.2469/faj.v69.n4.7",
+  "oa_index": "Geprüft",
+  "reason": "",
+  "url": "https://www.petajisto.net/papers/petajisto%202013%20faj%20-%20active%20share.pdf",
+  "pages": 21,
+  "sha256": "4bd3c9956daf785480d14b63fd15457fd4df38f3706556b89a7b8936c9671864"
+}

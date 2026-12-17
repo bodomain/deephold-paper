@@ -1,0 +1,27 @@
+{
+  "doi": "10.1093/rof/rfaa023",
+  "rank": 43,
+  "status": "Teilweise",
+  "path": "",
+  "route": "",
+  "version": "",
+  "attempts": [
+    {
+      "url": "https://orbilu.uni.lu/bitstream/10993/52419/1/FundFeeProject_20200803.pdf",
+      "outcome": "HTTPSConnectionPool(host='orbilu.uni.lu', port=443): Max retries exceeded with url: /bitstream/10993/52419/1/FundFeeProject_20200803.pdf (Caused by SSLError(SSL"
+    },
+    {
+      "url": "https://orbilu.uni.lu/handle/10993/52419",
+      "outcome": "HTTPSConnectionPool(host='orbilu.uni.lu', port=443): Max retries exceeded with url: /handle/10993/52419 (Caused by SSLError(SSLCertVerificationError(1, '[SSL: C"
+    },
+    {
+      "url": "https://doi.org/10.2139/ssrn.1456079",
+      "outcome": "HTTP 403"
+    }
+  ],
+  "next_step": "Manuell über FernUni prüfen",
+  "resolver": "https://doi.org/10.1093/rof/rfaa023",
+  "oa_index": "Geprüft",
+  "reason": "Kein geprüfter frei abrufbarer Volltext. Lizenzierte Fassung manuell prüfen.",
+  "title_index_followup": "Abrufkandidaten: 1"
+}

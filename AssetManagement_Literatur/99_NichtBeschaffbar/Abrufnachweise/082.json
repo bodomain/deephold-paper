@@ -1,0 +1,28 @@
+{
+  "doi": "10.1111/j.1540-6261.2009.01455.x",
+  "rank": 82,
+  "status": "Erfolg",
+  "path": "14_HedgeFunds_PrivateEquity_Alternative/2009_BOLLEN_Hedge_Fund_Risk_Dynamics_Implications_for_Pe.pdf",
+  "route": "OA",
+  "version": "Verlagsfassung auf Autorenseite",
+  "attempts": [
+    {
+      "url": "https://doi.org/10.2139/ssrn.937972",
+      "outcome": "HTTP 403"
+    },
+    {
+      "url": "https://www.whaley.info/_files/ugd/1362e1_e8eb2bb51e1d4858bc7b164472fc393f.pdf",
+      "discovery_source": "Autorenseite Robert E. Whaley",
+      "outcome": "PDF geprüft"
+    }
+  ],
+  "next_step": "",
+  "resolver": "https://doi.org/10.1111/j.1540-6261.2009.01455.x",
+  "oa_index": "Geprüft",
+  "reason": "",
+  "url": "https://www.whaley.info/_files/ugd/1362e1_e8eb2bb51e1d4858bc7b164472fc393f.pdf",
+  "pages": 51,
+  "sha256": "a6cb9dbe8742d0fb12378aabfe199a0bc0e65bbbda88655ddadc9c909afb1186",
+  "followup_pdf": true,
+  "title_index_followup": "Abrufkandidaten: 0"
+}

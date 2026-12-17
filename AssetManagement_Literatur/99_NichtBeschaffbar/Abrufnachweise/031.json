@@ -1,0 +1,25 @@
+{
+  "doi": "10.1080/0015198x.2024.2350952",
+  "rank": 31,
+  "status": "Erfolg",
+  "path": "16_ML_AI_Portfolio/2024_Cabrol_Predicting_Corporate_Bond_Illiquidity_via_Ma.pdf",
+  "route": "Repositorium",
+  "version": "acceptedVersion",
+  "attempts": [
+    {
+      "url": "https://www.tandfonline.com/doi/pdf/10.1080/0015198X.2024.2350952?needAccess=true",
+      "outcome": "HTTP 403"
+    },
+    {
+      "url": "https://madoc.bib.uni-mannheim.de/67438/1/Predicting%20Corporate%20Bond%20Illiquidity%20via%20Machine%20Learning-1.pdf",
+      "outcome": "PDF geprüft"
+    }
+  ],
+  "next_step": "",
+  "resolver": "https://doi.org/10.1080/0015198x.2024.2350952",
+  "oa_index": "Geprüft",
+  "url": "https://madoc.bib.uni-mannheim.de/67438/1/Predicting%20Corporate%20Bond%20Illiquidity%20via%20Machine%20Learning-1.pdf",
+  "license": "cc-by",
+  "pages": 26,
+  "sha256": "f66fd60756b424072438e3a2a3a2026ff4017db75a2d9bb37f96f6071819de3f"
+}

@@ -1,0 +1,138 @@
+{
+  "journal": "Quantitative Finance",
+  "provider": "taylor",
+  "clusters": "C AND E",
+  "query": "(\"mutual fund\" OR \"active management\" OR \"active investing\" OR \"fund performance\" OR \"fund flows\" OR \"flow-performance\" OR \"redemption risk\" OR \"investor behavior\" OR \"institutional investors\" OR \"fund governance\" OR \"managerial incentives\") AND (\"behavioral finance\" OR \"overconfidence\" OR \"sentiment\" OR \"herding\" OR \"reaching for yield\" OR \"machine learning\" OR \"artificial intelligence\" OR \"big data\" OR \"text analysis\" OR \"portfolio optimization\")",
+  "window": "All years searched; selection focus 2000-2026",
+  "page_limit": 20,
+  "articles": [
+    {
+      "context": "Investor behaviour and contagionFull Access Todd Feldman Quantitative Finance, Volume 14, 2014 - Issue 4Research Article | Published online: 24 Feb 2014 | Views: 552 | Citations: 4AbstractFull Text",
+      "doi": "10.1080/14697688.2013.860233",
+      "title": "Investor behaviour and contagion",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/full/10.1080/14697688.2013.860233"
+    },
+    {
+      "context": "Framing and the disposition effect: evidence from mutual fund investor redemption behaviourFull Access Greg Niehaus & David Shrider Quantitative Finance, Volume 14, 2014 - Issue 4Research Article | Published online: 10 Sep 2013 | Views: 927 | Citations: 12AbstractFull Text",
+      "doi": "10.1080/14697688.2013.819114",
+      "title": "Framing and the disposition effect: evidence from mutual fund investor redemption behaviour",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/full/10.1080/14697688.2013.819114"
+    },
+    {
+      "context": "Bayesian analysis of multi-group nonlinear structural equation models with application to behavioral financeFull Access Bin Lu , Xin-Yuan Song & Xin-Dan Li Quantitative Finance, Volume 12, 2012 - Issue 3Research Article | Published online: 17 Feb 2010 | Views: 685 | Citations: 10AbstractFull Text",
+      "doi": "10.1080/14697680903369500",
+      "title": "Bayesian analysis of multi-group nonlinear structural equation models with application to behavioral finance",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/full/10.1080/14697680903369500"
+    },
+    {
+      "context": "Special Issue of Quantitative Finance on ‘Behavioral Finance’Full Access Hersh Shefrin Quantitative Finance, Volume 14, 2014 - Issue 4Published online: 20 Mar 2014 | Views: 859Full Text",
+      "doi": "10.1080/14697688.2014.896570",
+      "title": "Special Issue of Quantitative Finance on ‘Behavioral Finance’",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/full/10.1080/14697688.2014.896570"
+    },
+    {
+      "context": "Volatility connectedness of commodity futures and its application in portfolio optimizationFull AccessChengkai Zhuang & Ruolan OuyangQuantitative Finance, Volume 25, 2025 - Issue 11Research Article | Published online: 28 May 2025 | Views: 529 | Citations: 2AbstractFull Text",
+      "doi": "10.1080/14697688.2025.2503284",
+      "title": "Volatility connectedness of commodity futures and its application in portfolio optimization",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/full/10.1080/14697688.2025.2503284"
+    },
+    {
+      "context": "Mind the cap!—constrained portfolio optimisation in Heston's stochastic volatility modelFull AccessM. Escobar-Anel, M. Kschonnek & R. ZagstQuantitative Finance, Volume 23, 2023 - Issue 12Research Article | Published online: 06 Nov 2023 | Views: 250 | Citations: 1AbstractFull Text",
+      "doi": "10.1080/14697688.2023.2271223",
+      "title": "Mind the cap!—constrained portfolio optimisation in Heston's stochastic volatility model",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/full/10.1080/14697688.2023.2271223"
+    },
+    {
+      "context": "Behavioral Finance: What Everyone Needs to Know: by H. Kent Baker, Greg Filbeck, and John R. Nofsinger, Oxford University Press (2019). Paperback. ISBN 9780190868734Full AccessQuantitative Finance, Volume 20, 2020 - Issue 9Book Review | Published online: 15 Sep 2020 | Views: 2217 | Citations: 2Full Text",
+      "doi": "10.1080/14697688.2020.1809697",
+      "title": "Behavioral Finance: What Everyone Needs to Know: by H. Kent Baker, Greg Filbeck, and John R. Nofsinger, Oxford University Press (2019). Paperback. ISBN 9780190868734",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/full/10.1080/14697688.2020.1809697"
+    },
+    {
+      "context": "Dynamic portfolio optimization across hidden market regimesFull AccessPeter Nystrup, Henrik Madsen & Erik LindströmQuantitative Finance, Volume 18, 2018 - Issue 1Research Article | Published online: 21 Jul 2017 | Views: 1995 | Citations: 59AbstractFull Text",
+      "doi": "10.1080/14697688.2017.1342857",
+      "title": "Dynamic portfolio optimization across hidden market regimes",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/full/10.1080/14697688.2017.1342857"
+    },
+    {
+      "context": "Predicting VIX with adaptive machine learningOpen AccessYunfei Bai & Charlie X. CaiQuantitative Finance, Volume 24, 2024 - Issue 12Research Article | Published online: 02 Jan 2025 | Views: 7564 | Citations: 6AbstractFull Text",
+      "doi": "10.1080/14697688.2024.2439458",
+      "title": "Predicting VIX with adaptive machine learning",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/full/10.1080/14697688.2024.2439458"
+    },
+    {
+      "context": "Comparative issues between linear and non-linear risk measures for non-convex portfolio optimization: evidence from the S&P 500Full Access Panos Xidonas & George Mavrotas Quantitative Finance, Volume 14, 2014 - Issue 7Research Article | Published online: 25 Feb 2014 | Views: 339 | Citations: 7AbstractFull Text",
+      "doi": "10.1080/14697688.2013.868027",
+      "title": "Comparative issues between linear and non-linear risk measures for non-convex portfolio optimization: evidence from the S&P 500",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/full/10.1080/14697688.2013.868027"
+    },
+    {
+      "context": "Dynamics and performance of decentralized portfolios with size-induced fund flowsFull AccessHuamao Wang, Jun Yang & Yumei YaoQuantitative Finance, Volume 19, 2019 - Issue 6Research Article | Published online: 16 Jan 2019 | Views: 291 | Citations: 4AbstractFull Text",
+      "doi": "10.1080/14697688.2018.1550262",
+      "title": "Dynamics and performance of decentralized portfolios with size-induced fund flows",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/full/10.1080/14697688.2018.1550262"
+    },
+    {
+      "context": "Behavioral Finance and Your Portfolio: A Navigation Guide for Building Wealth: by M. M. Pompian, New Jersey, John Wiley & Sons, Inc. (2021). Paperback. ISBN 9781119801610Full AccessErnawati, Nugraha & Maya SariQuantitative Finance, Volume 22, 2022 - Issue 7Book Review | Published online: 13 Jun 2022 | Views: 2598 | Citations: 1Full Text",
+      "doi": "10.1080/14697688.2022.2077231",
+      "title": "Behavioral Finance and Your Portfolio: A Navigation Guide for Building Wealth: by M. M. Pompian, New Jersey, John Wiley & Sons, Inc. (2021). Paperback. ISBN 9781119801610",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/full/10.1080/14697688.2022.2077231"
+    },
+    {
+      "context": "DC pension fund benchmarking with fixed-mix portfolio optimizationFull Access M. A. H. Dempster , E. A. Germano , M. Medova , M. I. Rietbergen , F. Sandrini , M. Scrowston & N. Zhang Quantitative Finance, Volume 7, 2007 - Issue 4Research Article | Published online: 22 Aug 2007 | Views: 208 | Citations: 3Full Text",
+      "doi": "10.1080/14697680701511196",
+      "title": "DC pension fund benchmarking with fixed-mix portfolio optimization",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/full/10.1080/14697680701511196"
+    },
+    {
+      "context": "The momentum effect: omitted risk factors or investor behaviour? Evidence from the Spanish stock marketFull Access Luis Muga & Rafael Santamaría Quantitative Finance, Volume 7, 2007 - Issue 6Research Article | Published online: 28 Nov 2007 | Views: 415 | Citations: 10AbstractFull Text",
+      "doi": "10.1080/14697680601077975",
+      "title": "The momentum effect: omitted risk factors or investor behaviour? Evidence from the Spanish stock market",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/full/10.1080/14697680601077975"
+    },
+    {
+      "context": "Risk parity portfolio optimization under a Markov regime-switching frameworkFull AccessGiorgio Costa & Roy H. KwonQuantitative Finance, Volume 19, 2019 - Issue 3Research Article | Published online: 01 Aug 2018 | Views: 1932 | Citations: 45AbstractFull Text",
+      "doi": "10.1080/14697688.2018.1486036",
+      "title": "Risk parity portfolio optimization under a Markov regime-switching framework",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/full/10.1080/14697688.2018.1486036"
+    },
+    {
+      "context": "Neural network approach to portfolio optimization with leverage constraints: a case study on high inflation investmentFull AccessChendi Ni, Yuying Li & Peter ForsythQuantitative Finance, Volume 24, 2024 - Issue 6Research Article | Published online: 11 Jun 2024 | Views: 398 | Citations: 3AbstractFull Text",
+      "doi": "10.1080/14697688.2024.2357733",
+      "title": "Neural network approach to portfolio optimization with leverage constraints: a case study on high inflation investment",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/full/10.1080/14697688.2024.2357733"
+    },
+    {
+      "context": "Exploring the relationship between investor sentiment and price volatilityFull Access Ann Shawing Yang & Ming-Lung Wu Quantitative Finance, Volume 11, 2011 - Issue 6Research Article | Published online: 14 Dec 2010 | Views: 1443 | Citations: 19AbstractFull Text",
+      "doi": "10.1080/14697688.2010.507214",
+      "title": "Exploring the relationship between investor sentiment and price volatility",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/full/10.1080/14697688.2010.507214"
+    },
+    {
+      "context": "Is trading behavior stable across contexts? Evidence from style and multi-style investorsFull Access Douglas W. Blackburn , William N. Goetzmann & Andrey D. Ukhov Quantitative Finance, Volume 14, 2014 - Issue 4Research Article | Published online: 24 Jul 2013 | Views: 512 | Citations: 10AbstractFull Text",
+      "doi": "10.1080/14697688.2013.797595",
+      "title": "Is trading behavior stable across contexts? Evidence from style and multi-style investors",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/full/10.1080/14697688.2013.797595"
+    },
+    {
+      "context": "Evidence of herding and positive feedback trading for mutual funds in emerging Asian countriesFull Access Meng-Fen Hsieh , Tzu-Yi Yang , Yu-Tai Yang & Jen-Sin Lee Quantitative Finance, Volume 11, 2011 - Issue 3Research Article | Published online: 13 Feb 2011 | Views: 997 | Citations: 41AbstractFull Text",
+      "doi": "10.1080/14697688.2010.506882",
+      "title": "Evidence of herding and positive feedback trading for mutual funds in emerging Asian countries",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/full/10.1080/14697688.2010.506882"
+    },
+    {
+      "context": "Perverse timing or biased coefficients?Full AccessMercedes Alda, María Vargas & Luis FerruzQuantitative Finance, Volume 15, 2015 - Issue 1Research Article | Published online: 18 Mar 2013 | Views: 176 | Citations: 1AbstractFull Text",
+      "doi": "10.1080/14697688.2012.745647",
+      "title": "Perverse timing or biased coefficients?",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/full/10.1080/14697688.2012.745647"
+    }
+  ],
+  "http": 200,
+  "text_excerpt": "Journals Close Journals Menu Browse all journals Browse all journals A-Z Open access journals Open Select (hybrid) journals Browse all books Explore Taylor & Francis eBooks Publish Find a journal Search calls for papers Journal Suggester Open access publishing Find guidance on Author Services Browse by subject Area Studies Arts Behavioral Sciences Bioscience Built Environment Communication Studies Computer Science Earth Sciences Economics, Finance, Business & Industry Education Engineering & Technology Environment & Agriculture Environment and Sustainability Food Science & Technology Geography Global Development Health and Social Care Humanities Information Science Language & Literature Law Mathematics & Statistics Medicine, Dentistry, Nursing & Allied Health Museum and Heritage Studies Physical Sciences Politics & International Relations Social Sciences Sports and Leisure Tourism, Hospitality and Events Urban Studies Search Close Search Menu Publish Why publish with us? Find a journal Search calls for papers Journal Suggester Step-by-step guide Open access publishing We're here to help Find guidance on Author Services Access provided by FernUniversitaet Login | Register Log in or Register Login Register Cart Add to Cart Search, Browse, or PublishClose Menu Search Close search Journals Browse by subject Social Sciences & Humanities Area Studies Arts Communication Studies Economics, Finance, Business & Industry Education Geography Humanities Language & Literature Law Museum an",
+  "title": "Search results | Taylor & Francis Online",
+  "total": "151",
+  "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/action/doSearch?AllField=%28%22mutual+fund%22+OR+%22active+management%22+OR+%22active+investing%22+OR+%22fund+performance%22+OR+%22fund+flows%22+OR+%22flow-performance%22+OR+%22redemption+risk%22+OR+%22investor+behavior%22+OR+%22institutional+investors%22+OR+%22fund+governance%22+OR+%22managerial+incentives%22%29+AND+%28%22behavioral+finance%22+OR+%22overconfidence%22+OR+%22sentiment%22+OR+%22herding%22+OR+%22reaching+for+yield%22+OR+%22machine+learning%22+OR+%22artificial+intelligence%22+OR+%22big+data%22+OR+%22text+analysis%22+OR+%22portfolio+optimization%22%29&SeriesKey=rquf20&pageSize=20",
+  "returned": 20,
+  "checked_at": "2026-11-22T11:42:05+0100",
+  "search_id": "167ec8d8d471f1d4"
+}

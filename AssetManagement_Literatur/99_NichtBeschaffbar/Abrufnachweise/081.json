@@ -1,0 +1,28 @@
+{
+  "doi": "10.1093/rfs/hhp057",
+  "rank": 81,
+  "status": "Erfolg",
+  "path": "09_Fonds_Skill_Timing_Alpha/2009_Cremers_How_Active_Is_Your_Fund_Manager_A_New_Measu.pdf",
+  "route": "Repositorium",
+  "version": "Eingereichtes Manuskript",
+  "attempts": [
+    {
+      "url": "https://doi.org/10.2139/ssrn.891719",
+      "outcome": "HTTP 403"
+    },
+    {
+      "url": "https://repec.som.yale.edu/icfpub/publications/2370.pdf",
+      "discovery_source": "Repositorium RePEc: Research Papers in Economics | https://openalex.org/W3123952124",
+      "outcome": "PDF geprüft"
+    }
+  ],
+  "next_step": "",
+  "resolver": "https://doi.org/10.1093/rfs/hhp057",
+  "oa_index": "Geprüft",
+  "reason": "",
+  "url": "https://repec.som.yale.edu/icfpub/publications/2370.pdf",
+  "pages": 47,
+  "sha256": "09981ccb1ce6c6d6b3fd8cc6235d6a71686ab14f4e902f4dce40eea80a0fd325",
+  "followup_pdf": true,
+  "title_index_followup": "Abrufkandidaten: 1"
+}

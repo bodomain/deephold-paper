@@ -1,0 +1,19 @@
+{
+  "DOI": "10.1016/j.jfineco.2012.04.005",
+  "Titel": "What does futures market interest tell us about the macroeconomy and asset prices?",
+  "Autoren": "Harrison Hong | Motohiro Yogo",
+  "Jahr": "2012",
+  "Journal": "Journal of Financial Economics",
+  "Assetklassen": "Derivate",
+  "DOI_Link": "https://doi.org/10.1016/j.jfineco.2012.04.005",
+  "FernUni_EZB": "https://ezb.ur.de/detail.phtml?jour_id=2112&bibid=FUH",
+  "Status": "Einzelabruf offen",
+  "Dateiname_Pfad": "",
+  "Datei_Quelle": "",
+  "Fassung": "",
+  "SHA256": "",
+  "Seiten_PDF": "",
+  "Recherchequellen": "https://www.nber.org/research/data/nber-working-papers-and-chapters-metadata",
+  "Versuche": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer')): https://www.nber.org/system/files/working_papers/w16712/w16712.pdf",
+  "Abrufnachweis": "Recherche/Asset_Pricing/Abrufnachweise/10.1016%2Fj.jfineco.2012.04.005.json"
+}

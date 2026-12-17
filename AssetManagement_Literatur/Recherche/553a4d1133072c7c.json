@@ -1,0 +1,99 @@
+{
+  "journal": "Review of Financial Studies",
+  "provider": "Oxford Academic",
+  "clusters": "A AND C",
+  "query": "alpha AND \"mutual fund\"",
+  "window": "Alle Jahrgänge; Fokus ab 2000",
+  "page_limit": 20,
+  "url": "https://academic-oup-com.ub-proxy.fernuni-hagen.de/rfs/search-results?q=alpha+AND+%22mutual+fund%22",
+  "http": 200,
+  "total": "500",
+  "articles": [
+    {
+      "title": "Mutual Fund Competition, Managerial Skill, and Alpha Persistence",
+      "url": "https://academic-oup-com.ub-proxy.fernuni-hagen.de/rfs/article/31/5/1896/4596567?searchresult=1",
+      "doi": "10.1093/rfs/hhx127"
+    },
+    {
+      "title": "Estimating the Dynamics of Mutual Fund Alphas and Betas",
+      "url": "https://academic-oup-com.ub-proxy.fernuni-hagen.de/rfs/article/21/1/233/1575478?searchresult=1"
+    },
+    {
+      "title": "Which Factors Matter to Investors? Evidence from Mutual Fund Flows",
+      "url": "https://academic-oup-com.ub-proxy.fernuni-hagen.de/rfs/article/29/10/2600/2223415?searchresult=1"
+    },
+    {
+      "title": "Out-of-Sample Performance of Mutual Fund Predictors",
+      "url": "https://academic-oup-com.ub-proxy.fernuni-hagen.de/rfs/article/34/1/149/5781971?searchresult=1"
+    },
+    {
+      "title": "What Do Mutual Fund Investors Really Care About?",
+      "url": "https://academic-oup-com.ub-proxy.fernuni-hagen.de/rfs/article/35/4/1723/6321465?searchresult=1"
+    },
+    {
+      "title": "Forecasting Stock Returns Through an Efficient Aggregation of Mutual Fund Holdings",
+      "url": "https://academic-oup-com.ub-proxy.fernuni-hagen.de/rfs/article/25/12/3490/1595607?searchresult=1"
+    },
+    {
+      "title": "Incentives and Mutual Fund Performance: Higher Performance or Just Higher Risk Taking?",
+      "url": "https://academic-oup-com.ub-proxy.fernuni-hagen.de/rfs/article/22/5/1777/1593411?searchresult=1"
+    },
+    {
+      "title": "Mutual Fund Trading Style and Bond Market Fragility",
+      "url": "https://academic-oup-com.ub-proxy.fernuni-hagen.de/rfs/article/34/6/2993/5934517?searchresult=1",
+      "doi": "10.1093/rfs"
+    },
+    {
+      "title": "Risk Shifting and Mutual Fund Performance",
+      "url": "https://academic-oup-com.ub-proxy.fernuni-hagen.de/rfs/article/24/8/2575/1570676?searchresult=1",
+      "doi": "10.1093/rfs"
+    },
+    {
+      "title": "Redemption in Kind and Mutual Fund Liquidity Management",
+      "url": "https://academic-oup-com.ub-proxy.fernuni-hagen.de/rfs/article/36/6/2274/6767835?searchresult=1",
+      "doi": "10.1093/rfs"
+    },
+    {
+      "title": "Are Mutual Fund Managers Paid for Investment Skill?",
+      "url": "https://academic-oup-com.ub-proxy.fernuni-hagen.de/rfs/article/31/2/715/4110801?searchresult=1",
+      "doi": "10.1093/rfs"
+    },
+    {
+      "title": "Assessing the Costs and Benefits of Brokers in the Mutual Fund Industry",
+      "url": "https://academic-oup-com.ub-proxy.fernuni-hagen.de/rfs/article/22/10/4129/1590351?searchresult=1",
+      "doi": "10.1093/rfs"
+    },
+    {
+      "title": "Mutual Fund Survivorship",
+      "url": "https://academic-oup-com.ub-proxy.fernuni-hagen.de/rfs/article/15/5/1439/1602570?searchresult=1",
+      "doi": "10.1093/rfs"
+    },
+    {
+      "title": "How Global Is Your Mutual Fund? International Diversification from Multinationals",
+      "url": "https://academic-oup-com.ub-proxy.fernuni-hagen.de/rfs/article/35/7/3337/6380150?searchresult=1",
+      "doi": "10.1093/rfs"
+    },
+    {
+      "title": "Institutional Investors and Mutual Fund Governance: Evidence from Retail–Institutional Fund Twins",
+      "url": "https://academic-oup-com.ub-proxy.fernuni-hagen.de/rfs/article/25/12/3530/1594858?searchresult=1",
+      "doi": "10.1093/rfs"
+    },
+    {
+      "title": "Moving the Goalposts? Mutual Fund Benchmark Changes and Relative Performance Manipulation",
+      "url": "https://academic-oup-com.ub-proxy.fernuni-hagen.de/rfs/article/38/4/1067/7818354?searchresult=1",
+      "doi": "10.1093/rfs"
+    },
+    {
+      "title": "Bond Price Fragility and the Structure of the Mutual Fund Industry",
+      "url": "https://academic-oup-com.ub-proxy.fernuni-hagen.de/rfs/article/37/7/2063/7633431?searchresult=1",
+      "doi": "10.1093/rfs"
+    }
+  ],
+  "returned": 17,
+  "evidence": [
+    "short_oup.json",
+    "schema_oup.json"
+  ],
+  "checked_at": "2026-11-22T16:55:19+0100",
+  "search_id": "553a4d1133072c7c"
+}

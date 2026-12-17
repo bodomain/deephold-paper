@@ -1,0 +1,23 @@
+{
+  "doi": "10.1111/jofi.12723",
+  "rank": 48,
+  "status": "Teilweise",
+  "path": "",
+  "route": "",
+  "version": "",
+  "attempts": [
+    {
+      "url": "https://doi.org/10.2139/ssrn.2882983",
+      "outcome": "HTTP 403"
+    },
+    {
+      "url": "https://ink.library.smu.edu.sg/cgi/viewcontent.cgi?article=6964&context=lkcsb_research",
+      "outcome": "HTTP 403"
+    }
+  ],
+  "next_step": "Manuell über FernUni prüfen",
+  "resolver": "https://doi.org/10.1111/jofi.12723",
+  "oa_index": "Geprüft",
+  "reason": "Kein geprüfter frei abrufbarer Volltext. Lizenzierte Fassung manuell prüfen.",
+  "title_index_followup": "Abrufkandidaten: 0"
+}

@@ -1,0 +1,34 @@
+{
+  "doi": "10.1057/s41260-017-0053-8",
+  "rank": 141,
+  "status": "Erfolg",
+  "path": "14_HedgeFunds_PrivateEquity_Alternative/2017_Molyboga_Assessing_hedge_fund_performance_with_inst.pdf",
+  "route": "OA",
+  "version": "Working Paper mit abweichendem Titel",
+  "attempts": [
+    {
+      "url": "https://doi.org/10.2139/ssrn.2416655",
+      "outcome": "HTTP 403"
+    },
+    {
+      "url": "https://www.cmegroup.com/content/dam/cmegroup/education/files/assessing-hf-performance-with-institutional-constraints.pdf",
+      "discovery_source": "CME Group",
+      "outcome": "PDF-Identität oder Vollständigkeit nicht bestätigt"
+    },
+    {
+      "url": "https://www.cmegroup.com/content/dam/cmegroup/education/files/assessing-hf-performance-with-institutional-constraints.pdf",
+      "discovery_source": "CME Group",
+      "outcome": "Working Paper anhand von Autoren, Thema und abweichendem Arbeitstitel identifiziert",
+      "working_title": "Assessing Hedge Fund Performance with Institutional Constraints"
+    }
+  ],
+  "next_step": "",
+  "resolver": "https://doi.org/10.1057/s41260-017-0053-8",
+  "oa_index": "Geprüft",
+  "reason": "",
+  "url": "https://www.cmegroup.com/content/dam/cmegroup/education/files/assessing-hf-performance-with-institutional-constraints.pdf",
+  "pages": 23,
+  "sha256": "7d6a4cdb5ac1598577bf46474acf2f458a246219dc8a076249e7e514c0c37ef1",
+  "followup_pdf": true,
+  "title_index_followup": "Abrufkandidaten: 0"
+}

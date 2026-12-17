@@ -1,0 +1,18 @@
+{
+  "journal": "Schmalenbach Journal of Business Research",
+  "provider": "Crossref (Verlagsmetadaten)",
+  "clusters": "A AND C",
+  "query": "(\"alpha\" OR \"excess return\" OR \"abnormal return\" OR \"risk-adjusted return\" OR \"performance evaluation\" OR \"performance attribution\" OR \"performance persistence\" OR \"benchmark\" OR \"tracking error\" OR \"information ratio\" OR \"Sharpe ratio\") AND (\"mutual fund\" OR \"active management\" OR \"active investing\" OR \"fund performance\" OR \"fund flows\" OR \"flow-performance\" OR \"redemption risk\" OR \"investor behavior\" OR \"institutional investors\" OR \"fund governance\" OR \"managerial incentives\") [Crossref: Relevanzabfrage und lokaler Boolescher Filter]",
+  "submitted_query": "alpha excess return abnormal return risk-adjusted return performance evaluation performance attribution performance persistence benchmark tracking error information ratio Sharpe ratio mutual fund active management active investing fund performance fund flows flow-performance redemption risk investor behavior institutional investors fund governance managerial incentives",
+  "exact_filter": "(\"alpha\" OR \"excess return\" OR \"abnormal return\" OR \"risk-adjusted return\" OR \"performance evaluation\" OR \"performance attribution\" OR \"performance persistence\" OR \"benchmark\" OR \"tracking error\" OR \"information ratio\" OR \"Sharpe ratio\") AND (\"mutual fund\" OR \"active management\" OR \"active investing\" OR \"fund performance\" OR \"fund flows\" OR \"flow-performance\" OR \"redemption risk\" OR \"investor behavior\" OR \"institutional investors\" OR \"fund governance\" OR \"managerial incentives\")",
+  "page_limit": 35,
+  "window": "2000–2026",
+  "articles": [],
+  "url": "https://api.crossref.org/journals/2366-6153/works?filter=from-pub-date%3A2000-01-01%2Cuntil-pub-date%3A2026-11-22%2Ctype%3Ajournal-article&rows=35&select=DOI%2Ctitle%2Cauthor%2Cpublished%2Ccontainer-title%2Cabstract%2CURL%2CISSN%2Ctype&query.bibliographic=alpha+excess+return+abnormal+return+risk-adjusted+return+performance+evaluation+performance+attribution+performance+persistence+benchmark+tracking+error+information+ratio+Sharpe+ratio+mutual+fund+active+management+active+investing+fund+performance+fund+flows+flow-performance+redemption+risk+investor+behavior+institutional+investors+fund+governance+managerial+incentives",
+  "http": 200,
+  "index_total": 0,
+  "examined": 0,
+  "returned": 0,
+  "checked_at": "2026-11-22T16:52:50+0100",
+  "search_id": "a64b2afe833e45ba"
+}

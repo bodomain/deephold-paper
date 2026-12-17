@@ -1,0 +1,21 @@
+{
+  "doi": "10.1016/j.jfineco.2023.103737",
+  "rank": 2,
+  "status": "Erfolg",
+  "path": "16_ML_AI_Portfolio/2023_DeMiguel_Machine_learning_and_fund_characteristics.pdf",
+  "route": "Repositorium",
+  "version": "publishedVersion",
+  "attempts": [
+    {
+      "url": "https://hdl.handle.net/10230/69473",
+      "outcome": "PDF geprüft"
+    }
+  ],
+  "next_step": "",
+  "resolver": "https://doi.org/10.1016/j.jfineco.2023.103737",
+  "oa_index": "Geprüft",
+  "url": "https://repositori.upf.edu/server/api/core/bitstreams/0a66c428-c73a-4de9-a0aa-a74cef8de39d/content",
+  "license": "cc-by",
+  "pages": 22,
+  "sha256": "88168b1dd522c33fe3d0aa96e3e89245c3d5a91a45a91e7048244e23304c6a89"
+}

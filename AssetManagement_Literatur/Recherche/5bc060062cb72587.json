@@ -1,0 +1,138 @@
+{
+  "journal": "Journal of Sustainable Finance & Investment",
+  "provider": "taylor",
+  "clusters": "A AND C",
+  "query": "(\"alpha\" OR \"excess return\" OR \"abnormal return\" OR \"risk-adjusted return\" OR \"performance evaluation\" OR \"performance attribution\" OR \"performance persistence\" OR \"benchmark\" OR \"tracking error\" OR \"information ratio\" OR \"Sharpe ratio\") AND (\"mutual fund\" OR \"active management\" OR \"active investing\" OR \"fund performance\" OR \"fund flows\" OR \"flow-performance\" OR \"redemption risk\" OR \"investor behavior\" OR \"institutional investors\" OR \"fund governance\" OR \"managerial incentives\")",
+  "window": "All years searched; selection focus 2000-2026",
+  "page_limit": 20,
+  "articles": [
+    {
+      "context": "Is there a relationship between Morningstar’s ESG ratings and mutual fund performance?Full AccessMarie Steen, Julian Taghawi Moussawi & Ole GjolbergJournal of Sustainable Finance & Investment, Volume 10, 2020 - Issue 4Published online: 19 Dec 2019 | Views: 5571 | Citations: 43AbstractFull Text",
+      "doi": "10.1080/20430795.2019.1700065",
+      "title": "Is there a relationship between Morningstar’s ESG ratings and mutual fund performance?",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/full/10.1080/20430795.2019.1700065"
+    },
+    {
+      "context": "The risk-adjusted return potential of integrating ESG strategies into emerging market equitiesFull AccessMatthew W. Sherwood & Julia L. PollardJournal of Sustainable Finance & Investment, Volume 8, 2018 - Issue 1Published online: 31 May 2017 | Views: 6268 | Citations: 118AbstractFull Text",
+      "doi": "10.1080/20430795.2017.1331118",
+      "title": "The risk-adjusted return potential of integrating ESG strategies into emerging market equities",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/full/10.1080/20430795.2017.1331118"
+    },
+    {
+      "context": "Institutional investors and the adoption of socially responsible investment: an explorative case study of Dutch pension fundsOpen AccessF.A.J. Wagemans, R.J. Verstappen, C.S.A. van Koppen, H. Tobi & A.P.J. MolJournal of Sustainable Finance & Investment, Volume 15, 2025 - Issue 3Research Article | Published online: 18 Mar 2024 | Views: 3050 | Citations: 2AbstractFull Text",
+      "doi": "10.1080/20430795.2024.2327550",
+      "title": "Institutional investors and the adoption of socially responsible investment: an explorative case study of Dutch pension funds",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/full/10.1080/20430795.2024.2327550"
+    },
+    {
+      "context": "RETRACTED ARTICLE: Impact of COVID-19 pandemic on total market trade value (institutional investors vs non-institutional investors)Full AccessIbrahim Tawfeeq Alsedrah & Elhachemi Abdelkader Hacine GherbiJournal of Sustainable Finance & Investment, Volume 13, 2023 - Issue 1Published online: 29 Mar 2021 | Views: 366 | Citations: 4AbstractFull Text",
+      "doi": "10.1080/20430795.2021.1905412",
+      "title": "RETRACTED ARTICLE: Impact of COVID-19 pandemic on total market trade value (institutional investors vs non-institutional investors)",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/abs/10.1080/20430795.2021.1905412"
+    },
+    {
+      "context": "Blindness to risk: why institutional investors ignore the risk of stranded assetsFull AccessNicholas SilverJournal of Sustainable Finance & Investment, Volume 7, 2017 - Issue 1Research Article | Published online: 03 Aug 2016 | Views: 1349 | Citations: 42AbstractFull Text",
+      "doi": "10.1080/20430795.2016.1207996",
+      "title": "Blindness to risk: why institutional investors ignore the risk of stranded assets",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/full/10.1080/20430795.2016.1207996"
+    },
+    {
+      "context": "Does sustainability affect performance and systematic risk of IPO-focused mutual funds?Full AccessManel Kammoun & Habiba Mrissa BoudenJournal of Sustainable Finance & InvestmentResearch Article | Published online: 07 Feb 2025 | Views: 413 | Citations: 2AbstractFull Text",
+      "doi": "10.1080/20430795.2025.2460815",
+      "title": "Does sustainability affect performance and systematic risk of IPO-focused mutual funds?",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/full/10.1080/20430795.2025.2460815"
+    },
+    {
+      "context": "Reinventing climate investing: building equity portfolios for climate risk mitigation and adaptationFull AccessJennifer Bender, Todd Arthur Bridges & Kushal ShahJournal of Sustainable Finance & Investment, Volume 9, 2019 - Issue 3Research Article | Published online: 12 Feb 2019 | Views: 3170 | Citations: 44Full Text",
+      "doi": "10.1080/20430795.2019.1579512",
+      "title": "Reinventing climate investing: building equity portfolios for climate risk mitigation and adaptation",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/full/10.1080/20430795.2019.1579512"
+    },
+    {
+      "context": "Risk-adjusted performance evaluation of pension fund managers under social security schemes (National Pension System) of IndiaFull AccessKrishna MurariJournal of Sustainable Finance & Investment, Volume 12, 2022 - Issue 4Published online: 21 Dec 2020 | Views: 633 | Citations: 8AbstractFull Text",
+      "doi": "10.1080/20430795.2020.1857635",
+      "title": "Risk-adjusted performance evaluation of pension fund managers under social security schemes (National Pension System) of India",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/full/10.1080/20430795.2020.1857635"
+    },
+    {
+      "context": "Investing for long-term value creationOpen AccessDirk Schoenmaker & Willem SchramadeJournal of Sustainable Finance & Investment, Volume 9, 2019 - Issue 4Research Article | Published online: 12 Jun 2019 | Views: 33269 | Citations: 130AbstractFull Text",
+      "doi": "10.1080/20430795.2019.1625012",
+      "title": "Investing for long-term value creation",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/full/10.1080/20430795.2019.1625012"
+    },
+    {
+      "context": "Do greener funds perform better? An analysis of open-end equity funds in ChinaFull AccessXingxing Chen, Olaf Weber, Xianzhong Song & Lidan LiJournal of Sustainable Finance & Investment, Volume 13, 2023 - Issue 1Published online: 23 Aug 2021 | Views: 1019 | Citations: 7AbstractFull Text",
+      "doi": "10.1080/20430795.2021.1964808",
+      "title": "Do greener funds perform better? An analysis of open-end equity funds in China",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/full/10.1080/20430795.2021.1964808"
+    },
+    {
+      "context": "Institutional impact investing: practice and policyFull Access David Wood , Ben Thornley & Katie Grace Journal of Sustainable Finance & Investment, Volume 3, 2013 - Issue 2Research Article | Published online: 09 Apr 2013 | Views: 3943 | Citations: 60AbstractFull Text",
+      "doi": "10.1080/20430795.2013.776256",
+      "title": "Institutional impact investing: practice and policy",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/full/10.1080/20430795.2013.776256"
+    },
+    {
+      "context": "Signals for 2°C: the influence of policies, market factors and civil society actions on investment decisions for green infrastructureOpen AccessJahel MielkeJournal of Sustainable Finance & Investment, Volume 9, 2019 - Issue 2Research Article | Published online: 29 Nov 2018 | Views: 4247 | Citations: 24AbstractFull Text",
+      "doi": "10.1080/20430795.2018.1528809",
+      "title": "Signals for 2°C: the influence of policies, market factors and civil society actions on investment decisions for green infrastructure",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/full/10.1080/20430795.2018.1528809"
+    },
+    {
+      "context": "Building benchmark portfolios with decreasing carbon footprintsOpen AccessEric Jondeau, Benoît Mojon & Luiz Awazu Pereira da SilvaJournal of Sustainable Finance & InvestmentResearch Article | Published online: 17 Feb 2025 | Views: 2661 | Citations: 3AbstractFull Text",
+      "doi": "10.1080/20430795.2025.2463434",
+      "title": "Building benchmark portfolios with decreasing carbon footprints",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/full/10.1080/20430795.2025.2463434"
+    },
+    {
+      "context": "The effect of institutional dual holdings on CSR performanceFull AccessKerstin Lopatta, Alexander Bassen, Thomas Kaspereit, Sebastian A. Tideman & Daniel BuchholzJournal of Sustainable Finance & Investment, Volume 12, 2022 - Issue 2Published online: 11 Jun 2020 | Views: 1319 | Citations: 10AbstractFull Text",
+      "doi": "10.1080/20430795.2020.1776535",
+      "title": "The effect of institutional dual holdings on CSR performance",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/full/10.1080/20430795.2020.1776535"
+    },
+    {
+      "context": "How do big markets react to investors’ sentiments on firm tweets?Full AccessAhmed Hassanein, Mohamed M. Mostafa, Kameleddine B. Benameur & Jamal A. Al-KhasawnehJournal of Sustainable Finance & Investment, Volume 14, 2024 - Issue 1Published online: 09 Jul 2021 | Views: 899 | Citations: 31AbstractFull Text",
+      "doi": "10.1080/20430795.2021.1949198",
+      "title": "How do big markets react to investors’ sentiments on firm tweets?",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/full/10.1080/20430795.2021.1949198"
+    },
+    {
+      "context": "‘The dark side of the moon’: a theoretical framework of complicity applied to the Norwegian Government Pension Fund GlobalFull Access Kristian Alm Journal of Sustainable Finance & Investment, Volume 3, 2013 - Issue 3Research Article | Published online: 11 Sep 2013 | Views: 351 | Citations: 7AbstractFull Text",
+      "doi": "10.1080/20430795.2013.791140",
+      "title": "‘The dark side of the moon’: a theoretical framework of complicity applied to the Norwegian Government Pension Fund Global",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/full/10.1080/20430795.2013.791140"
+    },
+    {
+      "context": "The rise and spread of sustainable investing in the NetherlandsFull AccessSander Quak, Johan Heilbron & Jessica MeijerJournal of Sustainable Finance & Investment, Volume 4, 2014 - Issue 3Research Article | Published online: 18 Jul 2014 | Views: 687 | Citations: 7AbstractFull Text",
+      "doi": "10.1080/20430795.2014.928999",
+      "title": "The rise and spread of sustainable investing in the Netherlands",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/full/10.1080/20430795.2014.928999"
+    },
+    {
+      "context": "From fiduciary duties to fiduciary relationships for socially responsible investing: responding to the will of beneficiariesFull Access Benjamin J. Richardson Journal of Sustainable Finance & Investment, Volume 1, 2011 - Issue 1Research Article | Published online: 16 Jun 2011 | Views: 1575 | Citations: 58AbstractFull Text",
+      "doi": "10.3763/jsfi.2010.0002",
+      "title": "From fiduciary duties to fiduciary relationships for socially responsible investing: responding to the will of beneficiaries",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/abs/10.3763/jsfi.2010.0002"
+    },
+    {
+      "context": "In search of really ethical real estate funds for retail investorsFull AccessQuintin G RayerJournal of Sustainable Finance & Investment, Volume 8, 2018 - Issue 4Published online: 19 Jun 2018 | Views: 275 | Citations: 1AbstractFull Text",
+      "doi": "10.1080/20430795.2018.1481641",
+      "title": "In search of really ethical real estate funds for retail investors",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/full/10.1080/20430795.2018.1481641"
+    },
+    {
+      "context": "Structural and specific barriers to the development of a green bond market in BrazilFull AccessCamila Yamahaki, Annelise Vendramini Felsberg, Alexandre C. Köberle, Angelo Costa Gurgel & Janaína Stewart-RichardsonJournal of Sustainable Finance & Investment, Volume 12, 2022 - Issue 2Published online: 05 Jun 2020 | Views: 1324 | Citations: 23AbstractFull Text",
+      "doi": "10.1080/20430795.2020.1769985",
+      "title": "Structural and specific barriers to the development of a green bond market in Brazil",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/full/10.1080/20430795.2020.1769985"
+    }
+  ],
+  "http": 200,
+  "text_excerpt": "Journals Close Journals Menu Browse all journals Browse all journals A-Z Open access journals Open Select (hybrid) journals Browse all books Explore Taylor & Francis eBooks Publish Find a journal Search calls for papers Journal Suggester Open access publishing Find guidance on Author Services Browse by subject Area Studies Arts Behavioral Sciences Bioscience Built Environment Communication Studies Computer Science Earth Sciences Economics, Finance, Business & Industry Education Engineering & Technology Environment & Agriculture Environment and Sustainability Food Science & Technology Geography Global Development Health and Social Care Humanities Information Science Language & Literature Law Mathematics & Statistics Medicine, Dentistry, Nursing & Allied Health Museum and Heritage Studies Physical Sciences Politics & International Relations Social Sciences Sports and Leisure Tourism, Hospitality and Events Urban Studies Search Close Search Menu Publish Why publish with us? Find a journal Search calls for papers Journal Suggester Step-by-step guide Open access publishing We're here to help Find guidance on Author Services Access provided by FernUniversitaet Login | Register Log in or Register Login Register Cart Add to Cart Search, Browse, or PublishClose Menu Search Close search Journals Browse by subject Social Sciences & Humanities Area Studies Arts Communication Studies Economics, Finance, Business & Industry Education Geography Humanities Language & Literature Law Museum an",
+  "title": "Search results | Taylor & Francis Online",
+  "total": "171",
+  "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/action/doSearch?AllField=%28%22alpha%22+OR+%22excess+return%22+OR+%22abnormal+return%22+OR+%22risk-adjusted+return%22+OR+%22performance+evaluation%22+OR+%22performance+attribution%22+OR+%22performance+persistence%22+OR+%22benchmark%22+OR+%22tracking+error%22+OR+%22information+ratio%22+OR+%22Sharpe+ratio%22%29+AND+%28%22mutual+fund%22+OR+%22active+management%22+OR+%22active+investing%22+OR+%22fund+performance%22+OR+%22fund+flows%22+OR+%22flow-performance%22+OR+%22redemption+risk%22+OR+%22investor+behavior%22+OR+%22institutional+investors%22+OR+%22fund+governance%22+OR+%22managerial+incentives%22%29&SeriesKey=tsfi20&pageSize=20",
+  "returned": 20,
+  "checked_at": "2026-11-22T11:42:19+0100",
+  "search_id": "5bc060062cb72587"
+}

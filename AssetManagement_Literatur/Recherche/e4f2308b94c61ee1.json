@@ -1,0 +1,138 @@
+{
+  "journal": "Journal of Asset Management",
+  "provider": "springer",
+  "clusters": "B AND C",
+  "query": "(\"manager skill\" OR \"managerial ability\" OR \"market timing\" OR \"security selection\" OR \"stock picking\" OR \"investment skill\" OR \"superior performance\" OR \"active share\") AND (\"mutual fund\" OR \"active management\" OR \"active investing\" OR \"fund performance\" OR \"fund flows\" OR \"flow-performance\" OR \"redemption risk\" OR \"investor behavior\" OR \"institutional investors\" OR \"fund governance\" OR \"managerial incentives\")",
+  "window": "All years searched; selection focus 2000-2026",
+  "page_limit": 20,
+  "articles": [
+    {
+      "context": "Article Full access Fund family versus mutual fund performance: evidence from the Indian investors’ perspective We evaluate investors' learning from past fund performance and subsequent capital allocation decisions in mutual funds in an emerging market setup.... Yogesh Chauhan, Ajay Kumar Mishra, Bhavik Parikh in Journal of Asset Management 22 January 2023",
+      "doi": "10.1057/s41260-022-00301-0",
+      "title": "Fund family versus mutual fund performance: evidence from the Indian investors’ perspective",
+      "url": "https://link-springer-com.ub-proxy.fernuni-hagen.de/article/10.1057/s41260-022-00301-0"
+    },
+    {
+      "context": "Article Full access The market timing ability of bond mutual funds We apply the nonparametric methodology of Jiang (Journal of Empirical Finance 10:399–425, 2003) to examine whether bond mutual funds can time the... Zhengnan Yin, Niall O’Sullivan, Meadhbh Sherman in Journal of Asset Management 17 September 2024 Open access",
+      "doi": "10.1057/s41260-024-00371-2",
+      "title": "The market timing ability of bond mutual funds",
+      "url": "https://link-springer-com.ub-proxy.fernuni-hagen.de/article/10.1057/s41260-024-00371-2"
+    },
+    {
+      "context": "Article Full access Company visits and mutual fund performance: new evidence on managerial skills This study shows that the use of private information obtained during company visits is related to managerial skills. We construct a novel measure of... Yanan Li, Wenjun Wang in Journal of Asset Management 08 July 2022",
+      "doi": "10.1057/s41260-022-00273-1",
+      "title": "Company visits and mutual fund performance: new evidence on managerial skills",
+      "url": "https://link-springer-com.ub-proxy.fernuni-hagen.de/article/10.1057/s41260-022-00273-1"
+    },
+    {
+      "context": "Article Full access UK mutual funds: performance persistence and portfolio size We re-examine performance persistence amongst UK mutual funds. Specifically, we investigate performance persistence amongst small portfolios of past... Keith Cuthbertson, Dirk Nitzsche, Niall O’Sullivan in Journal of Asset Management 04 May 2023 Open access",
+      "doi": "10.1057/s41260-023-00310-7",
+      "title": "UK mutual funds: performance persistence and portfolio size",
+      "url": "https://link-springer-com.ub-proxy.fernuni-hagen.de/article/10.1057/s41260-023-00310-7"
+    },
+    {
+      "context": "Article Full access Mutual fund performance and management location In this article we develop and explore the most comprehensive database of fund manager performance delineated by location. We use this database and... Andrew Clare, Dirk Nitzsche, Meadhbh Sherman in Journal of Asset Management 01 December 2013",
+      "doi": "10.1057/jam.2013.23",
+      "title": "Mutual fund performance and management location",
+      "url": "https://link-springer-com.ub-proxy.fernuni-hagen.de/article/10.1057/jam.2013.23"
+    },
+    {
+      "context": "Article Full access Environmental, social and governance risk exposures of mutual funds Frequent natural disasters caused by climate change and the COVID-19 pandemic have increased global awareness of sustainability issues with a... Christine Helliar, Barbara Petracci, Nongnuch Tantisantiwong in Journal of Asset Management 17 April 2025 Open access",
+      "doi": "10.1057/s41260-025-00401-7",
+      "title": "Environmental, social and governance risk exposures of mutual funds",
+      "url": "https://link-springer-com.ub-proxy.fernuni-hagen.de/article/10.1057/s41260-025-00401-7"
+    },
+    {
+      "context": "Article Full access Mutual fund managers’ market timing abilities: Indian evidence In this paper, apart from traditional return timing, we examine the timing abilities of Indian mutual fund managers from two new perspectives, i.e.,... Mahfooz Alam, Valeed Ahmad Ansari in Journal of Asset Management 24 May 2020",
+      "doi": "10.1057/s41260-020-00166-1",
+      "title": "Mutual fund managers’ market timing abilities: Indian evidence",
+      "url": "https://link-springer-com.ub-proxy.fernuni-hagen.de/article/10.1057/s41260-020-00166-1"
+    },
+    {
+      "context": "Article Full access On the precision of public information and mutual fund performance I show that mutual fund managers who adjust their portfolio holdings based on changes in the variation of analyst forecasts achieve significantly... Gerald Abdesaken in Journal of Asset Management 01 March 2015",
+      "doi": "10.1057/jam.2015.7",
+      "title": "On the precision of public information and mutual fund performance",
+      "url": "https://link-springer-com.ub-proxy.fernuni-hagen.de/article/10.1057/jam.2015.7"
+    },
+    {
+      "context": "Article Full access Effects of size on the exchange-traded funds performance This study investigates the effects of size on the risk-adjusted fund performance of US-publicly listed index-tracking passive equity exchange-traded... Kiran Paudel, Atsuyuki Naka in Journal of Asset Management 31 July 2023",
+      "doi": "10.1057/s41260-023-00321-4",
+      "title": "Effects of size on the exchange-traded funds performance",
+      "url": "https://link-springer-com.ub-proxy.fernuni-hagen.de/article/10.1057/s41260-023-00321-4"
+    },
+    {
+      "context": "Article Full access Indian fund managers’ corporate and peer network centrality and fund performance Sayantan Kundu, Sudipta Majumdar in Journal of Asset Management 10 April 2026",
+      "doi": "10.1057/s41260-026-00453-3",
+      "title": "Indian fund managers’ corporate and peer network centrality and fund performance",
+      "url": "https://link-springer-com.ub-proxy.fernuni-hagen.de/article/10.1057/s41260-026-00453-3"
+    },
+    {
+      "context": "Article Full access Performance and investment styles of green mutual funds: a cross-country analysis The global rise of sustainable investments has sparked debate on integrating financial and environmental criteria in portfolio selection, yet... Lagan Jindal in Journal of Asset Management 08 June 2025",
+      "doi": "10.1057/s41260-025-00403-5",
+      "title": "Performance and investment styles of green mutual funds: a cross-country analysis",
+      "url": "https://link-springer-com.ub-proxy.fernuni-hagen.de/article/10.1057/s41260-025-00403-5"
+    },
+    {
+      "context": "Article Full access Timid performance fees in mutual funds In this study, we empirically explore the implications of a non-standard mutual fund performance fee structure. This contract deviates from the... Teresa Corzo Santamaría, Carlos Martinez de Ibarreta, Juan Rodriguez Calvo in Journal of Asset Management 07 September 2017",
+      "doi": "10.1057/s41260-017-0061-8",
+      "title": "Timid performance fees in mutual funds",
+      "url": "https://link-springer-com.ub-proxy.fernuni-hagen.de/article/10.1057/s41260-017-0061-8"
+    },
+    {
+      "context": "Article Full access Stock picking in the US market and the effect of passive investments In this paper, we strove to provide evidence about the alleged structural changes in the US equity markets that have dramatically reduced the... Carmine De Franco in Journal of Asset Management 03 November 2020",
+      "doi": "10.1057/s41260-020-00189-8",
+      "title": "Stock picking in the US market and the effect of passive investments",
+      "url": "https://link-springer-com.ub-proxy.fernuni-hagen.de/article/10.1057/s41260-020-00189-8"
+    },
+    {
+      "context": "Article Full access Bond mutual funds and complex investments We are the first to analyze bond mutual funds’ permission and use of complex investments such as derivatives, restricted securities, and securities... Markus Natter, Martin Rohleder, ... Marco Wilkens in Journal of Asset Management 10 April 2017",
+      "doi": "10.1057/s41260-017-0046-7",
+      "title": "Bond mutual funds and complex investments",
+      "url": "https://link-springer-com.ub-proxy.fernuni-hagen.de/article/10.1057/s41260-017-0046-7"
+    },
+    {
+      "context": "Article Full access Investment flows: Retail versus institutional mutual funds In this study, I compare the fund selection criteria used by investors in retail mutual funds with the criteria of investors in institutional mutual... Galla Salganik-Shoshan in Journal of Asset Management 10 December 2015",
+      "doi": "10.1057/jam.2015.38",
+      "title": "Investment flows: Retail versus institutional mutual funds",
+      "url": "https://link-springer-com.ub-proxy.fernuni-hagen.de/article/10.1057/jam.2015.38"
+    },
+    {
+      "context": "Article Full access Selection ability, timing ability, and performance persistence of Indian fixed income mutual funds In this study, we evaluate performance of the Indian fixed income mutual funds using a comprehensive sample of funds over a period from April 2015 to... Mayank Patel, Vinodh Madhavan, Supratim Das Gupta in Journal of Asset Management 20 January 2022",
+      "doi": "10.1057/s41260-021-00253-x",
+      "title": "Selection ability, timing ability, and performance persistence of Indian fixed income mutual funds",
+      "url": "https://link-springer-com.ub-proxy.fernuni-hagen.de/article/10.1057/s41260-021-00253-x"
+    },
+    {
+      "context": "Article Full access An examination of ex ante fund performance: identifying indicators of future performance Although there has been a substantial flow of money over the last 20 years into indexed funds and ETFs, the vast majority of equity investment in... Andrew Clare, Mariana Clare in Journal of Asset Management 20 March 2019",
+      "doi": "10.1057/s41260-019-00118-4",
+      "title": "An examination of ex ante fund performance: identifying indicators of future performance",
+      "url": "https://link-springer-com.ub-proxy.fernuni-hagen.de/article/10.1057/s41260-019-00118-4"
+    },
+    {
+      "context": "Article Full access Investment choice and performance potential in the mutual fund industry This article investigates the performance potential of a set of three investment choices: multi-asset, multi-management and multi-instrument. These... Zeno Adams, Roland Füss, Volker Wohlschieß in Journal of Asset Management 09 February 2012",
+      "doi": "10.1057/jam.2012.1",
+      "title": "Investment choice and performance potential in the mutual fund industry",
+      "url": "https://link-springer-com.ub-proxy.fernuni-hagen.de/article/10.1057/jam.2012.1"
+    },
+    {
+      "context": "Article Full access Which investors support the transition toward a low-carbon economy? Exit and Voice in mutual funds Reducing portfolio carbon footprints (Exit) and voting in favor of climate-related shareholder proposals (Voice) are among the main actions that... Jonas Zink in Journal of Asset Management 20 March 2024 Open access",
+      "doi": "10.1057/s41260-023-00345-w",
+      "title": "Which investors support the transition toward a low-carbon economy? Exit and Voice in mutual funds",
+      "url": "https://link-springer-com.ub-proxy.fernuni-hagen.de/article/10.1057/s41260-023-00345-w"
+    },
+    {
+      "context": "Article Full access Impact of fund, management and market characteristics on bond mutual fund performance The authors examine the factors that influence risk-adjusted returns for bond mutual funds. The data set is divided into two groups: taxable bond... Arnold L Redman, Nell S Gullett in Journal of Asset Management 01 March 2007",
+      "doi": "10.1057/palgrave.jam.2250053",
+      "title": "Impact of fund, management and market characteristics on bond mutual fund performance",
+      "url": "https://link-springer-com.ub-proxy.fernuni-hagen.de/article/10.1057/palgrave.jam.2250053"
+    }
+  ],
+  "http": 200,
+  "text_excerpt": "Skip to main content Log in Menu Find a journal Publish with us Track your research Search Saved research Cart Search Search for articles, journals, books, authors, videos Search Search Advanced search Search help Want to try a new way to search? Ask a research question. Filters Showing 1-20 of 227 results Content type Article (227) Research article (220) Publishing model Open access (25) Date published Last 3 months Last 6 months Last 12 months Last 24 months Custom dates Start year (Y​Y​Y​Y) End year (Y​Y​Y​Y) Please match the four-digit year format, e.g. 2025. Please ensure the End year is greater than or equal to Start year. Languages English (227) Subjects Financial market dynamics and investor behavior (151) Quantitative finance (111) Behavioral finance (88) Investment appraisal (75) Capital markets (69) Microfinance (68) Statistical finance (41) Analysis (40) Mathematical finance (40) Performance assessment (31) Financial economics (30) Risk theory (30) Investments and securities (26) Market psychology (25) Financial econometrics (24) Performance management (16) Disciplines Finance (227) Subdisciplines Finance, general (227) Financial services (227) Risk management (227) Sustainable Development Goals (SDGs) Learn more about Springer Nature's SDG Programme Climate action (3) Industry, innovation and infrastructure (3) Peace, justice, and strong institutions (3) Affordable and clean energy (2) Gender equality (1) Responsible consumption and production (1) Accessibility C",
+  "title": "Search research articles and books | Springer Nature Link",
+  "total": "227",
+  "url": "https://link-springer-com.ub-proxy.fernuni-hagen.de/search?query=%28%22manager+skill%22+OR+%22managerial+ability%22+OR+%22market+timing%22+OR+%22security+selection%22+OR+%22stock+picking%22+OR+%22investment+skill%22+OR+%22superior+performance%22+OR+%22active+share%22%29+AND+%28%22mutual+fund%22+OR+%22active+management%22+OR+%22active+investing%22+OR+%22fund+performance%22+OR+%22fund+flows%22+OR+%22flow-performance%22+OR+%22redemption+risk%22+OR+%22investor+behavior%22+OR+%22institutional+investors%22+OR+%22fund+governance%22+OR+%22managerial+incentives%22%29&facet-journal-id=41260&search-within=Journal&sortBy=relevance",
+  "returned": 20,
+  "checked_at": "2026-11-22T11:41:10+0100",
+  "search_id": "e4f2308b94c61ee1"
+}

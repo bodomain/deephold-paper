@@ -1,0 +1,26 @@
+{
+  "doi": "10.1016/j.jfineco.2025.104017",
+  "rank": 27,
+  "status": "Erfolg",
+  "path": "14_HedgeFunds_PrivateEquity_Alternative/2025_Kruttli_LTCM_Redux_Hedge_fund_Treasury_trading_fund.pdf",
+  "route": "OA",
+  "version": "Working Paper",
+  "attempts": [
+    {
+      "url": "https://doi.org/10.2139/ssrn.3817978",
+      "outcome": "HTTP 403"
+    },
+    {
+      "url": "https://moninp.github.io/files/pdf/research/LTCM_Redux_draft.pdf",
+      "discovery_source": "Öffentliche Autorenseite",
+      "outcome": "PDF geprüft"
+    }
+  ],
+  "next_step": "",
+  "resolver": "https://doi.org/10.1016/j.jfineco.2025.104017",
+  "oa_index": "Geprüft",
+  "reason": "",
+  "url": "https://moninp.github.io/files/pdf/research/LTCM_Redux_draft.pdf",
+  "pages": 68,
+  "sha256": "b59fcc9898f5bf42989881b2c205996c5d2d93747050ed02550ded3822ad9135"
+}

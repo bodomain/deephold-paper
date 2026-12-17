@@ -1,0 +1,22 @@
+{
+  "doi": "10.1111/jofi.12048",
+  "rank": 11,
+  "status": "Erfolg",
+  "path": "09_Fonds_Skill_Timing_Alpha/2014_GUERCIO_Mutual_Fund_Performance_and_the_Incentive_t.pdf",
+  "route": "Repositorium",
+  "version": "NBER Working Paper w17491",
+  "attempts": [
+    {
+      "url": "https://www.nber.org/system/files/working_papers/w17491/w17491.pdf",
+      "discovery_source": "https://data.nber.org/nber_paper_chapter_metadata/tsv/ref.tsv",
+      "outcome": "PDF geprüft"
+    }
+  ],
+  "next_step": "",
+  "resolver": "https://doi.org/10.1111/jofi.12048",
+  "oa_index": "Geprüft",
+  "reason": "",
+  "url": "https://www.nber.org/system/files/working_papers/w17491/w17491.pdf",
+  "pages": 68,
+  "sha256": "ff920c623fc77d1ae65fa3f496f710750644ea1d2c5d75239072a48a367c89ca"
+}

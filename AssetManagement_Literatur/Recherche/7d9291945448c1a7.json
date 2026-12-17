@@ -1,0 +1,11 @@
+{
+  "journal": "Review of Financial Studies",
+  "provider": "Oxford Academic",
+  "clusters": "A AND D",
+  "query": "alpha AND (\"hedge fund\" OR \"bond fund\")",
+  "window": "Alle Jahrgänge; Fokus ab 2000",
+  "page_limit": 20,
+  "error": "✗ Evaluation error: TypeError: Failed to fetch\n    at <anonymous>:3:28\n    at <anonymous>:17:3\n",
+  "checked_at": "2026-11-22T16:52:56+0100",
+  "search_id": "7d9291945448c1a7"
+}

@@ -1,0 +1,11 @@
+{
+  "journal": "Review of Asset Pricing Studies",
+  "provider": "Oxford Academic",
+  "clusters": "A AND C",
+  "query": "alpha AND \"mutual fund\"",
+  "window": "Alle Jahrgänge; Fokus ab 2000",
+  "page_limit": 20,
+  "error": "✗ Evaluation error: TypeError: Failed to fetch\n    at <anonymous>:3:28\n    at <anonymous>:17:3\n",
+  "checked_at": "2026-11-22T16:53:05+0100",
+  "search_id": "9193eec9c4aee534"
+}

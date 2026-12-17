@@ -1,0 +1,138 @@
+{
+  "journal": "Quantitative Finance",
+  "provider": "taylor",
+  "clusters": "B AND D",
+  "query": "(\"manager skill\" OR \"managerial ability\" OR \"market timing\" OR \"security selection\" OR \"stock picking\" OR \"investment skill\" OR \"superior performance\" OR \"active share\") AND (\"hedge fund\" OR \"bond fund\" OR \"fixed income\" OR \"equity fund\" OR \"alternative investments\" OR \"multi-asset\" OR \"ESG\" OR \"sustainable investing\" OR \"quantitative active\" OR \"smart beta\")",
+  "window": "All years searched; selection focus 2000-2026",
+  "page_limit": 20,
+  "articles": [
+    {
+      "context": "The role of derivatives in hedge fund activismFull AccessJie (Michael) Guo, Jianhua Gang, Nan Hu & Vinay UthamQuantitative Finance, Volume 18, 2018 - Issue 9Research Article | Published online: 23 Apr 2018 | Views: 1182 | Citations: 2AbstractFull Text",
+      "doi": "10.1080/14697688.2018.1444490",
+      "title": "The role of derivatives in hedge fund activism",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/full/10.1080/14697688.2018.1444490"
+    },
+    {
+      "context": "Optimal hedge fund portfolios under liquidation riskFull Access R. Gibson Brandon & S. Gyger Quantitative Finance, Volume 11, 2011 - Issue 1Research Article | Published online: 16 Dec 2010 | Views: 381 | Citations: 2AbstractFull Text",
+      "doi": "10.1080/14697688.2010.506883",
+      "title": "Optimal hedge fund portfolios under liquidation risk",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/full/10.1080/14697688.2010.506883"
+    },
+    {
+      "context": "Monitoring systemic risk in the hedge fund sectorFull AccessFrank Hespeler & Giuseppe LoiaconoQuantitative Finance, Volume 17, 2017 - Issue 12Research Article | Published online: 14 Sep 2017 | Views: 605 | Citations: 6AbstractFull Text",
+      "doi": "10.1080/14697688.2017.1357969",
+      "title": "Monitoring systemic risk in the hedge fund sector",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/full/10.1080/14697688.2017.1357969"
+    },
+    {
+      "context": "Performance evaluation of balanced pension plansFull Access Laura Andreu & Laurens Swinkels Quantitative Finance, Volume 12, 2012 - Issue 5Research Article | Published online: 29 Sep 2010 | Views: 226 | Citations: 2AbstractFull Text",
+      "doi": "10.1080/14697681003762289",
+      "title": "Performance evaluation of balanced pension plans",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/full/10.1080/14697681003762289"
+    },
+    {
+      "context": "Traditional investment versus absolute return programmesFull Access Hillary Till & Joseph Eagleeye Quantitative Finance, Volume 3, 2003 - Issue 3Published online: 19 Aug 2006 | Views: 99 | Citations: 6AbstractFull Text",
+      "doi": "10.1088/1469-7688/3/3/605",
+      "title": "Traditional investment versus absolute return programmes",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/abs/10.1088/1469-7688/3/3/605"
+    },
+    {
+      "context": "Smart Alpha: active management with unstable and latent factorsFull AccessC. Boucher, A. Jasinski, P. Kouontchou & S. TokpaviQuantitative Finance, Volume 21, 2021 - Issue 6Research Article | Published online: 02 Feb 2021 | Views: 615 | Citations: 3AbstractFull Text",
+      "doi": "10.1080/14697688.2020.1868558",
+      "title": "Smart Alpha: active management with unstable and latent factors",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/full/10.1080/14697688.2020.1868558"
+    },
+    {
+      "context": "Tracking bond indices in an integrated market and credit risk environmentFull Access Norbert J Jobst & Stavros A Zenios Quantitative Finance, Volume 3, 2003 - Issue 2Research Article | Published online: 19 Aug 2006 | Views: 147 | Citations: 19AbstractFull Text",
+      "doi": "10.1088/1469-7688/3/2/306",
+      "title": "Tracking bond indices in an integrated market and credit risk environment",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/abs/10.1088/1469-7688/3/2/306"
+    },
+    {
+      "context": "Cross-impact of order flow imbalance in equity marketsOpen AccessRama Cont, Mihai Cucuringu & Chao ZhangQuantitative Finance, Volume 23, 2023 - Issue 10Research Article | Published online: 17 Aug 2023 | Views: 15681 | Citations: 27AbstractFull Text",
+      "doi": "10.1080/14697688.2023.2236159",
+      "title": "Cross-impact of order flow imbalance in equity markets",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/full/10.1080/14697688.2023.2236159"
+    },
+    {
+      "context": "Improving performance for long-term investors: wide diversification, leverage, and overlay strategiesFull Access John M. Mulvey , Cenk Ural & Zhuojuan Zhang Quantitative Finance, Volume 7, 2007 - Issue 2Research Article | Published online: 08 May 2007 | Views: 479 | Citations: 28AbstractFull Text",
+      "doi": "10.1080/14697680701198028",
+      "title": "Improving performance for long-term investors: wide diversification, leverage, and overlay strategies",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/full/10.1080/14697680701198028"
+    },
+    {
+      "context": "Correlations in Lévy interest rate modelsFull Access Maximilian Beinhofer , Ernst Eberlein , Arend Janssen & Manuel Polley Quantitative Finance, Volume 11, 2011 - Issue 9Research Article | Published online: 01 Sep 2011 | Views: 222 | Citations: 6AbstractFull Text",
+      "doi": "10.1080/14697688.2010.542299",
+      "title": "Correlations in Lévy interest rate models",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/full/10.1080/14697688.2010.542299"
+    },
+    {
+      "context": "Perverse timing or biased coefficients?Full AccessMercedes Alda, María Vargas & Luis FerruzQuantitative Finance, Volume 15, 2015 - Issue 1Research Article | Published online: 18 Mar 2013 | Views: 176 | Citations: 1AbstractFull Text",
+      "doi": "10.1080/14697688.2012.745647",
+      "title": "Perverse timing or biased coefficients?",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/full/10.1080/14697688.2012.745647"
+    },
+    {
+      "context": "Proper fund size: a perspective from both investors and fund managersFull AccessLinlin Zhang, Jiajun Jiang & Yunbi AnQuantitative Finance, Volume 22, 2022 - Issue 5Research Article | Published online: 11 Jan 2022 | Views: 474 | Citations: 1AbstractFull Text",
+      "doi": "10.1080/14697688.2021.2009904",
+      "title": "Proper fund size: a perspective from both investors and fund managers",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/full/10.1080/14697688.2021.2009904"
+    },
+    {
+      "context": "Data-driven robust mean-CVaR portfolio selection under distribution ambiguityFull AccessZhilin Kang, Xun Li, Zhongfei Li & Shushang ZhuQuantitative Finance, Volume 19, 2019 - Issue 1Research Article | Published online: 11 Jun 2018 | Views: 1584 | Citations: 48AbstractFull Text",
+      "doi": "10.1080/14697688.2018.1466057",
+      "title": "Data-driven robust mean-CVaR portfolio selection under distribution ambiguity",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/full/10.1080/14697688.2018.1466057"
+    },
+    {
+      "context": "Path-wise Monte Carlo simulation for Greeks of worst-of-all autocallables under multi-variate Black-Scholes modelFull AccessXiaobo Hu, Jungong Xue & Xiandi YuQuantitative Finance, Volume 22, 2022 - Issue 9Research Article | Published online: 07 Jun 2022 | Views: 545 | Citations: 2AbstractFull Text",
+      "doi": "10.1080/14697688.2022.2076607",
+      "title": "Path-wise Monte Carlo simulation for Greeks of worst-of-all autocallables under multi-variate Black-Scholes model",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/full/10.1080/14697688.2022.2076607"
+    },
+    {
+      "context": "Long–short versus long-only commodity fundsFull Access John M. Mulvey Quantitative Finance, Volume 12, 2012 - Issue 12Research Article | Published online: 11 Dec 2012 | Views: 288 | Citations: 3Full Text",
+      "doi": "10.1080/14697688.2012.724598",
+      "title": "Long–short versus long-only commodity funds",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/full/10.1080/14697688.2012.724598"
+    },
+    {
+      "context": "Trend-following hedge funds and multi-period asset allocationFull Access Dries Darius , Aytac Ilhan , John Mulvey , Koray D Simsek & Ronnie Sircar Quantitative Finance, Volume 2, 2002 - Issue 5Research Article | Published online: 19 Aug 2006 | Views: 186 | Citations: 7AbstractFull Text",
+      "doi": "10.1088/1469-7688/2/5/304",
+      "title": "Trend-following hedge funds and multi-period asset allocation",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/abs/10.1088/1469-7688/2/5/304"
+    },
+    {
+      "context": "Asymmetric short-rate model without lower boundOpen AccessFrédéric Vrins & Linqi WangQuantitative Finance, Volume 23, 2023 - Issue 2Research Article | Published online: 21 Dec 2022 | Views: 1623AbstractFull Text",
+      "doi": "10.1080/14697688.2022.2156384",
+      "title": "Asymmetric short-rate model without lower bound",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/full/10.1080/14697688.2022.2156384"
+    },
+    {
+      "context": "Time varying betas and the unconditional distribution of asset returnsFull Access C. J. Adcock , M. Ceu Cortez , M. J. Rocha Armada & F. Silva Quantitative Finance, Volume 12, 2012 - Issue 6Research Article | Published online: 15 Apr 2011 | Views: 467 | Citations: 14AbstractFull Text",
+      "doi": "10.1080/14697688.2010.544667",
+      "title": "Time varying betas and the unconditional distribution of asset returns",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/full/10.1080/14697688.2010.544667"
+    },
+    {
+      "context": "On the long-term behavior of mutual fund returnsFull Access Luis Miguel Doncel , Pilar Grau-Carles & Jorge Sainz Quantitative Finance, Volume 9, 2009 - Issue 6Research Article | Published online: 24 Aug 2009 | Views: 199 | Citations: 4Full Text",
+      "doi": "10.1080/14697680902814209",
+      "title": "On the long-term behavior of mutual fund returns",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/full/10.1080/14697680902814209"
+    },
+    {
+      "context": "Merged LSTM-MLP for option valuationOpen AccessJacob Vinje, Erlend Stegavik Rygg, Cassandra Wu, Morten Risstad, Rita Pimentel, Sjur Westgaard & Christian O. EwaldQuantitative Finance, Volume 25, 2025 - Issue 11Research Article | Published online: 08 May 2025 | Views: 2873 | Citations: 1AbstractFull Text",
+      "doi": "10.1080/14697688.2025.2493965",
+      "title": "Merged LSTM-MLP for option valuation",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/full/10.1080/14697688.2025.2493965"
+    }
+  ],
+  "http": 200,
+  "text_excerpt": "Journals Close Journals Menu Browse all journals Browse all journals A-Z Open access journals Open Select (hybrid) journals Browse all books Explore Taylor & Francis eBooks Publish Find a journal Search calls for papers Journal Suggester Open access publishing Find guidance on Author Services Browse by subject Area Studies Arts Behavioral Sciences Bioscience Built Environment Communication Studies Computer Science Earth Sciences Economics, Finance, Business & Industry Education Engineering & Technology Environment & Agriculture Environment and Sustainability Food Science & Technology Geography Global Development Health and Social Care Humanities Information Science Language & Literature Law Mathematics & Statistics Medicine, Dentistry, Nursing & Allied Health Museum and Heritage Studies Physical Sciences Politics & International Relations Social Sciences Sports and Leisure Tourism, Hospitality and Events Urban Studies Search Close Search Menu Publish Why publish with us? Find a journal Search calls for papers Journal Suggester Step-by-step guide Open access publishing We're here to help Find guidance on Author Services Access provided by FernUniversitaet Login | Register Log in or Register Login Register Cart Add to Cart Search, Browse, or PublishClose Menu Search Close search Journals Browse by subject Social Sciences & Humanities Area Studies Arts Communication Studies Economics, Finance, Business & Industry Education Geography Humanities Language & Literature Law Museum an",
+  "title": "Search results | Taylor & Francis Online",
+  "total": "50",
+  "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/action/doSearch?AllField=%28%22manager+skill%22+OR+%22managerial+ability%22+OR+%22market+timing%22+OR+%22security+selection%22+OR+%22stock+picking%22+OR+%22investment+skill%22+OR+%22superior+performance%22+OR+%22active+share%22%29+AND+%28%22hedge+fund%22+OR+%22bond+fund%22+OR+%22fixed+income%22+OR+%22equity+fund%22+OR+%22alternative+investments%22+OR+%22multi-asset%22+OR+%22ESG%22+OR+%22sustainable+investing%22+OR+%22quantitative+active%22+OR+%22smart+beta%22%29&SeriesKey=rquf20&pageSize=20",
+  "returned": 20,
+  "checked_at": "2026-11-22T11:42:12+0100",
+  "search_id": "199577514618c6d6"
+}

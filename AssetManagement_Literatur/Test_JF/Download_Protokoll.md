@@ -1,0 +1,16 @@
+# Download-Protokoll
+
+Alle Dateien wurden über den angemeldeten FernUni-Zugang auf Wiley bezogen; OA bezeichnet den zusätzlich frei zugänglichen Wiley-Artikel.
+
+| Nr. | Titel | Autoren | Jahr | DOI | Themencluster | Beschaffungsweg | Dateiname | Status | Fehlermeldung |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | Luck versus Skill in the Cross-Section of Mutual Fund Returns | Eugene F. Fama; Kenneth R. French | 2010 | 10.1111/j.1540-6261.2010.01598.x | Alpha/Excess Return; Skill/Timing | Verlag | [2010_Fama_Luck_versus_Skill.pdf](2010_Fama_Luck_versus_Skill.pdf) | Erfolg | — |
+| 2 | Can Mutual Fund “Stars” Really Pick Stocks? New Evidence from a Bootstrap Analysis | Robert Kosowski; Allan Timmermann; Russ Wermers; Hal White | 2006 | 10.1111/j.1540-6261.2006.01015.x | Alpha/Excess Return; Skill/Timing | Verlag | [2006_Kosowski_Mutual_Fund_Stars.pdf](2006_Kosowski_Mutual_Fund_Stars.pdf) | Erfolg | — |
+| 3 | False Discoveries in Mutual Fund Performance: Measuring Luck in Estimated Alphas | Laurent Barras; Olivier Scaillet; Russ Wermers | 2010 | 10.1111/j.1540-6261.2009.01527.x | Alpha/Excess Return; Performance Evaluation | Verlag | [2010_Barras_False_Discoveries.pdf](2010_Barras_False_Discoveries.pdf) | Erfolg | — |
+| 4 | Luck versus Skill in the Cross Section of Mutual Fund Returns: Reexamining the Evidence | Campbell R. Harvey; Yan Liu | 2022 | 10.1111/jofi.13123 | Performance Evaluation; Alpha/Excess Return | OA | [2022_Harvey_Luck_versus_Skill_Reexamining.pdf](2022_Harvey_Luck_versus_Skill_Reexamining.pdf) | Erfolg | — |
+| 5 | Time-Varying Fund Manager Skill | Marcin Kacperczyk; Stijn van Nieuwerburgh; Laura Veldkamp | 2014 | 10.1111/jofi.12084 | Skill/Timing; Alpha/Excess Return | Verlag | [2014_Kacperczyk_Time_Varying_Skill.pdf](2014_Kacperczyk_Time_Varying_Skill.pdf) | Erfolg | — |
+| 6 | Mutual Fund Performance: An Empirical Decomposition into Stock-Picking Talent, Style, Transactions Costs, and Expenses | Russ Wermers | 2000 | 10.1111/0022-1082.00263 | Performance Evaluation; Alpha/Excess Return | Verlag | [2000_Wermers_Performance_Decomposition.pdf](2000_Wermers_Performance_Decomposition.pdf) | Erfolg | — |
+| 7 | Judging Fund Managers by the Company They Keep | Randolph B. Cohen; Joshua D. Coval; Ľuboš Pástor | 2005 | 10.1111/j.1540-6261.2005.00756.x | Performance Evaluation; Skill/Timing | Verlag | [2005_Cohen_Judging_Fund_Managers.pdf](2005_Cohen_Judging_Fund_Managers.pdf) | Erfolg | — |
+| 8 | On the Industry Concentration of Actively Managed Equity Mutual Funds | Marcin Kacperczyk; Clemens Sialm; Lu Zheng | 2005 | 10.1111/j.1540-6261.2005.00785.x | Skill/Timing; Alpha/Excess Return | Verlag | [2005_Kacperczyk_Industry_Concentration.pdf](2005_Kacperczyk_Industry_Concentration.pdf) | Erfolg | — |
+| 9 | On the Timing Ability of Mutual Fund Managers | Nicolas P. B. Bollen; Jeffrey A. Busse | 2001 | 10.1111/0022-1082.00356 | Skill/Timing; Performance Evaluation | Verlag | [2001_Bollen_Timing_Ability.pdf](2001_Bollen_Timing_Ability.pdf) | Erfolg | — |
+| 10 | On Persistence in Mutual Fund Performance | Mark M. Carhart | 1997 | 10.1111/j.1540-6261.1997.tb03808.x | Performance Evaluation; Alpha/Excess Return | Verlag | [1997_Carhart_Performance_Persistence.pdf](1997_Carhart_Performance_Persistence.pdf) | Erfolg | — |

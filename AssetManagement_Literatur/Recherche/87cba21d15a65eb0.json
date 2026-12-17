@@ -1,0 +1,18 @@
+{
+  "journal": "Schmalenbach Business Review",
+  "provider": "Crossref (Verlagsmetadaten)",
+  "clusters": "C AND E",
+  "query": "(\"mutual fund\" OR \"active management\" OR \"active investing\" OR \"fund performance\" OR \"fund flows\" OR \"flow-performance\" OR \"redemption risk\" OR \"investor behavior\" OR \"institutional investors\" OR \"fund governance\" OR \"managerial incentives\") AND (\"behavioral finance\" OR \"overconfidence\" OR \"sentiment\" OR \"herding\" OR \"reaching for yield\" OR \"machine learning\" OR \"artificial intelligence\" OR \"big data\" OR \"text analysis\" OR \"portfolio optimization\") [Crossref: Relevanzabfrage und lokaler Boolescher Filter]",
+  "submitted_query": "mutual fund active management active investing fund performance fund flows flow-performance redemption risk investor behavior institutional investors fund governance managerial incentives behavioral finance overconfidence sentiment herding reaching for yield machine learning artificial intelligence big data text analysis portfolio optimization",
+  "exact_filter": "(\"mutual fund\" OR \"active management\" OR \"active investing\" OR \"fund performance\" OR \"fund flows\" OR \"flow-performance\" OR \"redemption risk\" OR \"investor behavior\" OR \"institutional investors\" OR \"fund governance\" OR \"managerial incentives\") AND (\"behavioral finance\" OR \"overconfidence\" OR \"sentiment\" OR \"herding\" OR \"reaching for yield\" OR \"machine learning\" OR \"artificial intelligence\" OR \"big data\" OR \"text analysis\" OR \"portfolio optimization\")",
+  "page_limit": 35,
+  "window": "2000–2026",
+  "articles": [],
+  "url": "https://api.crossref.org/journals/2194-072X/works?filter=from-pub-date%3A2000-01-01%2Cuntil-pub-date%3A2026-11-22%2Ctype%3Ajournal-article&rows=35&select=DOI%2Ctitle%2Cauthor%2Cpublished%2Ccontainer-title%2Cabstract%2CURL%2CISSN%2Ctype&query.bibliographic=mutual+fund+active+management+active+investing+fund+performance+fund+flows+flow-performance+redemption+risk+investor+behavior+institutional+investors+fund+governance+managerial+incentives+behavioral+finance+overconfidence+sentiment+herding+reaching+for+yield+machine+learning+artificial+intelligence+big+data+text+analysis+portfolio+optimization",
+  "http": 200,
+  "index_total": 0,
+  "examined": 0,
+  "returned": 0,
+  "checked_at": "2026-11-22T16:52:49+0100",
+  "search_id": "87cba21d15a65eb0"
+}

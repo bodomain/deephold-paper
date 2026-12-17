@@ -1,0 +1,33 @@
+{
+  "doi": "10.1093/rfs/hhm049",
+  "rank": 18,
+  "status": "Erfolg",
+  "path": "10_PerformanceEvaluation_Attribution/2008_Mamaysky_Estimating_the_Dynamics_of_Mutual_Fund_Alp.pdf",
+  "route": "Repositorium",
+  "version": "Yale ICF Working Paper",
+  "attempts": [
+    {
+      "url": "https://ink.library.smu.edu.sg/cgi/viewcontent.cgi?article=8050&amp;amp;context=lkcsb_research",
+      "outcome": "Kein anhand von Titel, Autor und PDF-Struktur bestätigter Volltext"
+    },
+    {
+      "url": "https://ink.library.smu.edu.sg/cgi/viewcontent.cgi?article=8050&context=lkcsb_research",
+      "discovery_source": "Repositorium Singapore Management University",
+      "outcome": "PDF-Identität oder Vollständigkeit nicht bestätigt"
+    },
+    {
+      "url": "https://repec.som.yale.edu/icfpub/publications/2593.pdf",
+      "discovery_source": "Repositorium Yale School of Management",
+      "outcome": "PDF geprüft"
+    }
+  ],
+  "next_step": "",
+  "resolver": "https://doi.org/10.1093/rfs/hhm049",
+  "oa_index": "Geprüft",
+  "reason": "",
+  "url": "https://repec.som.yale.edu/icfpub/publications/2593.pdf",
+  "pages": 40,
+  "sha256": "f23c49500a707aaf41a36af5cf2f13a12fb1ecad2c7a64eea2f9afb2a1cc350a",
+  "followup_pdf": true,
+  "title_index_followup": "OpenAlex HTTP 429 trotz erneutem Versuch"
+}

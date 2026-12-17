@@ -1,0 +1,138 @@
+{
+  "journal": "Journal of Asset Management",
+  "provider": "springer",
+  "clusters": "C AND E",
+  "query": "(\"mutual fund\" OR \"active management\" OR \"active investing\" OR \"fund performance\" OR \"fund flows\" OR \"flow-performance\" OR \"redemption risk\" OR \"investor behavior\" OR \"institutional investors\" OR \"fund governance\" OR \"managerial incentives\") AND (\"behavioral finance\" OR \"overconfidence\" OR \"sentiment\" OR \"herding\" OR \"reaching for yield\" OR \"machine learning\" OR \"artificial intelligence\" OR \"big data\" OR \"text analysis\" OR \"portfolio optimization\")",
+  "window": "All years searched; selection focus 2000-2026",
+  "page_limit": 20,
+  "articles": [
+    {
+      "context": "Article Full access Company visits and mutual fund performance: new evidence on managerial skills This study shows that the use of private information obtained during company visits is related to managerial skills. We construct a novel measure of... Yanan Li, Wenjun Wang in Journal of Asset Management 08 July 2022",
+      "doi": "10.1057/s41260-022-00273-1",
+      "title": "Company visits and mutual fund performance: new evidence on managerial skills",
+      "url": "https://link-springer-com.ub-proxy.fernuni-hagen.de/article/10.1057/s41260-022-00273-1"
+    },
+    {
+      "context": "Article Full access UK mutual funds: performance persistence and portfolio size We re-examine performance persistence amongst UK mutual funds. Specifically, we investigate performance persistence amongst small portfolios of past... Keith Cuthbertson, Dirk Nitzsche, Niall O’Sullivan in Journal of Asset Management 04 May 2023 Open access",
+      "doi": "10.1057/s41260-023-00310-7",
+      "title": "UK mutual funds: performance persistence and portfolio size",
+      "url": "https://link-springer-com.ub-proxy.fernuni-hagen.de/article/10.1057/s41260-023-00310-7"
+    },
+    {
+      "context": "Article Full access Artificial intelligence exchange-traded funds: the intersection of finance, technology and sustainability This study investigates the intersection of artificial intelligence and finance by examining the performance of Artificial Intelligence... Claudio Boido, Mauro Aliano in Journal of Asset Management 31 May 2025",
+      "doi": "10.1057/s41260-025-00408-0",
+      "title": "Artificial intelligence exchange-traded funds: the intersection of finance, technology and sustainability",
+      "url": "https://link-springer-com.ub-proxy.fernuni-hagen.de/article/10.1057/s41260-025-00408-0"
+    },
+    {
+      "context": "Article Full access Environmental, social and governance risk exposures of mutual funds Frequent natural disasters caused by climate change and the COVID-19 pandemic have increased global awareness of sustainability issues with a... Christine Helliar, Barbara Petracci, Nongnuch Tantisantiwong in Journal of Asset Management 17 April 2025 Open access",
+      "doi": "10.1057/s41260-025-00401-7",
+      "title": "Environmental, social and governance risk exposures of mutual funds",
+      "url": "https://link-springer-com.ub-proxy.fernuni-hagen.de/article/10.1057/s41260-025-00401-7"
+    },
+    {
+      "context": "Article Full access Indian fund managers’ corporate and peer network centrality and fund performance Sayantan Kundu, Sudipta Majumdar in Journal of Asset Management 10 April 2026",
+      "doi": "10.1057/s41260-026-00453-3",
+      "title": "Indian fund managers’ corporate and peer network centrality and fund performance",
+      "url": "https://link-springer-com.ub-proxy.fernuni-hagen.de/article/10.1057/s41260-026-00453-3"
+    },
+    {
+      "context": "Article Full access Investment flows: Retail versus institutional mutual funds In this study, I compare the fund selection criteria used by investors in retail mutual funds with the criteria of investors in institutional mutual... Galla Salganik-Shoshan in Journal of Asset Management 10 December 2015",
+      "doi": "10.1057/jam.2015.38",
+      "title": "Investment flows: Retail versus institutional mutual funds",
+      "url": "https://link-springer-com.ub-proxy.fernuni-hagen.de/article/10.1057/jam.2015.38"
+    },
+    {
+      "context": "Article Full access Noise-driven abnormal institutional investor attention Market noises can lead to optimistic or pessimistic investor sentiments, which draw additional attention from irrational investors. Hence, when... Feng Dong in Journal of Asset Management 06 June 2020",
+      "doi": "10.1057/s41260-020-00171-4",
+      "title": "Noise-driven abnormal institutional investor attention",
+      "url": "https://link-springer-com.ub-proxy.fernuni-hagen.de/article/10.1057/s41260-020-00171-4"
+    },
+    {
+      "context": "Article Full access Decoding the crypto crowd: how social media sentiment predicts Ethereum’s price Many cryptocurrency investors invest for reasons other than maximizing their expected profits. Traditional financial models are frequently at odds... Ahmed Bouteska, Murad Harasheh in Journal of Asset Management 14 January 2026",
+      "doi": "10.1057/s41260-025-00438-8",
+      "title": "Decoding the crypto crowd: how social media sentiment predicts Ethereum’s price",
+      "url": "https://link-springer-com.ub-proxy.fernuni-hagen.de/article/10.1057/s41260-025-00438-8"
+    },
+    {
+      "context": "Article Full access Performance and investment styles of green mutual funds: a cross-country analysis The global rise of sustainable investments has sparked debate on integrating financial and environmental criteria in portfolio selection, yet... Lagan Jindal in Journal of Asset Management 08 June 2025",
+      "doi": "10.1057/s41260-025-00403-5",
+      "title": "Performance and investment styles of green mutual funds: a cross-country analysis",
+      "url": "https://link-springer-com.ub-proxy.fernuni-hagen.de/article/10.1057/s41260-025-00403-5"
+    },
+    {
+      "context": "Article Full access Can fund sentiment beta predict future performance? Using both actual and bootstrapped fund samples, this paper examines whether fund sentiment beta (FSB) can be used to predict future fund... Qiang Bu, Odd J. Stalebrink in Journal of Asset Management 05 September 2020",
+      "doi": "10.1057/s41260-020-00182-1",
+      "title": "Can fund sentiment beta predict future performance?",
+      "url": "https://link-springer-com.ub-proxy.fernuni-hagen.de/article/10.1057/s41260-020-00182-1"
+    },
+    {
+      "context": "Article Full access Does the research done by the institutional investors affect the stock price synchronicity? This study examines the extent and manner in which institutional investors' on-site visits influence stock price synchronicity. We analyzed data from... Fateh Saci in Journal of Asset Management 09 September 2025",
+      "doi": "10.1057/s41260-025-00423-1",
+      "title": "Does the research done by the institutional investors affect the stock price synchronicity?",
+      "url": "https://link-springer-com.ub-proxy.fernuni-hagen.de/article/10.1057/s41260-025-00423-1"
+    },
+    {
+      "context": "Article Full access Are behavioural finance equity funds a superior investment? A note on fund performance and market efficiency This article compares the performance of behavioural finance funds with the performance of the market and that of matched mutual funds across the... Christiane Goodfellow, Dirk Schiereck, Steffen Wippler in Journal of Asset Management 01 April 2013",
+      "doi": "10.1057/jam.2013.9",
+      "title": "Are behavioural finance equity funds a superior investment? A note on fund performance and market efficiency",
+      "url": "https://link-springer-com.ub-proxy.fernuni-hagen.de/article/10.1057/jam.2013.9"
+    },
+    {
+      "context": "Article Full access Change of the disposition effect and investor sentiment We identify a novel anomaly in the Chinese stock market: stocks exhibit higher expected returns when the disposition effect becomes more asymmetric.... Pujian Yang, Liu Yang in Journal of Asset Management 07 July 2025",
+      "doi": "10.1057/s41260-025-00412-4",
+      "title": "Change of the disposition effect and investor sentiment",
+      "url": "https://link-springer-com.ub-proxy.fernuni-hagen.de/article/10.1057/s41260-025-00412-4"
+    },
+    {
+      "context": "Article Full access Assessing hedge fund performance with institutional constraints: evidence from CTA funds Standard tests for persistence in hedge fund performance are not consistent with investment practices because they ignore performance reporting... Marat Molyboga, Seungho Baek, John F. O. Bilson in Journal of Asset Management 20 June 2017",
+      "doi": "10.1057/s41260-017-0053-8",
+      "title": "Assessing hedge fund performance with institutional constraints: evidence from CTA funds",
+      "url": "https://link-springer-com.ub-proxy.fernuni-hagen.de/article/10.1057/s41260-017-0053-8"
+    },
+    {
+      "context": "Article Full access The effect of sector specialisation on unlisted real estate fund performance amid economic downturns This study focuses on the relationship between fund performance, sector specialisation and the state of the economy in the unlisted European real... Bas Hilders, Simon Marx, Sotiris Tsolacos in Journal of Asset Management 26 September 2024 Open access",
+      "doi": "10.1057/s41260-024-00373-0",
+      "title": "The effect of sector specialisation on unlisted real estate fund performance amid economic downturns",
+      "url": "https://link-springer-com.ub-proxy.fernuni-hagen.de/article/10.1057/s41260-024-00373-0"
+    },
+    {
+      "context": "Article Full access An examination of ex ante fund performance: identifying indicators of future performance Although there has been a substantial flow of money over the last 20 years into indexed funds and ETFs, the vast majority of equity investment in... Andrew Clare, Mariana Clare in Journal of Asset Management 20 March 2019",
+      "doi": "10.1057/s41260-019-00118-4",
+      "title": "An examination of ex ante fund performance: identifying indicators of future performance",
+      "url": "https://link-springer-com.ub-proxy.fernuni-hagen.de/article/10.1057/s41260-019-00118-4"
+    },
+    {
+      "context": "Article Full access Tail Event Driven ASset allocation: evidence from equity and mutual funds’ markets The correlation structure across assets and opposite tail movements are essential to the asset allocation problem, since they determine the level of... Wolfgang Karl Härdle, David Kuo Chuen Lee, ... Alla Petukhina in Journal of Asset Management 25 September 2017",
+      "doi": "10.1057/s41260-017-0060-9",
+      "title": "Tail Event Driven ASset allocation: evidence from equity and mutual funds’ markets",
+      "url": "https://link-springer-com.ub-proxy.fernuni-hagen.de/article/10.1057/s41260-017-0060-9"
+    },
+    {
+      "context": "Article Full access Rethinking portfolio risk: a taxonomy for asset management Risk management in portfolio construction is commonly framed in terms of volatility, Value at Risk, and tracking error. Yet repeated episodes of... Frank J. Fabozzi, Marcos López de Prado in Journal of Asset Management 12 September 2026",
+      "doi": "10.1057/s41260-026-00471-1",
+      "title": "Rethinking portfolio risk: a taxonomy for asset management",
+      "url": "https://link-springer-com.ub-proxy.fernuni-hagen.de/article/10.1057/s41260-026-00471-1"
+    },
+    {
+      "context": "Article Full access Puzzle solved? A comprehensive analysis of hedge fund-like mutual funds according to the value-added paradigm Mutual funds that claim hedge fund strategies (HMFs) have experienced large increases in assets under management, yet academic studies are nearly... Nathaniel Light, Ivan Stetsyuk in Journal of Asset Management 11 March 2022",
+      "doi": "10.1057/s41260-022-00261-5",
+      "title": "Puzzle solved? A comprehensive analysis of hedge fund-like mutual funds according to the value-added paradigm",
+      "url": "https://link-springer-com.ub-proxy.fernuni-hagen.de/article/10.1057/s41260-022-00261-5"
+    },
+    {
+      "context": "Article Full access Core-satellite investing with commodity futures momentum Core-satellite strategies are often implemented to combine the benefits of passive and active investing. Our study analyzes a particularly attractive... Immo Stadtmüller, Benjamin R. Auer, Frank Schuhmacher in Journal of Asset Management 03 May 2024",
+      "doi": "10.1057/s41260-024-00352-5",
+      "title": "Core-satellite investing with commodity futures momentum",
+      "url": "https://link-springer-com.ub-proxy.fernuni-hagen.de/article/10.1057/s41260-024-00352-5"
+    }
+  ],
+  "http": 200,
+  "text_excerpt": "Skip to main content Log in Menu Find a journal Publish with us Track your research Search Saved research Cart Search Search for articles, journals, books, authors, videos Search Search Advanced search Search help Want to try a new way to search? Ask a research question. Filters Showing 1-20 of 191 results Content type Article (191) Research article (185) Publishing model Open access (25) Date published Last 3 months Last 6 months Last 12 months Last 24 months Custom dates Start year (Y​Y​Y​Y) End year (Y​Y​Y​Y) Please match the four-digit year format, e.g. 2025. Please ensure the End year is greater than or equal to Start year. Languages English (191) Subjects Financial market dynamics and investor behavior (103) Quantitative finance (89) Capital markets (68) Behavioral finance (67) Investment appraisal (55) Financial economics (41) Microfinance (41) Statistical finance (39) Mathematical finance (35) Risk theory (32) Market psychology (28) Analysis (25) Investments and securities (25) Financial econometrics (24) Islamic finance (17) Risk management (14) Disciplines Finance (191) Subdisciplines Finance, general (191) Financial services (191) Risk management (191) Sustainable Development Goals (SDGs) Learn more about Springer Nature's SDG Programme Climate action (5) Industry, innovation and infrastructure (4) Affordable and clean energy (2) Decent work and economic growth (1) Gender equality (1) Accessibility Clear selected Update results Download results (.csv) RSS feed Filt",
+  "title": "Search research articles and books | Springer Nature Link",
+  "total": "191",
+  "url": "https://link-springer-com.ub-proxy.fernuni-hagen.de/search?query=%28%22mutual+fund%22+OR+%22active+management%22+OR+%22active+investing%22+OR+%22fund+performance%22+OR+%22fund+flows%22+OR+%22flow-performance%22+OR+%22redemption+risk%22+OR+%22investor+behavior%22+OR+%22institutional+investors%22+OR+%22fund+governance%22+OR+%22managerial+incentives%22%29+AND+%28%22behavioral+finance%22+OR+%22overconfidence%22+OR+%22sentiment%22+OR+%22herding%22+OR+%22reaching+for+yield%22+OR+%22machine+learning%22+OR+%22artificial+intelligence%22+OR+%22big+data%22+OR+%22text+analysis%22+OR+%22portfolio+optimization%22%29&facet-journal-id=41260&search-within=Journal&sortBy=relevance",
+  "returned": 20,
+  "checked_at": "2026-11-22T11:41:14+0100",
+  "search_id": "f2317f85456bd727"
+}

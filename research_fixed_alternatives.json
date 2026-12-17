@@ -1,0 +1,1642 @@
+[
+  {
+    "doi": "10.1093/rfs/hhx132",
+    "title": "Reaching for Yield in Corporate Bond Mutual Funds",
+    "authors": [
+      "Jaewon Choi",
+      "Mathias Kronlund"
+    ],
+    "year": 2018,
+    "journal": "Review of Financial Studies",
+    "volume": "31",
+    "issue": "5",
+    "pages": "1930-1965",
+    "primary_cluster": "05_FixedIncome_Liquiditaet",
+    "themes": [
+      "Liquiditätsmanagement",
+      "Rücknahmerisiko",
+      "Rentenfonds"
+    ],
+    "asset_classes": [
+      "Unternehmensanleihen",
+      "Fixed Income"
+    ],
+    "abstract_de": "US-Unternehmensanleihefonds erhöhen ihre Renditen und Zuflüsse, indem sie Anleihen mit höheren Renditen als der Benchmark halten; besonders ausgeprägt ist dies bei niedrigen Zinsen. Nach Risikobereinigung fallen die Ergebnisse dieser Strategie jedoch häufig negativ aus; geringere Kassenbestände und illiquidere Anlagen erhöhen zudem das Rücknahmerisiko.",
+    "source_url": "https://academic.oup.com/rfs/article/31/5/1930/4630264",
+    "metadata_source": "https://api.crossref.org/works/10.1093/rfs/hhx132",
+    "legal_OA_pdf_url": null,
+    "candidate_only": false,
+    "fernuni_inventory_status": "Vollzugriff",
+    "fernuni_inventory_note": "HTML-Volltext-Stichprobe 2026 erreichbar; PDF-Abruf technisch noch unbestätigt",
+    "abstract_source_url": "https://academic.oup.com/rfs/article/31/5/1930/4630264"
+  },
+  {
+    "doi": "10.1017/s0022109020000460",
+    "title": "Dynamic Liquidity Management by Corporate Bond Mutual Funds",
+    "authors": [
+      "Hao Jiang",
+      "Dan Li",
+      "Ashley Wang"
+    ],
+    "year": 2021,
+    "journal": "Journal of Financial and Quantitative Analysis",
+    "volume": "56",
+    "issue": "5",
+    "pages": "1622-1652",
+    "primary_cluster": "05_FixedIncome_Liquiditaet",
+    "themes": [
+      "Liquiditätsmanagement",
+      "Rücknahmerisiko",
+      "Rentenfonds"
+    ],
+    "asset_classes": [
+      "Unternehmensanleihen",
+      "Fixed Income"
+    ],
+    "abstract_de": "Unternehmensanleihefonds bedienen Rückgaben in ruhigen Marktphasen überwiegend durch den Verkauf liquider Anlagen. Bei hoher Unsicherheit verkaufen sie liquide und illiquide Bestände eher proportional; die resultierenden Verkäufe von Unternehmensanleihen erzeugen Preisdruck und spätere Renditeumkehrungen.",
+    "source_url": "https://www.cambridge.org/core/product/identifier/S0022109020000460/type/journal_article",
+    "metadata_source": "https://api.crossref.org/works/10.1017/s0022109020000460",
+    "legal_OA_pdf_url": null,
+    "candidate_only": false,
+    "fernuni_inventory_status": "Vollzugriff",
+    "fernuni_inventory_note": "Lizenz nachgewiesen; Journal-Zugang technisch manuell zu prüfen",
+    "abstract_source_url": "https://www.cambridge.org/core/product/identifier/S0022109020000460/type/journal_article"
+  },
+  {
+    "doi": "10.1093/rfs/hhaa145",
+    "title": "When Selling Becomes Viral: Disruptions in Debt Markets in the COVID-19 Crisis and the Fed’s Response",
+    "authors": [
+      "Valentin Haddad",
+      "Alan Moreira",
+      "Tyler Muir"
+    ],
+    "year": 2021,
+    "journal": "Review of Financial Studies",
+    "volume": "34",
+    "issue": "11",
+    "pages": "5309-5351",
+    "primary_cluster": "05_FixedIncome_Liquiditaet",
+    "themes": [
+      "Liquiditätsmanagement",
+      "Rücknahmerisiko",
+      "Rentenfonds"
+    ],
+    "asset_classes": [
+      "Unternehmensanleihen",
+      "Fixed Income"
+    ],
+    "abstract_de": "Die Studie dokumentiert starke Preisverwerfungen an den Anleihemärkten während der COVID-19-Krise, insbesondere bei vergleichsweise sicheren Unternehmensanleihen und zugehörigen ETFs. Die Ankündigung von Anleihekäufen der Federal Reserve beseitigte diese Verwerfungen weitgehend; die Befunde sprechen für akuten Liquiditätsbedarf bestimmter Anlegergruppen einschließlich Investmentfonds.",
+    "source_url": "https://academic.oup.com/rfs/article/34/11/5309/6123759",
+    "metadata_source": "https://api.crossref.org/works/10.1093/rfs/hhaa145",
+    "legal_OA_pdf_url": null,
+    "candidate_only": false,
+    "fernuni_inventory_status": "Vollzugriff",
+    "fernuni_inventory_note": "HTML-Volltext-Stichprobe 2026 erreichbar; PDF-Abruf technisch noch unbestätigt",
+    "abstract_source_url": "https://academic.oup.com/rfs/article/34/11/5309/6123759"
+  },
+  {
+    "doi": "10.1093/rfs/hhac007",
+    "title": "Mutual Fund Liquidity Transformation and Reverse Flight to Liquidity",
+    "authors": [
+      "Yiming Ma",
+      "Kairong Xiao",
+      "Yao Zeng"
+    ],
+    "year": 2022,
+    "journal": "Review of Financial Studies",
+    "volume": "35",
+    "issue": "10",
+    "pages": "4674-4711",
+    "primary_cluster": "05_FixedIncome_Liquiditaet",
+    "themes": [
+      "Liquiditätsmanagement",
+      "Rücknahmerisiko",
+      "Rentenfonds"
+    ],
+    "asset_classes": [
+      "Unternehmensanleihen",
+      "Fixed Income"
+    ],
+    "abstract_de": "Abflüsse aus Rentenfonds während der COVID-19-Krise wurden durch deren Liquiditätstransformation verstärkt. Die Fonds verkauften zuerst besonders liquide Anlagen einschließlich Staatsanleihen und hochwertiger Unternehmensanleihen und trugen dadurch erheblich zum Preisdruck in diesen Märkten bei.",
+    "source_url": "https://academic.oup.com/rfs/article/35/10/4674/6525246",
+    "metadata_source": "https://api.crossref.org/works/10.1093/rfs/hhac007",
+    "legal_OA_pdf_url": null,
+    "candidate_only": false,
+    "fernuni_inventory_status": "Vollzugriff",
+    "fernuni_inventory_note": "HTML-Volltext-Stichprobe 2026 erreichbar; PDF-Abruf technisch noch unbestätigt",
+    "abstract_source_url": "https://academic.oup.com/rfs/article/35/10/4674/6525246"
+  },
+  {
+    "doi": "10.1111/j.1540-6261.2009.01500.x",
+    "title": "Do Hedge Fund Managers Misreport Returns? Evidence from the Pooled Distribution",
+    "authors": [
+      "NICOLAS P.B. BOLLEN",
+      "VERONIKA K. POOL"
+    ],
+    "year": 2009,
+    "journal": "Journal of Finance",
+    "volume": "64",
+    "issue": "5",
+    "pages": "2257-2288",
+    "primary_cluster": "06_HedgeFunds_Alternatives",
+    "themes": [
+      "Hedgefonds",
+      "Risikobereinigte Performance",
+      "Managerentscheidungen"
+    ],
+    "asset_classes": [
+      "Hedgefonds",
+      "Alternative Anlagen"
+    ],
+    "abstract_de": "In der gemeinsamen Verteilung monatlicher Hedgefondsrenditen treten deutlich mehr kleine Gewinne als kleine Verluste auf. Das Muster verschwindet im Umfeld von Prüfungen und bei zweimonatigen Renditen, was auf teilweise vorübergehend überhöht ausgewiesene Renditen hindeutet.",
+    "source_url": "https://onlinelibrary.wiley.com/doi/10.1111/j.1540-6261.2009.01500.x",
+    "metadata_source": "https://api.crossref.org/works/10.1111/j.1540-6261.2009.01500.x",
+    "legal_OA_pdf_url": null,
+    "candidate_only": false,
+    "fernuni_inventory_status": "Vollzugriff",
+    "fernuni_inventory_note": "PDFs im Test_JF bereits erfolgreich geprüft",
+    "abstract_source_url": "https://onlinelibrary.wiley.com/doi/10.1111/j.1540-6261.2009.01500.x"
+  },
+  {
+    "doi": "10.1111/j.1540-6261.2009.01455.x",
+    "title": "Hedge Fund Risk Dynamics: Implications for Performance Appraisal",
+    "authors": [
+      "NICOLAS P.B. BOLLEN",
+      "ROBERT E. WHALEY"
+    ],
+    "year": 2009,
+    "journal": "Journal of Finance",
+    "volume": "64",
+    "issue": "2",
+    "pages": "985-1035",
+    "primary_cluster": "06_HedgeFunds_Alternatives",
+    "themes": [
+      "Hedgefonds",
+      "Risikobereinigte Performance",
+      "Managerentscheidungen"
+    ],
+    "asset_classes": [
+      "Hedgefonds",
+      "Alternative Anlagen"
+    ],
+    "abstract_de": "Die Leistungsbewertung von Hedgefonds kann verzerrt sein, wenn zeitlich konstante Risikofaktorexpositionen unterstellt werden. Die Autoren verwenden ein Regressionsmodell mit strukturellen Wechselpunkten und zeigen an lebenden und geschlossenen Fonds, wie variable Risikopositionen die Alpha-Schätzung verändern.",
+    "source_url": "https://onlinelibrary.wiley.com/doi/10.1111/j.1540-6261.2009.01455.x",
+    "metadata_source": "https://api.crossref.org/works/10.1111/j.1540-6261.2009.01455.x",
+    "legal_OA_pdf_url": null,
+    "candidate_only": false,
+    "fernuni_inventory_status": "Vollzugriff",
+    "fernuni_inventory_note": "PDFs im Test_JF bereits erfolgreich geprüft",
+    "abstract_source_url": "https://onlinelibrary.wiley.com/doi/10.1111/j.1540-6261.2009.01455.x"
+  },
+  {
+    "doi": "10.1111/jofi.12008",
+    "title": "On the High‐Frequency Dynamics of Hedge Fund Risk Exposures",
+    "authors": [
+      "ANDREW J. PATTON",
+      "TARUN RAMADORAI"
+    ],
+    "year": 2013,
+    "journal": "Journal of Finance",
+    "volume": "68",
+    "issue": "2",
+    "pages": "597-635",
+    "primary_cluster": "06_HedgeFunds_Alternatives",
+    "themes": [
+      "Hedgefonds",
+      "Risikobereinigte Performance",
+      "Managerentscheidungen"
+    ],
+    "asset_classes": [
+      "Hedgefonds",
+      "Alternative Anlagen"
+    ],
+    "abstract_de": "Die Autoren entwickeln ein Verfahren zur Schätzung von Hedgefondsrisiken mithilfe höherfrequenter Zustandsvariablen. Die Faktorpositionen verändern sich auch innerhalb eines Monats; diese Änderungen beruhen hauptsächlich auf aktiven Umschichtungen und sind für Hedgefonds bedeutender als für Publikumsfonds.",
+    "source_url": "https://onlinelibrary.wiley.com/doi/10.1111/jofi.12008",
+    "metadata_source": "https://api.crossref.org/works/10.1111/jofi.12008",
+    "legal_OA_pdf_url": null,
+    "candidate_only": false,
+    "fernuni_inventory_status": "Vollzugriff",
+    "fernuni_inventory_note": "PDFs im Test_JF bereits erfolgreich geprüft",
+    "abstract_source_url": "https://onlinelibrary.wiley.com/doi/10.1111/jofi.12008"
+  },
+  {
+    "doi": "10.1111/j.1540-6261.2009.01550.x",
+    "title": "Performance and Persistence in Institutional Investment Management",
+    "authors": [
+      "JEFFREY A. BUSSE",
+      "AMIT GOYAL",
+      "SUNIL WAHAL"
+    ],
+    "year": 2010,
+    "journal": "Journal of Finance",
+    "volume": "65",
+    "issue": "2",
+    "pages": "765-790",
+    "primary_cluster": "03_FundFlows_Anlegerverhalten",
+    "themes": [
+      "Institutionelle Anleger",
+      "Fondsflüsse",
+      "Managerauswahl"
+    ],
+    "asset_classes": [
+      "Aktienfonds",
+      "Institutionelle Mandate"
+    ],
+    "abstract_de": "Eine Datenbasis aktiver institutioneller US-Aktienmandate ohne Überlebensverzerrung zeigt im Durchschnitt keine statistisch gesicherten risikobereinigten Überrenditen. Die Persistenz früherer Leistungen ist nach Berücksichtigung von Momentum gering bis nicht nachweisbar.",
+    "source_url": "https://onlinelibrary.wiley.com/doi/10.1111/j.1540-6261.2009.01550.x",
+    "metadata_source": "https://api.crossref.org/works/10.1111/j.1540-6261.2009.01550.x",
+    "legal_OA_pdf_url": null,
+    "candidate_only": false,
+    "fernuni_inventory_status": "Vollzugriff",
+    "fernuni_inventory_note": "PDFs im Test_JF bereits erfolgreich geprüft",
+    "abstract_source_url": "https://onlinelibrary.wiley.com/doi/10.1111/j.1540-6261.2009.01550.x"
+  },
+  {
+    "doi": "10.1111/jofi.12289",
+    "title": "Picking Winners? Investment Consultants’ Recommendations of Fund Managers",
+    "authors": [
+      "TIM JENKINSON",
+      "HOWARD JONES",
+      "JOSE VICENTE MARTINEZ"
+    ],
+    "year": 2016,
+    "journal": "Journal of Finance",
+    "volume": "71",
+    "issue": "5",
+    "pages": "2333-2370",
+    "primary_cluster": "03_FundFlows_Anlegerverhalten",
+    "themes": [
+      "Institutionelle Anleger",
+      "Fondsflüsse",
+      "Managerauswahl"
+    ],
+    "asset_classes": [
+      "Aktienfonds",
+      "Institutionelle Mandate"
+    ],
+    "abstract_de": "Empfehlungen von Investmentberatern beeinflussen die Zuflüsse in aktiv verwaltete US-Aktienfonds und beruhen stark auf qualitativen Merkmalen. Die empfohlenen Fonds liefern jedoch keine nachweisbare zusätzliche Performance, sodass die Empfehlungen keinen belegten Anlagewert schaffen.",
+    "source_url": "https://onlinelibrary.wiley.com/doi/10.1111/jofi.12289",
+    "metadata_source": "https://api.crossref.org/works/10.1111/jofi.12289",
+    "legal_OA_pdf_url": null,
+    "candidate_only": false,
+    "fernuni_inventory_status": "Vollzugriff",
+    "fernuni_inventory_note": "PDFs im Test_JF bereits erfolgreich geprüft",
+    "abstract_source_url": "https://onlinelibrary.wiley.com/doi/10.1111/jofi.12289"
+  },
+  {
+    "doi": "10.1093/rof/rfaa023",
+    "title": "The Persistence of Fee Dispersion among Mutual Funds",
+    "authors": [
+      "Michael J Cooper",
+      "Michael Halling",
+      "Wenhao Yang"
+    ],
+    "year": 2021,
+    "journal": "Review of Finance",
+    "volume": "25",
+    "issue": "2",
+    "pages": "365-402",
+    "primary_cluster": "03_FundFlows_Anlegerverhalten",
+    "themes": [
+      "Institutionelle Anleger",
+      "Fondsflüsse",
+      "Managerauswahl"
+    ],
+    "asset_classes": [
+      "Aktienfonds",
+      "Institutionelle Mandate"
+    ],
+    "abstract_de": "Die Untersuchung dokumentiert große, beständige Gebührenunterschiede zwischen Aktienfonds sowie einen negativen Zusammenhang zwischen Gebühren und Nettoperformance. Die berechneten Vermögensverluste der Anleger konzentrieren sich überwiegend auf teure Fonds.",
+    "source_url": "https://academic.oup.com/rof/article/25/2/365/5893491",
+    "metadata_source": "https://api.crossref.org/works/10.1093/rof/rfaa023",
+    "legal_OA_pdf_url": null,
+    "candidate_only": false,
+    "fernuni_inventory_status": "Vollzugriff",
+    "fernuni_inventory_note": "HTML-Volltext-Stichprobe 2026 erreichbar; PDF-Abruf technisch noch unbestätigt",
+    "abstract_source_url": "https://academic.oup.com/rof/article/25/2/365/5893491"
+  },
+  {
+    "doi": "10.1093/rfs/hhg044",
+    "title": "Risks and Portfolio Decisions Involving Hedge Funds",
+    "authors": [
+      "Vikas Agarwal",
+      "Narayan Y. Naik"
+    ],
+    "year": 2004,
+    "journal": "Review of Financial Studies",
+    "volume": "17",
+    "issue": "1",
+    "pages": "63-98",
+    "primary_cluster": "06_HedgeFunds_Alternatives",
+    "themes": [
+      "Hedgefonds",
+      "Risikobereinigte Performance",
+      "Managerentscheidungen"
+    ],
+    "asset_classes": [
+      "Hedgefonds",
+      "Alternative Anlagen"
+    ],
+    "abstract_de": "Die Studie modelliert systematische Hedgefondsrisiken mithilfe passiver Anlagen und optionsbasierter Strategien. Viele aktienorientierte Strategien ähneln einer verkauften Put-Option und tragen erhebliche Verlustrisiken in schlechten Marktphasen, die eine reine Mittelwert-Varianz-Analyse unterschätzt.",
+    "source_url": "https://academic.oup.com/rfs/article-lookup/doi/10.1093/rfs/hhg044",
+    "metadata_source": "https://api.crossref.org/works/10.1093/rfs/hhg044",
+    "legal_OA_pdf_url": null,
+    "candidate_only": false,
+    "fernuni_inventory_status": "Vollzugriff",
+    "fernuni_inventory_note": "HTML-Volltext-Stichprobe 2026 erreichbar; PDF-Abruf technisch noch unbestätigt",
+    "abstract_source_url": "https://academic.oup.com/rfs/article-lookup/doi/10.1093/rfs/hhg044"
+  },
+  {
+    "doi": "10.1016/j.jfineco.2005.12.009",
+    "title": "Do hedge funds deliver alpha? A Bayesian and bootstrap analysis",
+    "authors": [
+      "R KOSOWSKI",
+      "N NAIK",
+      "M TEO"
+    ],
+    "year": 2007,
+    "journal": "Journal of Financial Economics",
+    "volume": "84",
+    "issue": "1",
+    "pages": "229-264",
+    "primary_cluster": "06_HedgeFunds_Alternatives",
+    "themes": [
+      "Hedgefonds",
+      "Risikobereinigte Performance",
+      "Managerentscheidungen"
+    ],
+    "asset_classes": [
+      "Hedgefonds",
+      "Alternative Anlagen"
+    ],
+    "abstract_de": "Bootstrap-Tests deuten darauf hin, dass die besten Hedgefondsergebnisse nicht allein durch Zufall erklärt werden können und über jährliche Horizonte teilweise fortbestehen. Bayessche Alpha-Schätzungen verbessern die Vorhersage künftiger Performance gegenüber konventionellen Regressionsschätzungen.",
+    "source_url": "https://linkinghub.elsevier.com/retrieve/pii/S0304405X06002017",
+    "metadata_source": "https://api.crossref.org/works/10.1016/j.jfineco.2005.12.009",
+    "legal_OA_pdf_url": null,
+    "candidate_only": false,
+    "fernuni_inventory_status": "Vollzugriff",
+    "fernuni_inventory_note": "ScienceDirect erkennt Universitätsbibliothek Hagen",
+    "abstract_source_url": "https://linkinghub.elsevier.com/retrieve/pii/S0304405X06002017"
+  },
+  {
+    "doi": "10.1111/j.1540-6261.2008.01374.x",
+    "title": "Hedge Funds: Performance, Risk, and Capital Formation",
+    "authors": [
+      "WILLIAM FUNG",
+      "DAVID A. HSIEH",
+      "NARAYAN Y. NAIK",
+      "TARUN RAMADORAI"
+    ],
+    "year": 2008,
+    "journal": "Journal of Finance",
+    "volume": "63",
+    "issue": "4",
+    "pages": "1777-1803",
+    "primary_cluster": "06_HedgeFunds_Alternatives",
+    "themes": [
+      "Hedgefonds",
+      "Risikobereinigte Performance",
+      "Managerentscheidungen"
+    ],
+    "asset_classes": [
+      "Hedgefonds",
+      "Alternative Anlagen"
+    ],
+    "abstract_de": "Eine umfassende Dachhedgefondsstichprobe zeigt, dass nur eine Teilgruppe dauerhaft Alpha erwirtschaftet. Diese Fonds überleben häufiger und erhalten stabilere Mittelzuflüsse, deren Größenwachstum die künftige Alpha-Erzeugung allerdings erschwert.",
+    "source_url": "https://onlinelibrary.wiley.com/doi/10.1111/j.1540-6261.2008.01374.x",
+    "metadata_source": "https://api.crossref.org/works/10.1111/j.1540-6261.2008.01374.x",
+    "legal_OA_pdf_url": null,
+    "candidate_only": false,
+    "fernuni_inventory_status": "Vollzugriff",
+    "fernuni_inventory_note": "PDFs im Test_JF bereits erfolgreich geprüft",
+    "abstract_source_url": "https://onlinelibrary.wiley.com/doi/10.1111/j.1540-6261.2008.01374.x"
+  },
+  {
+    "doi": "10.1111/j.1540-6261.2009.01499.x",
+    "title": "Role of Managerial Incentives and Discretion in Hedge Fund Performance",
+    "authors": [
+      "VIKAS AGARWAL",
+      "NAVEEN D. DANIEL",
+      "NARAYAN Y. NAIK"
+    ],
+    "year": 2009,
+    "journal": "Journal of Finance",
+    "volume": "64",
+    "issue": "5",
+    "pages": "2221-2256",
+    "primary_cluster": "06_HedgeFunds_Alternatives",
+    "themes": [
+      "Hedgefonds",
+      "Risikobereinigte Performance",
+      "Managerentscheidungen"
+    ],
+    "asset_classes": [
+      "Hedgefonds",
+      "Alternative Anlagen"
+    ],
+    "abstract_de": "Stärkere erfolgsabhängige Anreize, eigene Kapitalbeteiligung der Manager und High-Water-Marks stehen mit besserer Hedgefondsperformance in Zusammenhang. Auch längere Kapitalbindungen und Rückgabefristen sind mit besseren Ergebnissen verbunden; die Höhe des nominalen Erfolgsgebührensatzes allein erklärt die Performance nicht.",
+    "source_url": "https://onlinelibrary.wiley.com/doi/10.1111/j.1540-6261.2009.01499.x",
+    "metadata_source": "https://api.crossref.org/works/10.1111/j.1540-6261.2009.01499.x",
+    "legal_OA_pdf_url": null,
+    "candidate_only": false,
+    "fernuni_inventory_status": "Vollzugriff",
+    "fernuni_inventory_note": "PDFs im Test_JF bereits erfolgreich geprüft",
+    "abstract_source_url": "https://onlinelibrary.wiley.com/doi/10.1111/j.1540-6261.2009.01499.x"
+  },
+  {
+    "doi": "10.1016/j.jfineco.2005.11.001",
+    "title": "Share restrictions and asset pricing: Evidence from the hedge fund industry",
+    "authors": [
+      "George O. Aragon"
+    ],
+    "year": 2007,
+    "journal": "Journal of Financial Economics",
+    "volume": "83",
+    "issue": "1",
+    "pages": "33-58",
+    "primary_cluster": "06_HedgeFunds_Alternatives",
+    "themes": [
+      "Hedgefonds",
+      "Risikobereinigte Performance",
+      "Managerentscheidungen"
+    ],
+    "asset_classes": [
+      "Hedgefonds",
+      "Alternative Anlagen"
+    ],
+    "abstract_de": "Hedgefonds mit Rückgabebeschränkungen erzielen höhere Überschussrenditen als Fonds ohne entsprechende Bindungsfristen. Nach Kontrolle dieser Beschränkungen verschwindet ein großer Teil des gemessenen Alphas, was für eine Entschädigung für Illiquidität und die effizientere Verwaltung illiquider Anlagen spricht.",
+    "source_url": "https://linkinghub.elsevier.com/retrieve/pii/S0304405X06001425",
+    "metadata_source": "https://api.crossref.org/works/10.1016/j.jfineco.2005.11.001",
+    "legal_OA_pdf_url": null,
+    "candidate_only": false,
+    "fernuni_inventory_status": "Vollzugriff",
+    "fernuni_inventory_note": "ScienceDirect erkennt Universitätsbibliothek Hagen",
+    "abstract_source_url": "https://linkinghub.elsevier.com/retrieve/pii/S0304405X06001425"
+  },
+  {
+    "doi": "10.1016/j.jfineco.2011.10.004",
+    "title": "Hedge funds as liquidity providers: Evidence from the Lehman bankruptcy",
+    "authors": [
+      "George O. Aragon",
+      "Philip E. Strahan"
+    ],
+    "year": 2012,
+    "journal": "Journal of Financial Economics",
+    "volume": "103",
+    "issue": "3",
+    "pages": "570-587",
+    "primary_cluster": "06_HedgeFunds_Alternatives",
+    "themes": [
+      "Hedgefonds",
+      "Risikobereinigte Performance",
+      "Managerentscheidungen"
+    ],
+    "asset_classes": [
+      "Hedgefonds",
+      "Alternative Anlagen"
+    ],
+    "abstract_de": "Die Insolvenz von Lehman Brothers dient als exogener Finanzierungsschock für dessen Hedgefondskunden. Deren eingeschränkte Handelsfähigkeit und erhöhte Ausfallhäufigkeit gehen mit einem stärkeren Liquiditätsrückgang in den von ihnen gehaltenen Aktien einher und zeigen die Bedeutung von Hedgefonds als Liquiditätsanbieter.",
+    "source_url": "https://linkinghub.elsevier.com/retrieve/pii/S0304405X11002364",
+    "metadata_source": "https://api.crossref.org/works/10.1016/j.jfineco.2011.10.004",
+    "legal_OA_pdf_url": null,
+    "candidate_only": false,
+    "fernuni_inventory_status": "Vollzugriff",
+    "fernuni_inventory_note": "ScienceDirect erkennt Universitätsbibliothek Hagen",
+    "abstract_source_url": "https://linkinghub.elsevier.com/retrieve/pii/S0304405X11002364"
+  },
+  {
+    "doi": "10.1016/j.jfineco.2004.04.001",
+    "title": "An econometric model of serial correlation and illiquidity in hedge fund returns",
+    "authors": [
+      "Mila Getmansky",
+      "Andrew W. Lo",
+      "Igor Makarov"
+    ],
+    "year": 2004,
+    "journal": "Journal of Financial Economics",
+    "volume": "74",
+    "issue": "3",
+    "pages": "529-609",
+    "primary_cluster": "06_HedgeFunds_Alternatives",
+    "themes": [
+      "Hedgefonds",
+      "Risikobereinigte Performance",
+      "Managerentscheidungen"
+    ],
+    "asset_classes": [
+      "Hedgefonds",
+      "Alternative Anlagen"
+    ],
+    "abstract_de": "Die häufige Autokorrelation von Hedgefondsrenditen wird als Folge illiquider Anlagen und geglätteter Bewertungen untersucht. Ein ökonometrisches Glättungsmodell liefert korrigierte Risikokennzahlen und eine bereinigte Sharpe-Ratio; die geschätzten Glättungsmuster unterscheiden sich deutlich nach Strategie.",
+    "source_url": "https://linkinghub.elsevier.com/retrieve/pii/S0304405X04000698",
+    "metadata_source": "https://api.crossref.org/works/10.1016/j.jfineco.2004.04.001",
+    "legal_OA_pdf_url": null,
+    "candidate_only": false,
+    "fernuni_inventory_status": "Vollzugriff",
+    "fernuni_inventory_note": "ScienceDirect erkennt Universitätsbibliothek Hagen",
+    "abstract_source_url": "https://linkinghub.elsevier.com/retrieve/pii/S0304405X04000698"
+  },
+  {
+    "doi": "10.1016/j.jfineco.2010.05.001",
+    "title": "Liquidity risk and the cross-section of hedge-fund returns",
+    "authors": [
+      "Ronnie Sadka"
+    ],
+    "year": 2010,
+    "journal": "Journal of Financial Economics",
+    "volume": "98",
+    "issue": "1",
+    "pages": "54-71",
+    "primary_cluster": "06_HedgeFunds_Alternatives",
+    "themes": [
+      "Hedgefonds",
+      "Risikobereinigte Performance",
+      "Managerentscheidungen"
+    ],
+    "asset_classes": [
+      "Hedgefonds",
+      "Alternative Anlagen"
+    ],
+    "abstract_de": "Die Sensitivität gegenüber unerwarteten Änderungen der Marktliquidität erklärt einen wesentlichen Teil der Renditeunterschiede zwischen Hedgefonds. Fonds mit hohem Liquiditätsrisiko erzielen im Normalfall höhere spätere Renditen, erleiden während Liquiditätskrisen aber starke Verluste.",
+    "source_url": "https://linkinghub.elsevier.com/retrieve/pii/S0304405X10001133",
+    "metadata_source": "https://api.crossref.org/works/10.1016/j.jfineco.2010.05.001",
+    "legal_OA_pdf_url": null,
+    "candidate_only": false,
+    "fernuni_inventory_status": "Vollzugriff",
+    "fernuni_inventory_note": "ScienceDirect erkennt Universitätsbibliothek Hagen",
+    "abstract_source_url": "https://linkinghub.elsevier.com/retrieve/pii/S0304405X10001133"
+  },
+  {
+    "doi": "10.1016/j.jfineco.2010.11.003",
+    "title": "The liquidity risk of liquid hedge funds",
+    "authors": [
+      "Melvyn Teo"
+    ],
+    "year": 2011,
+    "journal": "Journal of Financial Economics",
+    "volume": "100",
+    "issue": "1",
+    "pages": "24-44",
+    "primary_cluster": "06_HedgeFunds_Alternatives",
+    "themes": [
+      "Hedgefonds",
+      "Risikobereinigte Performance",
+      "Managerentscheidungen"
+    ],
+    "asset_classes": [
+      "Hedgefonds",
+      "Alternative Anlagen"
+    ],
+    "abstract_de": "Selbst Hedgefonds mit günstigen Rückgabebedingungen können erhebliche Liquiditätsrisiken tragen. Mittelzuflüsse stehen bei diesen Fonds mit späterer Performance in Zusammenhang; die Wirkung ist bei illiquiden Portfolios und angespannten Markt- oder Finanzierungsbedingungen stärker.",
+    "source_url": "https://linkinghub.elsevier.com/retrieve/pii/S0304405X10002771",
+    "metadata_source": "https://api.crossref.org/works/10.1016/j.jfineco.2010.11.003",
+    "legal_OA_pdf_url": null,
+    "candidate_only": false,
+    "fernuni_inventory_status": "Vollzugriff",
+    "fernuni_inventory_note": "ScienceDirect erkennt Universitätsbibliothek Hagen",
+    "abstract_source_url": "https://linkinghub.elsevier.com/retrieve/pii/S0304405X10002771"
+  },
+  {
+    "doi": "10.1016/j.jfineco.2011.01.003",
+    "title": "Higher risk, lower returns: What hedge fund investors really earn",
+    "authors": [
+      "Ilia D. Dichev",
+      "Gwen Yu"
+    ],
+    "year": 2011,
+    "journal": "Journal of Financial Economics",
+    "volume": "100",
+    "issue": "2",
+    "pages": "248-263",
+    "primary_cluster": "06_HedgeFunds_Alternatives",
+    "themes": [
+      "Hedgefonds",
+      "Risikobereinigte Performance",
+      "Managerentscheidungen"
+    ],
+    "asset_classes": [
+      "Hedgefonds",
+      "Alternative Anlagen"
+    ],
+    "abstract_de": "Kapitalgewichtete Renditen von Hedgefondsanlegern liegen deutlich unter den zeitgewichteten Fondsrenditen. Unter Berücksichtigung des Zeitpunkts der Ein- und Auszahlungen ist das tatsächlich realisierte Anlegeralpha nahe null.",
+    "source_url": "https://linkinghub.elsevier.com/retrieve/pii/S0304405X1100016X",
+    "metadata_source": "https://api.crossref.org/works/10.1016/j.jfineco.2011.01.003",
+    "legal_OA_pdf_url": null,
+    "candidate_only": false,
+    "fernuni_inventory_status": "Vollzugriff",
+    "fernuni_inventory_note": "ScienceDirect erkennt Universitätsbibliothek Hagen",
+    "abstract_source_url": "https://linkinghub.elsevier.com/retrieve/pii/S0304405X1100016X"
+  },
+  {
+    "doi": "10.2469/faj.v60.n5.2657",
+    "title": "Hedge Fund Benchmarks: A Risk-Based Approach",
+    "authors": [
+      "William Fung",
+      "David A. Hsieh"
+    ],
+    "year": 2004,
+    "journal": "Financial Analysts Journal",
+    "volume": "60",
+    "issue": "5",
+    "pages": "65-80",
+    "primary_cluster": "06_HedgeFunds_Alternatives",
+    "themes": [
+      "Hedgefonds",
+      "Risikobereinigte Performance",
+      "Managerentscheidungen"
+    ],
+    "asset_classes": [
+      "Hedgefonds",
+      "Alternative Anlagen"
+    ],
+    "abstract_de": "Die Autoren entwickeln ein Modell zur Bewertung von Hedgefonds mithilfe beobachtbarer, anlagebasierter Risikofaktoren. Sieben Faktoren erklären einen großen Teil der monatlichen Renditeschwankungen diversifizierter Hedgefondsportfolios und liefern einen gemeinsamen Rahmen für Benchmarkvergleiche.",
+    "source_url": "https://www.tandfonline.com/doi/full/10.2469/faj.v60.n5.2657",
+    "metadata_source": "https://api.crossref.org/works/10.2469/faj.v60.n5.2657",
+    "legal_OA_pdf_url": null,
+    "candidate_only": false,
+    "fernuni_inventory_status": "Vollzugriff",
+    "fernuni_inventory_note": "Verlagsseite: Access provided by FernUniversitaet",
+    "abstract_source_url": "https://www.tandfonline.com/doi/full/10.2469/faj.v60.n5.2657"
+  },
+  {
+    "doi": "10.1016/j.jfineco.2025.104017",
+    "title": "LTCM Redux? Hedge fund Treasury trading, funding fragility, and risk constraints",
+    "authors": [
+      "Mathias S. Kruttli",
+      "Phillip J. Monin",
+      "Lubomir Petrasek",
+      "Sumudu W. Watugala"
+    ],
+    "year": 2025,
+    "journal": "Journal of Financial Economics",
+    "volume": "169",
+    "issue": "",
+    "pages": "104017",
+    "primary_cluster": "06_HedgeFunds_Alternatives",
+    "themes": [
+      "Hedgefonds",
+      "Risikobereinigte Performance",
+      "Managerentscheidungen"
+    ],
+    "asset_classes": [
+      "Hedgefonds",
+      "Alternative Anlagen"
+    ],
+    "abstract_de": "Regulatorische Meldedaten zeigen, dass Treasury-Arbitragefonds im Marktstress von 2020 ihre Positionen reduzierten und Liquidität aufbauten, obwohl Finanzierung und Rückgaben vergleichsweise stabil blieben. Interne Risikolimits und vorsorgliche Liquiditätshaltung können die Marktinstabilität daher auch ohne gleichzeitigen Zusammenbruch der Fremdfinanzierung verstärken.",
+    "source_url": "https://linkinghub.elsevier.com/retrieve/pii/S0304405X2500025X",
+    "metadata_source": "https://api.crossref.org/works/10.1016/j.jfineco.2025.104017",
+    "legal_OA_pdf_url": null,
+    "candidate_only": false,
+    "fernuni_inventory_status": "Vollzugriff",
+    "fernuni_inventory_note": "ScienceDirect erkennt Universitätsbibliothek Hagen",
+    "abstract_source_url": "https://linkinghub.elsevier.com/retrieve/pii/S0304405X2500025X"
+  },
+  {
+    "doi": "10.1287/mnsc.2014.2056",
+    "title": "Evaluating Hedge Funds with Pooled Benchmarks",
+    "authors": [
+      "Michael S. O’Doherty",
+      "N. E. Savin",
+      "Ashish Tiwari"
+    ],
+    "year": 2016,
+    "journal": "Management Science",
+    "volume": "62",
+    "issue": "1",
+    "pages": "69-89",
+    "primary_cluster": "06_HedgeFunds_Alternatives",
+    "themes": [
+      "Hedgefonds",
+      "Risikobereinigte Performance",
+      "Managerentscheidungen"
+    ],
+    "asset_classes": [
+      "Hedgefonds",
+      "Alternative Anlagen"
+    ],
+    "abstract_de": "Die Arbeit kombiniert mehrere Attributionsmodelle zu fondsindividuellen Hedgefondsbenchmarks, um Unsicherheit über das richtige Risikomodell zu berücksichtigen. Die Vorteile werden anhand einer laufenden Anlagestrategie, der Replikation von Hedgefonds und der Prognose von Fondsausfällen untersucht.",
+    "source_url": "https://pubsonline.informs.org/doi/10.1287/mnsc.2014.2056",
+    "metadata_source": "https://api.crossref.org/works/10.1287/mnsc.2014.2056",
+    "legal_OA_pdf_url": null,
+    "candidate_only": false,
+    "fernuni_inventory_status": "Vollzugriff",
+    "fernuni_inventory_note": "Direkter Verlagseintrag nicht lizenziert. EBSCO fordert zusätzliche FernUni-SSO-Anmeldung: manuell freizuschalten.",
+    "abstract_source_url": "https://pubsonline.informs.org/doi/10.1287/mnsc.2014.2056"
+  },
+  {
+    "doi": "10.1093/rfs/hhp007",
+    "title": "The Geography of Hedge Funds",
+    "authors": [
+      "Melvyn Teo"
+    ],
+    "year": 2009,
+    "journal": "Review of Financial Studies",
+    "volume": "22",
+    "issue": "9",
+    "pages": "3531-3561",
+    "primary_cluster": "06_HedgeFunds_Alternatives",
+    "themes": [
+      "Hedgefonds",
+      "Risikobereinigte Performance",
+      "Managerentscheidungen"
+    ],
+    "asset_classes": [
+      "Hedgefonds",
+      "Alternative Anlagen"
+    ],
+    "abstract_de": "Asienorientierte Hedgefonds mit einer physischen Präsenz in ihrer Anlageregion erzielen höhere risikobereinigte Renditen als weiter entfernte Fonds. Der lokale Informationsvorteil ist bei Schwellenländern und illiquiden Anlagen besonders ausgeprägt; entfernte Fonds können trotz schwächerer Performance leichter Kapital einwerben.",
+    "source_url": "https://academic.oup.com/rfs/article-lookup/doi/10.1093/rfs/hhp007",
+    "metadata_source": "https://api.crossref.org/works/10.1093/rfs/hhp007",
+    "legal_OA_pdf_url": null,
+    "candidate_only": false,
+    "fernuni_inventory_status": "Vollzugriff",
+    "fernuni_inventory_note": "HTML-Volltext-Stichprobe 2026 erreichbar; PDF-Abruf technisch noch unbestätigt",
+    "abstract_source_url": "https://academic.oup.com/rfs/article-lookup/doi/10.1093/rfs/hhp007"
+  },
+  {
+    "doi": "10.1093/rfs/hhr111",
+    "title": "Tournament Behavior in Hedge Funds: High-water Marks, Fund Liquidation, and Managerial Stake",
+    "authors": [
+      "George O. Aragon",
+      "Vikram Nanda"
+    ],
+    "year": 2012,
+    "journal": "Review of Financial Studies",
+    "volume": "25",
+    "issue": "3",
+    "pages": "937-974",
+    "primary_cluster": "06_HedgeFunds_Alternatives",
+    "themes": [
+      "Hedgefonds",
+      "Risikobereinigte Performance",
+      "Managerentscheidungen"
+    ],
+    "asset_classes": [
+      "Hedgefonds",
+      "Alternative Anlagen"
+    ],
+    "abstract_de": "Nach schlechter Performance erhöhen Hedgefondsmanager ihr Risiko weniger stark, wenn High-Water-Marks bestehen, eigenes Kapital investiert ist und eine unmittelbare Fondsschließung wenig wahrscheinlich ist. Vertragsgestaltung und Beteiligung der Manager begrenzen damit anreizgetriebene Risikoverschiebungen.",
+    "source_url": "https://academic.oup.com/rfs/article-lookup/doi/10.1093/rfs/hhr111",
+    "metadata_source": "https://api.crossref.org/works/10.1093/rfs/hhr111",
+    "legal_OA_pdf_url": null,
+    "candidate_only": false,
+    "fernuni_inventory_status": "Vollzugriff",
+    "fernuni_inventory_note": "HTML-Volltext-Stichprobe 2026 erreichbar; PDF-Abruf technisch noch unbestätigt",
+    "abstract_source_url": "https://academic.oup.com/rfs/article-lookup/doi/10.1093/rfs/hhr111"
+  },
+  {
+    "doi": "10.1016/j.jfineco.2017.06.006",
+    "title": "Tail risk in hedge funds: A unique view from portfolio holdings",
+    "authors": [
+      "Vikas Agarwal",
+      "Stefan Ruenzi",
+      "Florian Weigert"
+    ],
+    "year": 2017,
+    "journal": "Journal of Financial Economics",
+    "volume": "125",
+    "issue": "3",
+    "pages": "610-636",
+    "primary_cluster": "06_HedgeFunds_Alternatives",
+    "themes": [
+      "Hedgefonds",
+      "Risikobereinigte Performance",
+      "Managerentscheidungen"
+    ],
+    "asset_classes": [
+      "Hedgefonds",
+      "Alternative Anlagen"
+    ],
+    "abstract_de": "Ein neues Maß systematischen Extremverlustrisikos erklärt Renditeunterschiede zwischen aktienorientierten Hedgefonds. Aktien- und Optionspositionen, Verschuldung und Finanzierungsschocks bestimmen dieses Risiko; einige Fonds reduzierten ihre Exposition bereits vor der Finanzkrise.",
+    "source_url": "https://linkinghub.elsevier.com/retrieve/pii/S0304405X1730123X",
+    "metadata_source": "https://api.crossref.org/works/10.1016/j.jfineco.2017.06.006",
+    "legal_OA_pdf_url": null,
+    "candidate_only": false,
+    "fernuni_inventory_status": "Vollzugriff",
+    "fernuni_inventory_note": "ScienceDirect erkennt Universitätsbibliothek Hagen",
+    "abstract_source_url": "https://linkinghub.elsevier.com/retrieve/pii/S0304405X1730123X"
+  },
+  {
+    "doi": "10.1016/j.jfineco.2016.11.007",
+    "title": "Investor flows and fragility in corporate bond funds",
+    "authors": [
+      "Itay Goldstein",
+      "Hao Jiang",
+      "David T. Ng"
+    ],
+    "year": 2017,
+    "journal": "Journal of Financial Economics",
+    "volume": "126",
+    "issue": "3",
+    "pages": "592-613",
+    "primary_cluster": "05_FixedIncome_Liquiditaet",
+    "themes": [
+      "Liquiditätsmanagement",
+      "Rücknahmerisiko",
+      "Rentenfonds"
+    ],
+    "asset_classes": [
+      "Unternehmensanleihen",
+      "Fixed Income"
+    ],
+    "abstract_de": "Unternehmensanleihefonds weisen einen konkaven Zusammenhang zwischen vergangener Performance und Mittelbewegungen auf: Schlechte Ergebnisse lösen stärkere Abflüsse aus als gute Ergebnisse entsprechende Zuflüsse. Diese Asymmetrie nimmt bei illiquiden Fondsbeständen und geringer Marktliquidität zu und spricht für einen Vorteil früh aussteigender Anleger.",
+    "source_url": "https://linkinghub.elsevier.com/retrieve/pii/S0304405X17302325",
+    "metadata_source": "https://api.crossref.org/works/10.1016/j.jfineco.2016.11.007",
+    "legal_OA_pdf_url": null,
+    "candidate_only": false,
+    "fernuni_inventory_status": "Vollzugriff",
+    "fernuni_inventory_note": "ScienceDirect erkennt Universitätsbibliothek Hagen",
+    "abstract_source_url": "https://linkinghub.elsevier.com/retrieve/pii/S0304405X17302325"
+  },
+  {
+    "doi": "10.1016/j.jfineco.2010.03.016",
+    "title": "Payoff complementarities and financial fragility: Evidence from mutual fund outflows",
+    "authors": [
+      "Qi Chen",
+      "Itay Goldstein",
+      "Wei Jiang"
+    ],
+    "year": 2010,
+    "journal": "Journal of Financial Economics",
+    "volume": "97",
+    "issue": "2",
+    "pages": "239-262",
+    "primary_cluster": "05_FixedIncome_Liquiditaet",
+    "themes": [
+      "Liquiditätsmanagement",
+      "Rücknahmerisiko",
+      "Rentenfonds"
+    ],
+    "asset_classes": [
+      "Unternehmensanleihen",
+      "Fixed Income"
+    ],
+    "abstract_de": "Bei Fonds mit illiquiden Anlagen reagieren Rückgaben stärker auf schlechte vergangene Ergebnisse. Das Muster verschwindet weitgehend bei einer von großen Anlegern dominierten Eigentümerstruktur und stützt die Erklärung, dass strategische Komplementaritäten unter Anlegern die Fragilität erhöhen.",
+    "source_url": "https://linkinghub.elsevier.com/retrieve/pii/S0304405X10000759",
+    "metadata_source": "https://api.crossref.org/works/10.1016/j.jfineco.2010.03.016",
+    "legal_OA_pdf_url": null,
+    "candidate_only": false,
+    "fernuni_inventory_status": "Vollzugriff",
+    "fernuni_inventory_note": "ScienceDirect erkennt Universitätsbibliothek Hagen",
+    "abstract_source_url": "https://linkinghub.elsevier.com/retrieve/pii/S0304405X10000759"
+  },
+  {
+    "doi": "10.1016/j.jfineco.2011.05.011",
+    "title": "The role of institutional investors in propagating the crisis of 2007–2008",
+    "authors": [
+      "Alberto Manconi",
+      "Massimo Massa",
+      "Ayako Yasuda"
+    ],
+    "year": 2012,
+    "journal": "Journal of Financial Economics",
+    "volume": "104",
+    "issue": "3",
+    "pages": "491-518",
+    "primary_cluster": "05_FixedIncome_Liquiditaet",
+    "themes": [
+      "Liquiditätsmanagement",
+      "Rücknahmerisiko",
+      "Rentenfonds"
+    ],
+    "asset_classes": [
+      "Unternehmensanleihen",
+      "Fixed Income"
+    ],
+    "abstract_de": "Als verbriefte Forderungen 2007 illiquide wurden, verkauften betroffene Investmentfonds stattdessen Unternehmensanleihen, insbesondere bei Mittelabflüssen oder hohem Liquiditätsbedarf. Unternehmensanleihen mit entsprechend exponierten Haltern erlitten stärkere Spreadanstiege, was einen Übertragungskanal zwischen den Märkten zeigt.",
+    "source_url": "https://linkinghub.elsevier.com/retrieve/pii/S0304405X11001231",
+    "metadata_source": "https://api.crossref.org/works/10.1016/j.jfineco.2011.05.011",
+    "legal_OA_pdf_url": null,
+    "candidate_only": false,
+    "fernuni_inventory_status": "Vollzugriff",
+    "fernuni_inventory_note": "ScienceDirect erkennt Universitätsbibliothek Hagen",
+    "abstract_source_url": "https://linkinghub.elsevier.com/retrieve/pii/S0304405X11001231"
+  },
+  {
+    "doi": "10.1093/rfs/hhab022",
+    "title": "Swing Pricing and Fragility in Open-End Mutual Funds",
+    "authors": [
+      "Dunhong Jin",
+      "Marcin Kacperczyk",
+      "Bige Kahraman",
+      "Felix Suntheim"
+    ],
+    "year": 2021,
+    "journal": "Review of Financial Studies",
+    "volume": "35",
+    "issue": "1",
+    "pages": "1-50",
+    "primary_cluster": "05_FixedIncome_Liquiditaet",
+    "themes": [
+      "Liquiditätsmanagement",
+      "Rücknahmerisiko",
+      "Rentenfonds"
+    ],
+    "asset_classes": [
+      "Unternehmensanleihen",
+      "Fixed Income"
+    ],
+    "abstract_de": "Anlegertransaktionen britischer Unternehmensanleihefonds zeigen, dass Swing Pricing die Handelskosten den handelnden Anlegern zurechnet und den Vorteil früher Rückgaben verringert. Diese Preisregel reduziert Abflüsse während Stressphasen, die Konkavität der Fluss-Performance-Beziehung und die Verwässerung der Fondsperformance.",
+    "source_url": "https://academic.oup.com/rfs/article/35/1/1/6162183",
+    "metadata_source": "https://api.crossref.org/works/10.1093/rfs/hhab022",
+    "legal_OA_pdf_url": null,
+    "candidate_only": false,
+    "fernuni_inventory_status": "Vollzugriff",
+    "fernuni_inventory_note": "HTML-Volltext-Stichprobe 2026 erreichbar; PDF-Abruf technisch noch unbestätigt",
+    "abstract_source_url": "https://academic.oup.com/rfs/article/35/1/1/6162183"
+  },
+  {
+    "doi": "10.1093/rfs/hhaa120",
+    "title": "Mutual Fund Trading Style and Bond Market Fragility",
+    "authors": [
+      "Amber Anand",
+      "Chotibhak Jotikasthira",
+      "Kumar Venkataraman"
+    ],
+    "year": 2021,
+    "journal": "Review of Financial Studies",
+    "volume": "34",
+    "issue": "6",
+    "pages": "2993-3044",
+    "primary_cluster": "05_FixedIncome_Liquiditaet",
+    "themes": [
+      "Liquiditätsmanagement",
+      "Rücknahmerisiko",
+      "Rentenfonds"
+    ],
+    "asset_classes": [
+      "Unternehmensanleihen",
+      "Fixed Income"
+    ],
+    "abstract_de": "Die Handelsreaktion auf hohe Händlerbestände erlaubt eine Einteilung von Unternehmensanleihefonds in dauerhafte Nachfrager und Anbieter von Liquidität. Eine Teilgruppe erwirtschaftet positives Alpha durch die Aufnahme verkaufter Anleihen und behält diese Rolle auch bei Mittelabflüssen und Marktstress bei.",
+    "source_url": "https://academic.oup.com/rfs/article/34/6/2993/5934517",
+    "metadata_source": "https://api.crossref.org/works/10.1093/rfs/hhaa120",
+    "legal_OA_pdf_url": null,
+    "candidate_only": false,
+    "fernuni_inventory_status": "Vollzugriff",
+    "fernuni_inventory_note": "HTML-Volltext-Stichprobe 2026 erreichbar; PDF-Abruf technisch noch unbestätigt",
+    "abstract_source_url": "https://academic.oup.com/rfs/article/34/6/2993/5934517"
+  },
+  {
+    "doi": "10.1016/j.jempfin.2015.03.012",
+    "title": "Measuring bond mutual fund performance with portfolio characteristics",
+    "authors": [
+      "Fabio Moneta"
+    ],
+    "year": 2015,
+    "journal": "Journal of Empirical Finance",
+    "volume": "33",
+    "issue": "",
+    "pages": "223-242",
+    "primary_cluster": "05_FixedIncome_Liquiditaet",
+    "themes": [
+      "Liquiditätsmanagement",
+      "Rücknahmerisiko",
+      "Rentenfonds"
+    ],
+    "asset_classes": [
+      "Unternehmensanleihen",
+      "Fixed Income"
+    ],
+    "abstract_de": "Bestandsbasierte Performancekennzahlen zeigen, dass aktive US-Rentenfonds vor Gebühren und Handelskosten im Durchschnitt positive Mehrerträge erwirtschaften, die ungefähr den Kosten entsprechen. Die Timingfähigkeit ist insgesamt neutral; eine auf Portfoliobeständen beruhende Kennzahl enthält zusätzliche Informationen über die spätere Fondsperformance.",
+    "source_url": "https://linkinghub.elsevier.com/retrieve/pii/S0927539815000304",
+    "metadata_source": "https://api.crossref.org/works/10.1016/j.jempfin.2015.03.012",
+    "legal_OA_pdf_url": null,
+    "candidate_only": false,
+    "fernuni_inventory_status": "Vollzugriff",
+    "fernuni_inventory_note": "Lizenz nachgewiesen; Einzelartikelprüfung folgt nach Freigabe",
+    "abstract_source_url": "https://linkinghub.elsevier.com/retrieve/pii/S0927539815000304"
+  },
+  {
+    "doi": "10.1016/j.jfineco.2010.05.009",
+    "title": "Measuring the timing ability and performance of bond mutual funds",
+    "authors": [
+      "Yong Chen",
+      "Wayne Ferson",
+      "Helen Peters"
+    ],
+    "year": 2010,
+    "journal": "Journal of Financial Economics",
+    "volume": "98",
+    "issue": "1",
+    "pages": "72-89",
+    "primary_cluster": "05_FixedIncome_Liquiditaet",
+    "themes": [
+      "Liquiditätsmanagement",
+      "Rücknahmerisiko",
+      "Rentenfonds"
+    ],
+    "asset_classes": [
+      "Unternehmensanleihen",
+      "Fixed Income"
+    ],
+    "abstract_de": "Die Timingbewertung von Rentenfonds wird um Nichtlinearitäten aus Derivaten, Zwischenhandel, veralteten Preisen und öffentlichen Informationen bereinigt. Danach fällt die gemessene Timingfähigkeit neutral bis schwach positiv aus, während die Performance vieler Fonds vor Kosten positiv und nach Kosten negativ ist.",
+    "source_url": "https://linkinghub.elsevier.com/retrieve/pii/S0304405X10001352",
+    "metadata_source": "https://api.crossref.org/works/10.1016/j.jfineco.2010.05.009",
+    "legal_OA_pdf_url": null,
+    "candidate_only": false,
+    "fernuni_inventory_status": "Vollzugriff",
+    "fernuni_inventory_note": "ScienceDirect erkennt Universitätsbibliothek Hagen",
+    "abstract_source_url": "https://linkinghub.elsevier.com/retrieve/pii/S0304405X10001352"
+  },
+  {
+    "doi": "10.1287/mnsc.2013.1843",
+    "title": "Timing Ability of Government Bond Fund Managers: Evidence from Portfolio Holdings",
+    "authors": [
+      "Jing-Zhi Huang",
+      "Ying Wang"
+    ],
+    "year": 2014,
+    "journal": "Management Science",
+    "volume": "60",
+    "issue": "8",
+    "pages": "2091-2109",
+    "primary_cluster": "05_FixedIncome_Liquiditaet",
+    "themes": [
+      "Liquiditätsmanagement",
+      "Rücknahmerisiko",
+      "Rentenfonds"
+    ],
+    "asset_classes": [
+      "Unternehmensanleihen",
+      "Fixed Income"
+    ],
+    "abstract_de": "Die Treasury-Bestände von Staatsanleihefonds lassen zunächst positives monatliches Markttiming erkennen. Nach Kontrolle öffentlich verfügbarer Informationen verschwindet dieser Befund im Durchschnitt weitgehend; spezialisierte Treasury-Manager verarbeiten öffentliche Signale jedoch besser als allgemein ausgerichtete Staatsanleihefonds.",
+    "source_url": "https://pubsonline.informs.org/doi/10.1287/mnsc.2013.1843",
+    "metadata_source": "https://api.crossref.org/works/10.1287/mnsc.2013.1843",
+    "legal_OA_pdf_url": null,
+    "candidate_only": false,
+    "fernuni_inventory_status": "Vollzugriff",
+    "fernuni_inventory_note": "Direkter Verlagseintrag nicht lizenziert. EBSCO fordert zusätzliche FernUni-SSO-Anmeldung: manuell freizuschalten.",
+    "abstract_source_url": "https://pubsonline.informs.org/doi/10.1287/mnsc.2013.1843"
+  },
+  {
+    "doi": "10.1016/j.jbankfin.2007.04.023",
+    "title": "“Hot Hands” in bond funds",
+    "authors": [
+      "Joop Huij",
+      "Jeroen Derwall"
+    ],
+    "year": 2008,
+    "journal": "Journal of Banking &amp; Finance",
+    "volume": "32",
+    "issue": "4",
+    "pages": "559-572",
+    "primary_cluster": "05_FixedIncome_Liquiditaet",
+    "themes": [
+      "Liquiditätsmanagement",
+      "Rücknahmerisiko",
+      "Rentenfonds"
+    ],
+    "asset_classes": [
+      "Unternehmensanleihen",
+      "Fixed Income"
+    ],
+    "abstract_de": "Eine große Stichprobe von Rentenfonds zeigt Persistenz in der relativen risikobereinigten Performance. Auf vergangenen Alphas beruhende Auswahlstrategien erzielen in den untersuchten Daten auch außerhalb der Schätzperiode wirtschaftlich und statistisch relevante Mehrerträge.",
+    "source_url": "https://linkinghub.elsevier.com/retrieve/pii/S0378426607002051",
+    "metadata_source": "https://api.crossref.org/works/10.1016/j.jbankfin.2007.04.023",
+    "legal_OA_pdf_url": null,
+    "candidate_only": false,
+    "fernuni_inventory_status": "Kein Inventur-Match",
+    "fernuni_inventory_note": "",
+    "abstract_source_url": "https://linkinghub.elsevier.com/retrieve/pii/S0378426607002051"
+  },
+  {
+    "doi": "10.1057/s41260-024-00371-2",
+    "title": "The market timing ability of bond mutual funds",
+    "authors": [
+      "Zhengnan Yin",
+      "Niall O’Sullivan",
+      "Meadhbh Sherman"
+    ],
+    "year": 2024,
+    "journal": "Journal of Asset Management",
+    "volume": "25",
+    "issue": "5",
+    "pages": "508-527",
+    "primary_cluster": "05_FixedIncome_Liquiditaet",
+    "themes": [
+      "Liquiditätsmanagement",
+      "Rücknahmerisiko",
+      "Rentenfonds"
+    ],
+    "asset_classes": [
+      "Unternehmensanleihen",
+      "Fixed Income"
+    ],
+    "abstract_de": "Nichtparametrische Tests für Rentenfonds in den USA, Großbritannien und China liefern einzelne Hinweise auf positives Markttiming. Durchschnittlich ist die Fähigkeit neutral bis leicht negativ und nach Kontrolle öffentlicher Informationen seltener; Staatsanleihefonds schneiden beim Timing vergleichsweise besser ab.",
+    "source_url": "https://link.springer.com/10.1057/s41260-024-00371-2",
+    "metadata_source": "https://api.crossref.org/works/10.1057/s41260-024-00371-2",
+    "legal_OA_pdf_url": null,
+    "candidate_only": false,
+    "fernuni_inventory_status": "Vollzugriff",
+    "fernuni_inventory_note": "PDF-Stichprobe und FernUni-Zuordnung erfolgreich; PDF-Stichprobe erfolgreich: https://link-springer-com.ub-proxy.fernuni-hagen.de/article/10.1057/s41260-026-00479-7",
+    "abstract_source_url": "https://link.springer.com/10.1057/s41260-024-00371-2"
+  },
+  {
+    "doi": "10.1016/j.jfineco.2024.103931",
+    "title": "Monetary policy and fragility in corporate bond mutual funds",
+    "authors": [
+      "John Chi-Fong Kuong",
+      "James O’Donovan",
+      "Jinyuan Zhang"
+    ],
+    "year": 2024,
+    "journal": "Journal of Financial Economics",
+    "volume": "161",
+    "issue": "",
+    "pages": "103931",
+    "primary_cluster": "05_FixedIncome_Liquiditaet",
+    "themes": [
+      "Liquiditätsmanagement",
+      "Rücknahmerisiko",
+      "Rentenfonds"
+    ],
+    "asset_classes": [
+      "Unternehmensanleihen",
+      "Fixed Income"
+    ],
+    "abstract_de": "Erhöhungen des US-Leitzinsziels gehen mit Abflüssen aus Unternehmensanleihefonds bereits vor und nach den Ankündigungen einher. Ein Modell und empirische Tests zeigen, wie verzögerte Fondsbewertungen strategische Rückgaben ermöglichen und die durch Geldpolitik ausgelöste Fondsfragilität verstärken können.",
+    "source_url": "https://linkinghub.elsevier.com/retrieve/pii/S0304405X24001545",
+    "metadata_source": "https://api.crossref.org/works/10.1016/j.jfineco.2024.103931",
+    "legal_OA_pdf_url": null,
+    "candidate_only": false,
+    "fernuni_inventory_status": "Vollzugriff",
+    "fernuni_inventory_note": "ScienceDirect erkennt Universitätsbibliothek Hagen",
+    "abstract_source_url": "https://linkinghub.elsevier.com/retrieve/pii/S0304405X24001545"
+  },
+  {
+    "doi": "10.1016/j.jfineco.2026.104378",
+    "title": "What can macro-active bond funds tell us about monetary policy change?",
+    "authors": [
+      "Claire Yurong Hong",
+      "Jun Pan",
+      "Shiwen Tian"
+    ],
+    "year": 2026,
+    "journal": "Journal of Financial Economics",
+    "volume": "185",
+    "issue": "",
+    "pages": "104378",
+    "primary_cluster": "05_FixedIncome_Liquiditaet",
+    "themes": [
+      "Liquiditätsmanagement",
+      "Rücknahmerisiko",
+      "Rentenfonds"
+    ],
+    "asset_classes": [
+      "Unternehmensanleihen",
+      "Fixed Income"
+    ],
+    "abstract_de": "Besonders makroaktiv verwaltete Rentenfonds erzielen an FOMC-Tagen positive und beständige Überrenditen. Ihre vorab vorgenommenen Durationsänderungen enthalten zusätzliche Informationen über spätere geldpolitische Überraschungen; die Fähigkeit zeigt sich auch bei weiteren makroökonomischen Veröffentlichungen und innerhalb von Fondsfamilien.",
+    "source_url": "https://linkinghub.elsevier.com/retrieve/pii/S0304405X26001492",
+    "metadata_source": "https://api.crossref.org/works/10.1016/j.jfineco.2026.104378",
+    "legal_OA_pdf_url": null,
+    "candidate_only": false,
+    "fernuni_inventory_status": "Vollzugriff",
+    "fernuni_inventory_note": "ScienceDirect erkennt Universitätsbibliothek Hagen",
+    "abstract_source_url": "https://linkinghub.elsevier.com/retrieve/pii/S0304405X26001492"
+  },
+  {
+    "doi": "10.1016/j.jbankfin.2022.106553",
+    "title": "How do corporate bond investors measure performance? Evidence from mutual fund flows",
+    "authors": [
+      "Thuy Duong Dang",
+      "Fabian Hollstein",
+      "Marcel Prokopczuk"
+    ],
+    "year": 2022,
+    "journal": "Journal of Banking &amp; Finance",
+    "volume": "142",
+    "issue": "",
+    "pages": "106553",
+    "primary_cluster": "05_FixedIncome_Liquiditaet",
+    "themes": [
+      "Liquiditätsmanagement",
+      "Rücknahmerisiko",
+      "Rentenfonds"
+    ],
+    "asset_classes": [
+      "Unternehmensanleihen",
+      "Fixed Income"
+    ],
+    "abstract_de": "Bei aktiv verwalteten US-Unternehmensanleihefonds erklären Morningstar-Ratings und die Sharpe-Ratio Anlegerflüsse besser als Alphas verschiedener Faktormodelle. Dies gilt auch für Anlegergruppen mit mutmaßlich höherer Finanzkenntnis und weist auf die Bedeutung einfacher Performanceindikatoren hin.",
+    "source_url": "https://linkinghub.elsevier.com/retrieve/pii/S0378426622001492",
+    "metadata_source": "https://api.crossref.org/works/10.1016/j.jbankfin.2022.106553",
+    "legal_OA_pdf_url": null,
+    "candidate_only": false,
+    "fernuni_inventory_status": "Kein Inventur-Match",
+    "fernuni_inventory_note": "",
+    "abstract_source_url": "https://linkinghub.elsevier.com/retrieve/pii/S0378426622001492"
+  },
+  {
+    "doi": "10.1016/j.jfineco.2011.02.001",
+    "title": "Missing the marks? Dispersion in corporate bond valuations across mutual funds",
+    "authors": [
+      "Gjergji Cici",
+      "Scott Gibson",
+      "John J. Merrick"
+    ],
+    "year": 2011,
+    "journal": "Journal of Financial Economics",
+    "volume": "101",
+    "issue": "1",
+    "pages": "206-226",
+    "primary_cluster": "05_FixedIncome_Liquiditaet",
+    "themes": [
+      "Liquiditätsmanagement",
+      "Rücknahmerisiko",
+      "Rentenfonds"
+    ],
+    "asset_classes": [
+      "Unternehmensanleihen",
+      "Fixed Income"
+    ],
+    "abstract_de": "Verschiedene Fonds bewerten identische Unternehmensanleihen zum Monatsende unterschiedlich; die Streuung hängt mit Illiquidität und Marktvolatilität zusammen. Bewertungspatterns sprechen zudem für Renditeglättung, besonders bei unklaren Bewertungsregeln und schwer bewertbaren Beständen.",
+    "source_url": "https://linkinghub.elsevier.com/retrieve/pii/S0304405X11000341",
+    "metadata_source": "https://api.crossref.org/works/10.1016/j.jfineco.2011.02.001",
+    "legal_OA_pdf_url": null,
+    "candidate_only": false,
+    "fernuni_inventory_status": "Vollzugriff",
+    "fernuni_inventory_note": "ScienceDirect erkennt Universitätsbibliothek Hagen",
+    "abstract_source_url": "https://linkinghub.elsevier.com/retrieve/pii/S0304405X11000341"
+  },
+  {
+    "doi": "10.1016/j.jfineco.2007.07.001",
+    "title": "Dumb money: Mutual fund flows and the cross-section of stock returns",
+    "authors": [
+      "Andrea Frazzini",
+      "Owen A. Lamont"
+    ],
+    "year": 2008,
+    "journal": "Journal of Financial Economics",
+    "volume": "88",
+    "issue": "2",
+    "pages": "299-322",
+    "primary_cluster": "03_FundFlows_Anlegerverhalten",
+    "themes": [
+      "Institutionelle Anleger",
+      "Fondsflüsse",
+      "Managerauswahl"
+    ],
+    "asset_classes": [
+      "Aktienfonds",
+      "Institutionelle Mandate"
+    ],
+    "abstract_de": "Aus Fondsflüssen abgeleitete Nachfrage- und Stimmungsmaße prognostizieren langfristig niedrige Renditen der bevorzugten Aktien. Umschichtungen von Privatanlegern zwischen Fonds verringern in den untersuchten Daten ihr Vermögen und sind teilweise mit einer Bevorzugung von Wachstumsaktien verbunden.",
+    "source_url": "https://linkinghub.elsevier.com/retrieve/pii/S0304405X08000184",
+    "metadata_source": "https://api.crossref.org/works/10.1016/j.jfineco.2007.07.001",
+    "legal_OA_pdf_url": null,
+    "candidate_only": false,
+    "fernuni_inventory_status": "Vollzugriff",
+    "fernuni_inventory_note": "ScienceDirect erkennt Universitätsbibliothek Hagen",
+    "abstract_source_url": "https://linkinghub.elsevier.com/retrieve/pii/S0304405X08000184"
+  },
+  {
+    "doi": "10.1093/rfs/hhw054",
+    "title": "Which Factors Matter to Investors? Evidence from Mutual Fund Flows",
+    "authors": [
+      "Brad M. Barber",
+      "Xing Huang",
+      "Terrance Odean"
+    ],
+    "year": 2016,
+    "journal": "Review of Financial Studies",
+    "volume": "29",
+    "issue": "10",
+    "pages": "2600-2642",
+    "primary_cluster": "03_FundFlows_Anlegerverhalten",
+    "themes": [
+      "Institutionelle Anleger",
+      "Fondsflüsse",
+      "Managerauswahl"
+    ],
+    "asset_classes": [
+      "Aktienfonds",
+      "Institutionelle Mandate"
+    ],
+    "abstract_de": "Die Untersuchung zerlegt Fondsrenditen in Alpha und systematische Faktorbeiträge und analysiert deren Zusammenhang mit Anlegerflüssen. Anleger berücksichtigen vor allem das Marktrisiko, während Renditen aus Größen-, Value-, Momentum- und Branchenpositionen häufig wie Manageralpha behandelt werden; erfahrenere Anleger verwenden differenziertere Benchmarks.",
+    "source_url": "https://academic.oup.com/rfs/article-lookup/doi/10.1093/rfs/hhw054",
+    "metadata_source": "https://api.crossref.org/works/10.1093/rfs/hhw054",
+    "legal_OA_pdf_url": null,
+    "candidate_only": false,
+    "fernuni_inventory_status": "Vollzugriff",
+    "fernuni_inventory_note": "HTML-Volltext-Stichprobe 2026 erreichbar; PDF-Abruf technisch noch unbestätigt",
+    "abstract_source_url": "https://academic.oup.com/rfs/article-lookup/doi/10.1093/rfs/hhw054"
+  },
+  {
+    "doi": "10.1016/j.jfineco.2006.09.007",
+    "title": "Asset fire sales (and purchases) in equity markets",
+    "authors": [
+      "Joshua Coval",
+      "Erik Stafford"
+    ],
+    "year": 2007,
+    "journal": "Journal of Financial Economics",
+    "volume": "86",
+    "issue": "2",
+    "pages": "479-512",
+    "primary_cluster": "03_FundFlows_Anlegerverhalten",
+    "themes": [
+      "Institutionelle Anleger",
+      "Fondsflüsse",
+      "Managerauswahl"
+    ],
+    "asset_classes": [
+      "Aktienfonds",
+      "Institutionelle Mandate"
+    ],
+    "abstract_de": "Starke Mittelabflüsse zwingen Fonds zum Abbau bestehender Aktienpositionen und erzeugen bei überlappenden Beständen erheblichen Preisdruck. Auch große Zuflüsse führen zu Preiswirkungen; Liquiditätsanbieter und Händler, die spätere erzwungene Transaktionen antizipieren, können daraus Mehrerträge erzielen.",
+    "source_url": "https://linkinghub.elsevier.com/retrieve/pii/S0304405X07001158",
+    "metadata_source": "https://api.crossref.org/works/10.1016/j.jfineco.2006.09.007",
+    "legal_OA_pdf_url": null,
+    "candidate_only": false,
+    "fernuni_inventory_status": "Vollzugriff",
+    "fernuni_inventory_note": "ScienceDirect erkennt Universitätsbibliothek Hagen",
+    "abstract_source_url": "https://linkinghub.elsevier.com/retrieve/pii/S0304405X07001158"
+  },
+  {
+    "doi": "10.1111/j.1540-6261.2008.01375.x",
+    "title": "The Selection and Termination of Investment Management Firms by Plan Sponsors",
+    "authors": [
+      "AMIT GOYAL",
+      "SUNIL WAHAL"
+    ],
+    "year": 2008,
+    "journal": "Journal of Finance",
+    "volume": "63",
+    "issue": "4",
+    "pages": "1805-1847",
+    "primary_cluster": "03_FundFlows_Anlegerverhalten",
+    "themes": [
+      "Institutionelle Anleger",
+      "Fondsflüsse",
+      "Managerauswahl"
+    ],
+    "asset_classes": [
+      "Aktienfonds",
+      "Institutionelle Mandate"
+    ],
+    "abstract_de": "Institutionelle Versorgungsträger beauftragen Vermögensverwalter häufig nach hoher vergangener Überrendite, ohne danach entsprechende Überrenditen zu erzielen. Ein Verbleib bei entlassenen Managern hätte im untersuchten Vergleich ähnliche Ergebnisse geliefert wie die Auswahl ihrer Nachfolger.",
+    "source_url": "https://onlinelibrary.wiley.com/doi/10.1111/j.1540-6261.2008.01375.x",
+    "metadata_source": "https://api.crossref.org/works/10.1111/j.1540-6261.2008.01375.x",
+    "legal_OA_pdf_url": null,
+    "candidate_only": false,
+    "fernuni_inventory_status": "Vollzugriff",
+    "fernuni_inventory_note": "PDFs im Test_JF bereits erfolgreich geprüft",
+    "abstract_source_url": "https://onlinelibrary.wiley.com/doi/10.1111/j.1540-6261.2008.01375.x"
+  },
+  {
+    "doi": "10.1093/rfs/hhs103",
+    "title": "A Flow-Based Explanation for Return Predictability",
+    "authors": [
+      "Dong Lou"
+    ],
+    "year": 2012,
+    "journal": "Review of Financial Studies",
+    "volume": "25",
+    "issue": "12",
+    "pages": "3457-3489",
+    "primary_cluster": "03_FundFlows_Anlegerverhalten",
+    "themes": [
+      "Institutionelle Anleger",
+      "Fondsflüsse",
+      "Managerauswahl"
+    ],
+    "asset_classes": [
+      "Aktienfonds",
+      "Institutionelle Mandate"
+    ],
+    "abstract_de": "Vorhersehbare Mittelbewegungen von Publikumsfonds erzeugen vorübergehenden Nachfrage- und Preisdruck in den gehaltenen Aktien. Dieser Mechanismus erklärt in der Untersuchung die Persistenz von Fondsrenditen und den sogenannten Smart-Money-Effekt sowie einen Teil des Aktienmomentums.",
+    "source_url": "https://academic.oup.com/rfs/article-lookup/doi/10.1093/rfs/hhs103",
+    "metadata_source": "https://api.crossref.org/works/10.1093/rfs/hhs103",
+    "legal_OA_pdf_url": null,
+    "candidate_only": false,
+    "fernuni_inventory_status": "Vollzugriff",
+    "fernuni_inventory_note": "HTML-Volltext-Stichprobe 2026 erreichbar; PDF-Abruf technisch noch unbestätigt",
+    "abstract_source_url": "https://academic.oup.com/rfs/article-lookup/doi/10.1093/rfs/hhs103"
+  },
+  {
+    "doi": "10.1111/jofi.12006",
+    "title": "Outsourcing Mutual Fund Management: Firm Boundaries, Incentives, and Performance",
+    "authors": [
+      "JOSEPH CHEN",
+      "HARRISON HONG",
+      "WENXI JIANG",
+      "JEFFREY D. KUBIK"
+    ],
+    "year": 2013,
+    "journal": "Journal of Finance",
+    "volume": "68",
+    "issue": "2",
+    "pages": "523-558",
+    "primary_cluster": "03_FundFlows_Anlegerverhalten",
+    "themes": [
+      "Institutionelle Anleger",
+      "Fondsflüsse",
+      "Managerauswahl"
+    ],
+    "asset_classes": [
+      "Aktienfonds",
+      "Institutionelle Mandate"
+    ],
+    "abstract_de": "Fonds mit an externe Berater ausgelagerter Verwaltung schneiden schwächer ab als intern verwaltete Fonds. Die Ergebnisse stehen mit Vertrags- und Anreizproblemen an Unternehmensgrenzen in Einklang; extern verwaltete Fonds werden bei schlechter Leistung oder hoher Risikoübernahme häufiger geschlossen.",
+    "source_url": "https://onlinelibrary.wiley.com/doi/10.1111/jofi.12006",
+    "metadata_source": "https://api.crossref.org/works/10.1111/jofi.12006",
+    "legal_OA_pdf_url": null,
+    "candidate_only": false,
+    "fernuni_inventory_status": "Vollzugriff",
+    "fernuni_inventory_note": "PDFs im Test_JF bereits erfolgreich geprüft",
+    "abstract_source_url": "https://onlinelibrary.wiley.com/doi/10.1111/jofi.12006"
+  },
+  {
+    "doi": "10.1016/j.jfineco.2015.08.010",
+    "title": "Assessing asset pricing models using revealed preference",
+    "authors": [
+      "Jonathan B. Berk",
+      "Jules H. van Binsbergen"
+    ],
+    "year": 2016,
+    "journal": "Journal of Financial Economics",
+    "volume": "119",
+    "issue": "1",
+    "pages": "1-23",
+    "primary_cluster": "03_FundFlows_Anlegerverhalten",
+    "themes": [
+      "Institutionelle Anleger",
+      "Fondsflüsse",
+      "Managerauswahl"
+    ],
+    "asset_classes": [
+      "Aktienfonds",
+      "Institutionelle Mandate"
+    ],
+    "abstract_de": "Die Autoren nutzen Kapitalzuflüsse und Rückgaben von Fonds, um aus tatsächlichen Anlageentscheidungen auf verwendete Risikomodelle zu schließen. Unter den verglichenen Standardmodellen stimmt das CAPM am stärksten mit den beobachteten Kapitalallokationen überein, wobei ein großer Teil der Flüsse unerklärt bleibt.",
+    "source_url": "https://linkinghub.elsevier.com/retrieve/pii/S0304405X1500149X",
+    "metadata_source": "https://api.crossref.org/works/10.1016/j.jfineco.2015.08.010",
+    "legal_OA_pdf_url": null,
+    "candidate_only": false,
+    "fernuni_inventory_status": "Vollzugriff",
+    "fernuni_inventory_note": "ScienceDirect erkennt Universitätsbibliothek Hagen",
+    "abstract_source_url": "https://linkinghub.elsevier.com/retrieve/pii/S0304405X1500149X"
+  },
+  {
+    "doi": "10.1111/j.1540-6261.2007.01236.x",
+    "title": "Participation Costs and the Sensitivity of Fund Flows to Past Performance",
+    "authors": [
+      "JENNIFER HUANG",
+      "KELSEY D. WEI",
+      "HONG YAN"
+    ],
+    "year": 2007,
+    "journal": "Journal of Finance",
+    "volume": "62",
+    "issue": "3",
+    "pages": "1273-1311",
+    "primary_cluster": "03_FundFlows_Anlegerverhalten",
+    "themes": [
+      "Institutionelle Anleger",
+      "Fondsflüsse",
+      "Managerauswahl"
+    ],
+    "asset_classes": [
+      "Aktienfonds",
+      "Institutionelle Mandate"
+    ],
+    "abstract_de": "Ein Modell mit Kosten der Teilnahme am Fondsmarkt erklärt unterschiedliche Reaktionen von Mittelzuflüssen auf vergangene Performance. Empirische Tests stützen die Vorhersage, dass niedrigere Teilnahmehürden die Flusssensitivität bei mittlerer Performance erhöhen und bei sehr hoher Performance abschwächen.",
+    "source_url": "https://onlinelibrary.wiley.com/doi/10.1111/j.1540-6261.2007.01236.x",
+    "metadata_source": "https://api.crossref.org/works/10.1111/j.1540-6261.2007.01236.x",
+    "legal_OA_pdf_url": null,
+    "candidate_only": false,
+    "fernuni_inventory_status": "Vollzugriff",
+    "fernuni_inventory_note": "PDFs im Test_JF bereits erfolgreich geprüft",
+    "abstract_source_url": "https://onlinelibrary.wiley.com/doi/10.1111/j.1540-6261.2007.01236.x"
+  },
+  {
+    "doi": "10.1080/0015198x.2025.2521233",
+    "title": "Measuring Mutual Fund Flows",
+    "authors": [
+      "James J. Li",
+      "Lu Zheng"
+    ],
+    "year": 2025,
+    "journal": "Financial Analysts Journal",
+    "volume": "81",
+    "issue": "3",
+    "pages": "27-59",
+    "primary_cluster": "03_FundFlows_Anlegerverhalten",
+    "themes": [
+      "Institutionelle Anleger",
+      "Fondsflüsse",
+      "Managerauswahl"
+    ],
+    "asset_classes": [
+      "Aktienfonds",
+      "Institutionelle Mandate"
+    ],
+    "abstract_de": "Die Arbeit vergleicht geschätzte und gemeldete Fondsflüsse sowie Bereinigungen um Ausschüttungen und Fondsverschmelzungen. Unterschiedliche Messverfahren verändern empirische Aussagen über Performancejagd, Preiswirkungen, Gebührenreaktionen und Flussprognosen erheblich.",
+    "source_url": "https://www.tandfonline.com/doi/full/10.1080/0015198X.2025.2521233",
+    "metadata_source": "https://api.crossref.org/works/10.1080/0015198x.2025.2521233",
+    "legal_OA_pdf_url": null,
+    "candidate_only": false,
+    "fernuni_inventory_status": "Vollzugriff",
+    "fernuni_inventory_note": "Verlagsseite: Access provided by FernUniversitaet",
+    "abstract_source_url": "https://www.tandfonline.com/doi/full/10.1080/0015198X.2025.2521233"
+  },
+  {
+    "doi": "10.1093/rfs/hhs105",
+    "title": "Institutional Investors and Mutual Fund Governance: Evidence from Retail–Institutional Fund Twins",
+    "authors": [
+      "Richard B. Evans",
+      "Rüdiger Fahlenbrach"
+    ],
+    "year": 2012,
+    "journal": "Review of Financial Studies",
+    "volume": "25",
+    "issue": "12",
+    "pages": "3530-3571",
+    "primary_cluster": "03_FundFlows_Anlegerverhalten",
+    "themes": [
+      "Institutionelle Anleger",
+      "Fondsflüsse",
+      "Managerauswahl"
+    ],
+    "asset_classes": [
+      "Aktienfonds",
+      "Institutionelle Mandate"
+    ],
+    "abstract_de": "Institutionelle Anleger reagieren stärker auf hohe Gebühren und schlechte risikobereinigte Ergebnisse als Privatanleger in vergleichbaren Zwillingsfonds. Privatkundenfonds mit institutionellem Zwilling schneiden besser ab; nach dessen Einführung sinken Kosten und Hinweise auf den Einsatz der Manager nehmen zu.",
+    "source_url": "https://academic.oup.com/rfs/article-lookup/doi/10.1093/rfs/hhs105",
+    "metadata_source": "https://api.crossref.org/works/10.1093/rfs/hhs105",
+    "legal_OA_pdf_url": null,
+    "candidate_only": false,
+    "fernuni_inventory_status": "Vollzugriff",
+    "fernuni_inventory_note": "HTML-Volltext-Stichprobe 2026 erreichbar; PDF-Abruf technisch noch unbestätigt",
+    "abstract_source_url": "https://academic.oup.com/rfs/article-lookup/doi/10.1093/rfs/hhs105"
+  },
+  {
+    "doi": "10.1111/jofi.12232",
+    "title": "Defined Contribution Pension Plans: Sticky or Discerning Money?",
+    "authors": [
+      "CLEMENS SIALM",
+      "LAURA T. STARKS",
+      "HANJIANG ZHANG"
+    ],
+    "year": 2015,
+    "journal": "Journal of Finance",
+    "volume": "70",
+    "issue": "2",
+    "pages": "805-838",
+    "primary_cluster": "03_FundFlows_Anlegerverhalten",
+    "themes": [
+      "Institutionelle Anleger",
+      "Fondsflüsse",
+      "Managerauswahl"
+    ],
+    "asset_classes": [
+      "Aktienfonds",
+      "Institutionelle Mandate"
+    ],
+    "abstract_de": "Obwohl Teilnehmer beitragsorientierter Altersvorsorgepläne ihre Portfolios selten ändern, passen die Arbeitgeber die verfügbaren Anlageoptionen an. Dadurch reagieren die aus diesen Plänen stammenden Fondsflüsse stärker auf Performance und sind volatiler als andere Mittelbewegungen.",
+    "source_url": "https://onlinelibrary.wiley.com/doi/10.1111/jofi.12232",
+    "metadata_source": "https://api.crossref.org/works/10.1111/jofi.12232",
+    "legal_OA_pdf_url": null,
+    "candidate_only": false,
+    "fernuni_inventory_status": "Vollzugriff",
+    "fernuni_inventory_note": "PDFs im Test_JF bereits erfolgreich geprüft",
+    "abstract_source_url": "https://onlinelibrary.wiley.com/doi/10.1111/jofi.12232"
+  },
+  {
+    "doi": "10.1093/rfs/hhab081",
+    "title": "What Do Mutual Fund Investors Really Care About?",
+    "authors": [
+      "Itzhak Ben-David",
+      "Jiacui Li",
+      "Andrea Rossi",
+      "Yang Song"
+    ],
+    "year": 2022,
+    "journal": "Review of Financial Studies",
+    "volume": "35",
+    "issue": "4",
+    "pages": "1723-1774",
+    "primary_cluster": "03_FundFlows_Anlegerverhalten",
+    "themes": [
+      "Institutionelle Anleger",
+      "Fondsflüsse",
+      "Managerauswahl"
+    ],
+    "asset_classes": [
+      "Aktienfonds",
+      "Institutionelle Mandate"
+    ],
+    "abstract_de": "Die Ergebnisse sprechen dafür, dass Fondsanleger vor allem einfache Signale und vergangene Renditen verfolgen. Muster, die häufig als Lernen über Manageralpha interpretiert werden, treten auch in Gegenproben auf und lassen sich teilweise mechanisch erklären.",
+    "source_url": "https://academic.oup.com/rfs/article/35/4/1723/6321465",
+    "metadata_source": "https://api.crossref.org/works/10.1093/rfs/hhab081",
+    "legal_OA_pdf_url": null,
+    "candidate_only": false,
+    "fernuni_inventory_status": "Vollzugriff",
+    "fernuni_inventory_note": "HTML-Volltext-Stichprobe 2026 erreichbar; PDF-Abruf technisch noch unbestätigt",
+    "abstract_source_url": "https://academic.oup.com/rfs/article/35/4/1723/6321465"
+  }
+]

@@ -1,0 +1,25 @@
+{
+  "doi": "10.1093/rfs/hhs103",
+  "rank": 66,
+  "status": "Erfolg",
+  "path": "11_FundFlows_Anlegerverhalten/2012_Lou_A_Flow_Based_Explanation_for_Return_Predictabil.pdf",
+  "route": "Repositorium",
+  "version": "submittedVersion",
+  "attempts": [
+    {
+      "url": "https://doi.org/10.1093/rfs/hhs103",
+      "outcome": "Öffentlicher Hinweis ohne bestätigte offene Verlagslizenz"
+    },
+    {
+      "url": "https://researchonline.lse.ac.uk/id/eprint/29310/1/A_Flow-Based_Explanation_for_Return_Predictability.pdf",
+      "outcome": "PDF geprüft"
+    }
+  ],
+  "next_step": "",
+  "resolver": "https://doi.org/10.1093/rfs/hhs103",
+  "oa_index": "Geprüft",
+  "url": "https://researchonline.lse.ac.uk/id/eprint/29310/1/A_Flow-Based_Explanation_for_Return_Predictability.pdf",
+  "license": null,
+  "pages": 56,
+  "sha256": "85c4b456de789274aa02e278e7b0fcb5b22be7e61d91d10fba1671a1412d0143"
+}

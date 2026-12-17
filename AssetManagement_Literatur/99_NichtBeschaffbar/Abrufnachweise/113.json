@@ -1,0 +1,24 @@
+{
+  "doi": "10.1111/jofi.12140",
+  "rank": 113,
+  "status": "Teilweise",
+  "path": "",
+  "route": "",
+  "version": "",
+  "attempts": [
+    {
+      "url": "https://doi.org/10.2139/ssrn.1101652",
+      "outcome": "HTTP 403"
+    },
+    {
+      "url": "https://citeseerx.ist.psu.edu/document?doi=209fb029d110bc36723857f9e753bb0611acc938&repid=rep1&type=pdf",
+      "discovery_source": "Repositorium CiteSeerX Penn State",
+      "outcome": "404 Client Error: NOT FOUND for url: https://web.archive.org/web/20251230112235/https://citeseerx.ist.psu.edu//document?doi=209fb029d110bc36723857f9e753bb0611acc938&repid=rep1&type=pdf"
+    }
+  ],
+  "next_step": "Manuell über FernUni prüfen",
+  "resolver": "https://doi.org/10.1111/jofi.12140",
+  "oa_index": "Geprüft",
+  "reason": "Kein geprüfter frei abrufbarer Volltext. Lizenzierte Fassung manuell prüfen.",
+  "title_index_followup": "Abrufkandidaten: 0"
+}

@@ -1,0 +1,50 @@
+{
+  "forms": [
+    {
+      "action": "https://www-sciencedirect-com.ub-proxy.fernuni-hagen.de/search#submit",
+      "fields": [
+        {
+          "name": "qs",
+          "type": "search"
+        },
+        {
+          "name": "pub",
+          "type": "hidden",
+          "value": "Journal of Financial Economics"
+        },
+        {
+          "name": "cid",
+          "type": "hidden",
+          "value": "271671"
+        },
+        {
+          "name": "origin",
+          "type": "hidden",
+          "value": "jrnl_home"
+        },
+        {
+          "name": "zone",
+          "type": "hidden",
+          "value": "qSearch"
+        }
+      ],
+      "method": "get"
+    }
+  ],
+  "origin": "https://www-sciencedirect-com.ub-proxy.fernuni-hagen.de",
+  "search_links": [
+    {
+      "text": "Search",
+      "url": "https://www-sciencedirect-com.ub-proxy.fernuni-hagen.de/search"
+    },
+    {
+      "text": "Resources for authors",
+      "url": "https://www-elsevier-com.ub-proxy.fernuni-hagen.de/researcher/author"
+    },
+    {
+      "text": "Researcher Academy",
+      "url": "https://researcheracademy.elsevier.com/"
+    }
+  ],
+  "url": "https://www-sciencedirect-com.ub-proxy.fernuni-hagen.de/journal/journal-of-financial-economics"
+}

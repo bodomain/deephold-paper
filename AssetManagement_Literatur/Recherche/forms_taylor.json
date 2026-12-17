@@ -1,0 +1,88 @@
+{
+  "forms": [
+    {
+      "action": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/action/doSearch",
+      "fields": [
+        {
+          "name": "AllField",
+          "type": "search"
+        }
+      ],
+      "method": "get"
+    },
+    {
+      "action": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/action/doSearch",
+      "fields": [
+        {
+          "name": "AllField",
+          "type": "search"
+        }
+      ],
+      "method": "get"
+    },
+    {
+      "action": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/action/doSearch",
+      "fields": [
+        {
+          "name": "AllField",
+          "type": "search"
+        },
+        {
+          "name": "SeriesKey",
+          "options": [
+            {
+              "text": "This Journal",
+              "value": "ufaj20"
+            },
+            {
+              "text": "Anywhere",
+              "value": ""
+            }
+          ],
+          "type": "select-one"
+        }
+      ],
+      "method": "get"
+    }
+  ],
+  "origin": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de",
+  "search_links": [
+    {
+      "text": "",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/action/clickThrough?id=113443&url=https%3A%2F%2Fjlem.com%2Fresearch%23faj-rank&loc=%2Floi%2Fufaj20&pubId=52258958&placeholderId=1073&productId=107039"
+    },
+    {
+      "text": "Journal\n                                        Suggester",
+      "url": "https://authorservices-taylorandfrancis-com.ub-proxy.fernuni-hagen.de/publishing-your-research/choosing-a-journal/journal-suggester/"
+    },
+    {
+      "text": "Journal Suggester",
+      "url": "https://authorservices-taylorandfrancis-com.ub-proxy.fernuni-hagen.de/publishing-your-research/choosing-a-journal/journal-suggester/"
+    },
+    {
+      "text": "Step-by-step guide",
+      "url": "https://authorservices-taylorandfrancis-com.ub-proxy.fernuni-hagen.de/publishing-your-research/"
+    },
+    {
+      "text": "Journal Suggester",
+      "url": "https://authorservices-taylorandfrancis-com.ub-proxy.fernuni-hagen.de/publishing-your-research/choosing-a-journal/journal-suggester/"
+    },
+    {
+      "text": "Step-by-step guide",
+      "url": "https://authorservices-taylorandfrancis-com.ub-proxy.fernuni-hagen.de/publishing-your-research/"
+    },
+    {
+      "text": "Advanced search",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/search/advanced"
+    },
+    {
+      "text": "Citation search",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/loi/ufaj20#citationSearchPopup"
+    },
+    {
+      "text": "",
+      "url": "https://bsky.app/profile/tandfresearch.bsky.social"
+    }
+  ],
+  "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/loi/ufaj20"
+}

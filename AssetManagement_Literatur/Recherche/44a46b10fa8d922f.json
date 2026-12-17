@@ -1,0 +1,138 @@
+{
+  "journal": "Financial Analysts Journal",
+  "provider": "taylor",
+  "clusters": "C AND E",
+  "query": "(\"mutual fund\" OR \"active management\" OR \"active investing\" OR \"fund performance\" OR \"fund flows\" OR \"flow-performance\" OR \"redemption risk\" OR \"investor behavior\" OR \"institutional investors\" OR \"fund governance\" OR \"managerial incentives\") AND (\"behavioral finance\" OR \"overconfidence\" OR \"sentiment\" OR \"herding\" OR \"reaching for yield\" OR \"machine learning\" OR \"artificial intelligence\" OR \"big data\" OR \"text analysis\" OR \"portfolio optimization\")",
+  "window": "All years searched; selection focus 2000-2026",
+  "page_limit": 20,
+  "articles": [
+    {
+      "context": "Measuring Mutual Fund FlowsFull AccessJames J. Li & Lu ZhengFinancial Analysts Journal, Volume 81, 2025 - Issue 3Research Article | Published online: 14 Jul 2025 | Views: 2459 | Citations: 2AbstractFull Text",
+      "doi": "10.1080/0015198X.2025.2521233",
+      "title": "Measuring Mutual Fund Flows",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/full/10.1080/0015198X.2025.2521233"
+    },
+    {
+      "context": "Behavioral Finance and Its Implications for Stock-Price VolatilityFull AccessRobert A. OlsenFinancial Analysts Journal, Volume 54, 1998 - Issue 2Research Article | Published online: 02 Jan 2019 | Views: 1861 | Citations: 116AbstractFull Text",
+      "doi": "10.2469/faj.v54.n2.2161",
+      "title": "Behavioral Finance and Its Implications for Stock-Price Volatility",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/abs/10.2469/faj.v54.n2.2161"
+    },
+    {
+      "context": "Factor Exposure Variation and Mutual Fund PerformanceFull AccessManuel Ammann, Sebastian Fischer & Florian WeigertFinancial Analysts Journal, Volume 76, 2020 - Issue 4Research Article | Published online: 08 Oct 2020 | Views: 1690 | Citations: 1AbstractFull Text",
+      "doi": "10.1080/0015198X.2020.1809224",
+      "title": "Factor Exposure Variation and Mutual Fund Performance",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/full/10.1080/0015198X.2020.1809224"
+    },
+    {
+      "context": "The End of Behavioral FinanceFull AccessRichard H. ThalerFinancial Analysts Journal, Volume 55, 1999 - Issue 6Research Article | Published online: 02 Jan 2019 | Views: 2919 | Citations: 270AbstractSummaryFull Text",
+      "doi": "10.2469/faj.v55.n6.2310",
+      "title": "The End of Behavioral Finance",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/abs/10.2469/faj.v55.n6.2310"
+    },
+    {
+      "context": "Portfolio Optimization: A PrimerFull AccessLawrence S. Speidell, Deborah H. Miller & James R. UllmanFinancial Analysts Journal, Volume 45, 1989 - Issue 1Research Article | Published online: 31 Dec 2018 | Views: 443 | Citations: 4Full Text",
+      "doi": "10.2469/faj.v45.n1.22",
+      "title": "Portfolio Optimization: A Primer",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/abs/10.2469/faj.v45.n1.22"
+    },
+    {
+      "context": "Personalized Multiple Account Portfolio OptimizationOpen AccessThomas M. Idzorek CFAFinancial Analysts Journal, Volume 79, 2023 - Issue 3Research Article | Published online: 28 Jun 2023 | Views: 10032 | Citations: 4AbstractFull Text",
+      "doi": "10.1080/0015198X.2023.2212581",
+      "title": "Personalized Multiple Account Portfolio Optimization",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/full/10.1080/0015198X.2023.2212581"
+    },
+    {
+      "context": "Portfolio Optimization with Tracking-Error ConstraintsFull AccessPhilippe JorionFinancial Analysts Journal, Volume 59, 2003 - Issue 5Research Article | Published online: 02 Jan 2019 | Views: 1201 | Citations: 199AbstractSummaryFull Text",
+      "doi": "10.2469/faj.v59.n5.2565",
+      "title": "Portfolio Optimization with Tracking-Error Constraints",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/abs/10.2469/faj.v59.n5.2565"
+    },
+    {
+      "context": "Are All Short-Term Institutional Investors Informed?Full AccessMustafa O. Caglayan, Umut Celiker & Mete Tepe CFAFinancial Analysts Journal, Volume 80, 2024 - Issue 1Research Article | Published online: 16 Oct 2023 | Views: 1158 | Citations: 6AbstractFull Text",
+      "doi": "10.1080/0015198X.2023.2259287",
+      "title": "Are All Short-Term Institutional Investors Informed?",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/full/10.1080/0015198X.2023.2259287"
+    },
+    {
+      "context": "Factors Influencing Individual Investor BehaviorFull AccessRobert A. Nagy & Robert W. ObenbergerFinancial Analysts Journal, Volume 50, 1994 - Issue 4Research Article | Published online: 31 Dec 2018 | Views: 270 | Citations: 153Full Text",
+      "doi": "10.2469/faj.v50.n4.63",
+      "title": "Factors Influencing Individual Investor Behavior",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/abs/10.2469/faj.v50.n4.63"
+    },
+    {
+      "context": "Mutual Fund Misclassification: Evidence Based on Style AnalysisFull AccessDan diBartolomeo & Erik WitkowskiFinancial Analysts Journal, Volume 53, 1997 - Issue 5Research Article | Published online: 02 Jan 2019 | Views: 336 | Citations: 105AbstractFull Text",
+      "doi": "10.2469/faj.v53.n5.2115",
+      "title": "Mutual Fund Misclassification: Evidence Based on Style Analysis",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/abs/10.2469/faj.v53.n5.2115"
+    },
+    {
+      "context": "In Defense of Portfolio Optimization: What If We Can Forecast?Full AccessDavid Allen, Colin Lizieri & Stephen SatchellFinancial Analysts Journal, Volume 75, 2019 - Issue 3Research Article | Published online: 06 Jun 2019 | Views: 3733 | Citations: 33AbstractFull Text",
+      "doi": "10.1080/0015198X.2019.1600958",
+      "title": "In Defense of Portfolio Optimization: What If We Can Forecast?",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/full/10.1080/0015198X.2019.1600958"
+    },
+    {
+      "context": "Private Equity Recommitment Strategies for Institutional InvestorsFull AccessGerben de Zwart CFA, Brian Frieser & Dick van DijkFinancial Analysts Journal, Volume 68, 2012 - Issue 3Research Article | Published online: 30 Dec 2018 | Views: 313 | Citations: 8AbstractSummaryFull Text",
+      "doi": "10.2469/faj.v68.n3.1",
+      "title": "Private Equity Recommitment Strategies for Institutional Investors",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/abs/10.2469/faj.v68.n3.1"
+    },
+    {
+      "context": "The Disappearing Edge: AI, Machine Learning, and the Future of the Discretionary Portfolio ManagerFull AccessFrank J. Fabozzi, Andrew Chin , Igor Yelnik & Jim LiewFinancial Analysts Journal, Volume 81, 2025 - Issue 4Comment | Published online: 30 Jul 2025 | Views: 7845 | Citations: 1AbstractFull Text",
+      "doi": "10.1080/0015198X.2025.2529143",
+      "title": "The Disappearing Edge: AI, Machine Learning, and the Future of the Discretionary Portfolio Manager",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/full/10.1080/0015198X.2025.2529143"
+    },
+    {
+      "context": "Predicting Corporate Bond Illiquidity via Machine LearningOpen AccessAxel Cabrol CFA, Wolfgang Drobetz, Tizian Otto & Tatjana PuhanFinancial Analysts Journal, Volume 80, 2024 - Issue 3Research Article | Published online: 24 Jun 2024 | Views: 7171 | Citations: 7AbstractFull Text",
+      "doi": "10.1080/0015198X.2024.2350952",
+      "title": "Predicting Corporate Bond Illiquidity via Machine Learning",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/full/10.1080/0015198X.2024.2350952"
+    },
+    {
+      "context": "Capacity Constraints in Hedge Funds: The Relation between Fund Performance and Cohort SizeFull AccessDavid Forsberg, David R. Gallagher & Geoffrey J. WarrenFinancial Analysts Journal, Volume 78, 2022 - Issue 2Research Article | Published online: 07 Mar 2022 | Views: 2154 | Citations: 5AbstractFull Text",
+      "doi": "10.1080/0015198X.2021.1996200",
+      "title": "Capacity Constraints in Hedge Funds: The Relation between Fund Performance and Cohort Size",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/full/10.1080/0015198X.2021.1996200"
+    },
+    {
+      "context": "Behaviorial Finance: Past Battles and Future EngagementsFull AccessMeir StatmanFinancial Analysts Journal, Volume 55, 1999 - Issue 6Research Article | Published online: 02 Jan 2019 | Views: 874 | Citations: 202AbstractSummaryFull Text",
+      "doi": "10.2469/faj.v55.n6.2311",
+      "title": "Behaviorial Finance: Past Battles and Future Engagements",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/abs/10.2469/faj.v55.n6.2311"
+    },
+    {
+      "context": "Active Management in Mostly Efficient MarketsFull AccessRobert C. Jones CFA & Russ WermersFinancial Analysts Journal, Volume 67, 2011 - Issue 6Research Article | Published online: 30 Dec 2018 | Views: 820 | Citations: 54AbstractSummaryFull Text",
+      "doi": "10.2469/faj.v67.n6.5",
+      "title": "Active Management in Mostly Efficient Markets",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/abs/10.2469/faj.v67.n6.5"
+    },
+    {
+      "context": "The Courage of Misguided ConvictionsFull AccessBrad M. Barber & Terrance OdeanFinancial Analysts Journal, Volume 55, 1999 - Issue 6Research Article | Published online: 02 Jan 2019 | Views: 1022 | Citations: 215AbstractSummaryFull Text",
+      "doi": "10.2469/faj.v55.n6.2313",
+      "title": "The Courage of Misguided Convictions",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/abs/10.2469/faj.v55.n6.2313"
+    },
+    {
+      "context": "Challenging the Conventional Wisdom on Active Management: A Review of the Past 20 Years of Academic Literature on Actively Managed Mutual FundsFull AccessK.J. Martijn Cremers, Jon A. Fulkerson & Timothy B. Riley CFAFinancial Analysts Journal, Volume 75, 2019 - Issue 4Research Article | Published online: 18 Jul 2019 | Views: 11194 | Citations: 70AbstractFull Text",
+      "doi": "10.1080/0015198X.2019.1628555",
+      "title": "Challenging the Conventional Wisdom on Active Management: A Review of the Past 20 Years of Academic Literature on Actively Managed Mutual Funds",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/full/10.1080/0015198X.2019.1628555"
+    },
+    {
+      "context": "Rethinking Variable Importance in Machine Learning: An Economic Perspective on Empirical Asset PricingFull AccessYonghwan Jo & Yong Hwi KimFinancial Analysts Journal, Volume 82, 2026 - Issue 2Research Article | Published online: 27 Feb 2026 | Views: 1316AbstractFull Text",
+      "doi": "10.1080/0015198X.2026.2621646",
+      "title": "Rethinking Variable Importance in Machine Learning: An Economic Perspective on Empirical Asset Pricing",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/full/10.1080/0015198X.2026.2621646"
+    }
+  ],
+  "http": 200,
+  "text_excerpt": "Journals Close Journals Menu Browse all journals Browse all journals A-Z Open access journals Open Select (hybrid) journals Browse all books Explore Taylor & Francis eBooks Publish Find a journal Search calls for papers Journal Suggester Open access publishing Find guidance on Author Services Browse by subject Area Studies Arts Behavioral Sciences Bioscience Built Environment Communication Studies Computer Science Earth Sciences Economics, Finance, Business & Industry Education Engineering & Technology Environment & Agriculture Environment and Sustainability Food Science & Technology Geography Global Development Health and Social Care Humanities Information Science Language & Literature Law Mathematics & Statistics Medicine, Dentistry, Nursing & Allied Health Museum and Heritage Studies Physical Sciences Politics & International Relations Social Sciences Sports and Leisure Tourism, Hospitality and Events Urban Studies Search Close Search Menu Publish Why publish with us? Find a journal Search calls for papers Journal Suggester Step-by-step guide Open access publishing We're here to help Find guidance on Author Services Access provided by FernUniversitaet Login | Register Log in or Register Login Register Cart Add to Cart Search, Browse, or PublishClose Menu Search Close search Journals Browse by subject Social Sciences & Humanities Area Studies Arts Communication Studies Economics, Finance, Business & Industry Education Geography Humanities Language & Literature Law Museum an",
+  "title": "Search results | Taylor & Francis Online",
+  "total": "205",
+  "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/action/doSearch?AllField=%28%22mutual+fund%22+OR+%22active+management%22+OR+%22active+investing%22+OR+%22fund+performance%22+OR+%22fund+flows%22+OR+%22flow-performance%22+OR+%22redemption+risk%22+OR+%22investor+behavior%22+OR+%22institutional+investors%22+OR+%22fund+governance%22+OR+%22managerial+incentives%22%29+AND+%28%22behavioral+finance%22+OR+%22overconfidence%22+OR+%22sentiment%22+OR+%22herding%22+OR+%22reaching+for+yield%22+OR+%22machine+learning%22+OR+%22artificial+intelligence%22+OR+%22big+data%22+OR+%22text+analysis%22+OR+%22portfolio+optimization%22%29&SeriesKey=ufaj20&pageSize=20",
+  "returned": 20,
+  "checked_at": "2026-11-22T11:41:32+0100",
+  "search_id": "44a46b10fa8d922f"
+}

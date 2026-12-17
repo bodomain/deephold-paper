@@ -1,0 +1,36 @@
+{
+  "doi": "10.1017/s0022109022000618",
+  "rank": 133,
+  "status": "Erfolg",
+  "path": "09_Fonds_Skill_Timing_Alpha/2023_Evans_Diseconomies_of_Scale_in_Quantitative_and_Fun.pdf",
+  "route": "Repositorium",
+  "version": "Fassung laut Repositorium",
+  "attempts": [
+    {
+      "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/8673D7E04C2F35E3F1A226782AEA5CC5/S0022109022000618a.pdf/div-class-title-diseconomies-of-scale-in-quantitative-and-fundamental-investment-styles-div.pdf",
+      "outcome": "HTTPSConnectionPool(host='www.cambridge.org', port=443): Read timed out. (read timeout=10)"
+    },
+    {
+      "url": "https://doi.org/10.2139/ssrn.2933546",
+      "outcome": "HTTP 403"
+    },
+    {
+      "url": "https://nbn-resolving.org/urn:nbn:de:bvb:384-opus4-941326",
+      "outcome": "HTTPSConnectionPool(host='nbn-resolving.org', port=443): Max retries exceeded with url: /urn:nbn:de:bvb:384-opus4-941326 (Caused by SSLError(SSLCertVerification"
+    },
+    {
+      "url": "https://opus.bibliothek.uni-augsburg.de/opus4/files/94132/94132.pdf",
+      "discovery_source": "Repositorium Universität Augsburg",
+      "outcome": "PDF geprüft"
+    }
+  ],
+  "next_step": "",
+  "resolver": "https://doi.org/10.1017/s0022109022000618",
+  "oa_index": "Geprüft",
+  "reason": "",
+  "url": "https://opus.bibliothek.uni-augsburg.de/opus4/frontdoor/deliver/index/docId/94132/file/94132.pdf",
+  "pages": 30,
+  "sha256": "a70696431360dfe3931fbbbb894a3e9a2d93048bb29ec6e6441d5188b38df191",
+  "followup_pdf": true,
+  "title_index_followup": "OpenAlex HTTP 429 trotz erneutem Versuch"
+}

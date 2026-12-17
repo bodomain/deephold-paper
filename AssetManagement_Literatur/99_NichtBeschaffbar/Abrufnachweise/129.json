@@ -1,0 +1,21 @@
+{
+  "doi": "10.1057/s41260-023-00345-w",
+  "rank": 129,
+  "status": "Erfolg",
+  "path": "15_ESG_ActiveOwnership/2024_Zink_Which_investors_support_the_transition_toward.pdf",
+  "route": "OA",
+  "version": "publishedVersion",
+  "attempts": [
+    {
+      "url": "https://link.springer.com/content/pdf/10.1057/s41260-023-00345-w.pdf",
+      "outcome": "PDF geprüft"
+    }
+  ],
+  "next_step": "",
+  "resolver": "https://doi.org/10.1057/s41260-023-00345-w",
+  "oa_index": "Geprüft",
+  "url": "https://link.springer.com/content/pdf/10.1057/s41260-023-00345-w.pdf",
+  "license": "cc-by",
+  "pages": 15,
+  "sha256": "4c568a26ab743e444515eda375cbec9cfcb8099986395a913f3f3e4511127942"
+}

@@ -1,0 +1,30 @@
+{
+  "doi": "10.1111/jofi.12509",
+  "rank": 51,
+  "status": "Erfolg",
+  "path": "09_Fonds_Skill_Timing_Alpha/2017_PASTOR_Do_Funds_Make_More_When_They_Trade_More.pdf",
+  "route": "Repositorium",
+  "version": "NBER Working Paper w20700",
+  "attempts": [
+    {
+      "url": "https://doi.org/10.1111/jofi.12509",
+      "outcome": "Öffentlicher Hinweis ohne bestätigte offene Verlagslizenz"
+    },
+    {
+      "url": "https://doi.org/10.2139/ssrn.2524397",
+      "outcome": "HTTP 403"
+    },
+    {
+      "url": "https://www.nber.org/system/files/working_papers/w20700/w20700.pdf",
+      "discovery_source": "https://data.nber.org/nber_paper_chapter_metadata/tsv/ref.tsv",
+      "outcome": "PDF geprüft"
+    }
+  ],
+  "next_step": "",
+  "resolver": "https://doi.org/10.1111/jofi.12509",
+  "oa_index": "Geprüft",
+  "reason": "",
+  "url": "https://www.nber.org/system/files/working_papers/w20700/w20700.pdf",
+  "pages": 51,
+  "sha256": "a444e5e3886e31a66a3e23eecbae46bb9bb703f5270d5664813d43f48c77028b"
+}

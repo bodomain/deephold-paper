@@ -1,0 +1,22 @@
+{
+  "doi": "10.1016/j.jfineco.2006.09.007",
+  "rank": 92,
+  "status": "Erfolg",
+  "path": "11_FundFlows_Anlegerverhalten/2007_Coval_Asset_fire_sales_and_purchases_in_equity_mark.pdf",
+  "route": "Repositorium",
+  "version": "NBER Working Paper w11357",
+  "attempts": [
+    {
+      "url": "https://www.nber.org/system/files/working_papers/w11357/w11357.pdf",
+      "discovery_source": "https://data.nber.org/nber_paper_chapter_metadata/tsv/ref.tsv",
+      "outcome": "PDF geprüft"
+    }
+  ],
+  "next_step": "",
+  "resolver": "https://doi.org/10.1016/j.jfineco.2006.09.007",
+  "oa_index": "Technisch offen (ValueError, HTTP –)",
+  "reason": "",
+  "url": "https://www.nber.org/system/files/working_papers/w11357/w11357.pdf",
+  "pages": 43,
+  "sha256": "a822a9efe0c4c346aa8d0b554adcc797e814423688857b3f418e63bd1400de98"
+}

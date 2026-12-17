@@ -1,0 +1,43 @@
+{
+  "doi": "10.1016/j.jfineco.2024.103831",
+  "rank": 29,
+  "status": "Erfolg",
+  "path": "15_ESG_ActiveOwnership/2024_Gantchev_Sustainability_or_performance_Ratings_and.pdf",
+  "route": "Repositorium",
+  "version": "Akzeptiertes Manuskript",
+  "attempts": [
+    {
+      "url": "https://www.ecgi.global/sites/default/files/2026-09/fin-747-2021_sustainability_or_performance_ratings_and_fund_managers_ince_1.pdf",
+      "outcome": "Kein anhand von Titel, Autor und PDF-Struktur bestätigter Volltext"
+    },
+    {
+      "url": "https://doi.org/10.2139/ssrn.3731006",
+      "outcome": "HTTP 403"
+    },
+    {
+      "url": "https://doi.org/10.17632/7pbjvjsbvb",
+      "outcome": "Kein anhand von Titel, Autor und PDF-Struktur bestätigter Volltext"
+    },
+    {
+      "url": "https://doi.org/10.17632/7pbjvjsbvb.1",
+      "outcome": "Kein anhand von Titel, Autor und PDF-Struktur bestätigter Volltext"
+    },
+    {
+      "url": "https://doi.org/10.17632/7pbjvjsbvb.2",
+      "outcome": "Kein anhand von Titel, Autor und PDF-Struktur bestätigter Volltext"
+    },
+    {
+      "url": "https://wrap.warwick.ac.uk/id/eprint/184598/1/WRAP-sustainability-performance-ratings-fund-managers-incentives-Gantchev-2024.pdf",
+      "discovery_source": "Repositorium University of Warwick",
+      "outcome": "PDF geprüft"
+    }
+  ],
+  "next_step": "",
+  "resolver": "https://doi.org/10.1016/j.jfineco.2024.103831",
+  "oa_index": "Geprüft",
+  "reason": "",
+  "url": "https://wrap.warwick.ac.uk/id/eprint/184598/1/WRAP-sustainability-performance-ratings-fund-managers-incentives-Gantchev-2024.pdf",
+  "pages": 22,
+  "sha256": "17407d73a5127ceb3ce8e965d9ccafe15e1af82d5b9ace87400a72d2ea496024",
+  "followup_pdf": true
+}

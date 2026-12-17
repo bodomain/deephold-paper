@@ -1,0 +1,38 @@
+{
+  "doi": "10.1016/j.jfineco.2015.05.002",
+  "rank": 10,
+  "status": "Erfolg",
+  "path": "09_Fonds_Skill_Timing_Alpha/2015_Berk_Measuring_skill_in_the_mutual_fund_industry.pdf",
+  "route": "OA",
+  "version": "Working Paper",
+  "attempts": [
+    {
+      "url": "https://repository.upenn.edu/bitstreams/cd4817ba-a207-40c0-be24-ef9d379baa37/download",
+      "outcome": "Kein anhand von Titel, Autor und PDF-Struktur bestätigter Volltext"
+    },
+    {
+      "url": "https://repository.upenn.edu/fnce_papers/205",
+      "outcome": "Kein anhand von Titel, Autor und PDF-Struktur bestätigter Volltext"
+    },
+    {
+      "url": "https://doi.org/10.2139/ssrn.2038108",
+      "outcome": "HTTP 403"
+    },
+    {
+      "url": "https://repository.upenn.edu/handle/20.500.14332/34294",
+      "outcome": "Kein anhand von Titel, Autor und PDF-Struktur bestätigter Volltext"
+    },
+    {
+      "url": "https://w4.stern.nyu.edu/finance/docs/pdfs/Seminars/1301w-binsbergen.pdf",
+      "discovery_source": "Öffentliche Autorenseite bzw. Universitätsseminar",
+      "outcome": "PDF geprüft"
+    }
+  ],
+  "next_step": "",
+  "resolver": "https://doi.org/10.1016/j.jfineco.2015.05.002",
+  "oa_index": "Geprüft",
+  "reason": "",
+  "url": "https://w4.stern.nyu.edu/finance/docs/pdfs/Seminars/1301w-binsbergen.pdf",
+  "pages": 51,
+  "sha256": "3a0a67240d57e1df10762573872a53fd63b77d73d652ebde333becbff63434e5"
+}

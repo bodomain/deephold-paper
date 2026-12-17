@@ -1,0 +1,22 @@
+{
+  "doi": "10.1016/j.jfineco.2014.11.008",
+  "rank": 9,
+  "status": "Erfolg",
+  "path": "09_Fonds_Skill_Timing_Alpha/2015_Pastor_Scale_and_skill_in_active_management.pdf",
+  "route": "Repositorium",
+  "version": "NBER Working Paper w19891",
+  "attempts": [
+    {
+      "url": "https://www.nber.org/system/files/working_papers/w19891/w19891.pdf",
+      "discovery_source": "https://data.nber.org/nber_paper_chapter_metadata/tsv/ref.tsv",
+      "outcome": "PDF geprüft"
+    }
+  ],
+  "next_step": "",
+  "resolver": "https://doi.org/10.1016/j.jfineco.2014.11.008",
+  "oa_index": "Geprüft",
+  "reason": "",
+  "url": "https://www.nber.org/system/files/working_papers/w19891/w19891.pdf",
+  "pages": 51,
+  "sha256": "999c673fa0b89caed3af540f864247fe5fb0a99a23c45ebd76fee011029915ec"
+}

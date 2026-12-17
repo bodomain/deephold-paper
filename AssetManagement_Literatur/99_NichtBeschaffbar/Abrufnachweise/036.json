@@ -1,0 +1,26 @@
+{
+  "doi": "10.1093/rfs/hhac007",
+  "rank": 36,
+  "status": "Erfolg",
+  "path": "13_FixedIncome_Fonds_Liquiditaet/2022_Ma_Mutual_Fund_Liquidity_Transformation_and_Reverse.pdf",
+  "route": "OA",
+  "version": "Working Paper",
+  "attempts": [
+    {
+      "url": "https://doi.org/10.2139/ssrn.3640861",
+      "outcome": "HTTP 403"
+    },
+    {
+      "url": "https://rodneywhitecenter.wharton.upenn.edu/wp-content/uploads/2020/12/21-20.Zeng2_.pdf",
+      "discovery_source": "Wharton Rodney L. White Center for Financial Research",
+      "outcome": "PDF geprüft"
+    }
+  ],
+  "next_step": "",
+  "resolver": "https://doi.org/10.1093/rfs/hhac007",
+  "oa_index": "Geprüft",
+  "reason": "",
+  "url": "https://rodneywhitecenter.wharton.upenn.edu/wp-content/uploads/2020/12/21-20.Zeng2_.pdf",
+  "pages": 71,
+  "sha256": "0cdc0e20b52b25171527ef6097bbeb7d85a66a932db9d9c6c9eb5209b38e9a5e"
+}

@@ -1,0 +1,138 @@
+{
+  "journal": "Journal of Asset Management",
+  "provider": "springer",
+  "clusters": "A AND D",
+  "query": "(\"alpha\" OR \"excess return\" OR \"abnormal return\" OR \"risk-adjusted return\" OR \"performance evaluation\" OR \"performance attribution\" OR \"performance persistence\" OR \"benchmark\" OR \"tracking error\" OR \"information ratio\" OR \"Sharpe ratio\") AND (\"hedge fund\" OR \"bond fund\" OR \"fixed income\" OR \"equity fund\" OR \"alternative investments\" OR \"multi-asset\" OR \"ESG\" OR \"sustainable investing\" OR \"quantitative active\" OR \"smart beta\")",
+  "window": "All years searched; selection focus 2000-2026",
+  "page_limit": 20,
+  "articles": [
+    {
+      "context": "Article Full access Smart beta ESG disclosure This research aims to examine several approaches, most commonly used by portfolio managers, to construct smart beta indices integrating... Besbes Yasmine, Maher Kooli in Journal of Asset Management 12 February 2022",
+      "doi": "10.1057/s41260-022-00257-1",
+      "title": "Smart beta ESG disclosure",
+      "url": "https://link-springer-com.ub-proxy.fernuni-hagen.de/article/10.1057/s41260-022-00257-1"
+    },
+    {
+      "context": "Article Full access Selection ability, timing ability, and performance persistence of Indian fixed income mutual funds In this study, we evaluate performance of the Indian fixed income mutual funds using a comprehensive sample of funds over a period from April 2015 to... Mayank Patel, Vinodh Madhavan, Supratim Das Gupta in Journal of Asset Management 20 January 2022",
+      "doi": "10.1057/s41260-021-00253-x",
+      "title": "Selection ability, timing ability, and performance persistence of Indian fixed income mutual funds",
+      "url": "https://link-springer-com.ub-proxy.fernuni-hagen.de/article/10.1057/s41260-021-00253-x"
+    },
+    {
+      "context": "Article Full access Information content of hedge fund actions The trading activities of hedge funds, as reflected in their reported fund returns and equity holdings returns, contain valuable information about... Ziye Zoe Nie, Xiaohui Yang, Yumeng Yang in Journal of Asset Management 12 September 2026",
+      "doi": "10.1057/s41260-026-00469-9",
+      "title": "Information content of hedge fund actions",
+      "url": "https://link-springer-com.ub-proxy.fernuni-hagen.de/article/10.1057/s41260-026-00469-9"
+    },
+    {
+      "context": "Article Full access Monetary policy after the crisis: A threat to hedge funds' alphas? We examine the effects of US monetary policy announcements during and after the Great Financial Crisis on the average abnormal returns (the “alpha”)... Alexander Berglund, Massimo Guidolin, Manuela Pedio in Journal of Asset Management 30 April 2020",
+      "doi": "10.1057/s41260-020-00160-7",
+      "title": "Monetary policy after the crisis: A threat to hedge funds' alphas?",
+      "url": "https://link-springer-com.ub-proxy.fernuni-hagen.de/article/10.1057/s41260-020-00160-7"
+    },
+    {
+      "context": "Article Full access ESG criteria and the credit risk of corporate bond portfolios Demand for sustainable fixed-income investment solutions is surging but there is hardly research on the impact of sustainability on the risk... Andre Höck, Tobias Bauckloh, ... Christian Klein in Journal of Asset Management 25 October 2023 Open access",
+      "doi": "10.1057/s41260-023-00337-w",
+      "title": "ESG criteria and the credit risk of corporate bond portfolios",
+      "url": "https://link-springer-com.ub-proxy.fernuni-hagen.de/article/10.1057/s41260-023-00337-w"
+    },
+    {
+      "context": "Article Full access The ESG ETFs in the UK This study examines the performance of 49 so-called ESG ETFs in the UK. These funds apply environmental, social and governance criteria in their... Gerasimos G. Rompotis in Journal of Asset Management 17 January 2022",
+      "doi": "10.1057/s41260-021-00251-z",
+      "title": "The ESG ETFs in the UK",
+      "url": "https://link-springer-com.ub-proxy.fernuni-hagen.de/article/10.1057/s41260-021-00251-z"
+    },
+    {
+      "context": "Article Full access Optimizing asset allocation in the COVID-19 era: curtailing variance and VaR while enhancing sharpe ratio across conventional and green assets This study examines the impact of short-selling regulations on asset performance across three market regimes-pre-Covid-19 stability, the Covid-19... Indranarain Ramlall in Journal of Asset Management 05 September 2025",
+      "doi": "10.1057/s41260-025-00424-0",
+      "title": "Optimizing asset allocation in the COVID-19 era: curtailing variance and VaR while enhancing sharpe ratio across conventional and green assets",
+      "url": "https://link-springer-com.ub-proxy.fernuni-hagen.de/article/10.1057/s41260-025-00424-0"
+    },
+    {
+      "context": "Article Full access How the pandemic taught us to turn smart beta into real alpha The ongoing COVID-19 pandemic has strongly reminded equity investors that rare but extreme events occur from time to time. At the individual firm... Christopher Kantos, Dan diBartolomeo in Journal of Asset Management 17 November 2020",
+      "doi": "10.1057/s41260-020-00195-w",
+      "title": "How the pandemic taught us to turn smart beta into real alpha",
+      "url": "https://link-springer-com.ub-proxy.fernuni-hagen.de/article/10.1057/s41260-020-00195-w"
+    },
+    {
+      "context": "Article Full access Do smart beta ETFs deliver persistent performance? This paper analyses smart beta ETF performance and provides the first evidence on the funds’ performance persistence. Our sample is comprised of 152... Cesario Mateus, Irina B. Mateus, Marco Soggiu in Journal of Asset Management 16 July 2020",
+      "doi": "10.1057/s41260-020-00174-1",
+      "title": "Do smart beta ETFs deliver persistent performance?",
+      "url": "https://link-springer-com.ub-proxy.fernuni-hagen.de/article/10.1057/s41260-020-00174-1"
+    },
+    {
+      "context": "Article Full access Socially responsible investing in hedge funds Socially responsible investing (SRI) has gained popularity in recent years, but the evidence is mixed as to whether SRI affects investor returns. We... Greg Filbeck, Timothy A. Krause, Lauren Reis in Journal of Asset Management 12 August 2016",
+      "doi": "10.1057/s41260-016-0022-7",
+      "title": "Socially responsible investing in hedge funds",
+      "url": "https://link-springer-com.ub-proxy.fernuni-hagen.de/article/10.1057/s41260-016-0022-7"
+    },
+    {
+      "context": "Article Full access The performance of anti-ESG ETFs in the United States The performance of 18 equity Anti-ESG Exchange Traded Funds (ETFs) traded in the USA is examined in this article. These ETFs seek to fulfill the... Gerasimos G. Rompotis in Journal of Asset Management 15 October 2024",
+      "doi": "10.1057/s41260-024-00381-0",
+      "title": "The performance of anti-ESG ETFs in the United States",
+      "url": "https://link-springer-com.ub-proxy.fernuni-hagen.de/article/10.1057/s41260-024-00381-0"
+    },
+    {
+      "context": "Article Full access Trends everywhere? The case of hedge fund styles This paper investigates empirically whether time-series momentum returns can explain the performance of hedge funds in the cross section. Relying on... Charles Chevalier, Serge Darolles in Journal of Asset Management 28 October 2019",
+      "doi": "10.1057/s41260-019-00141-5",
+      "title": "Trends everywhere? The case of hedge fund styles",
+      "url": "https://link-springer-com.ub-proxy.fernuni-hagen.de/article/10.1057/s41260-019-00141-5"
+    },
+    {
+      "context": "Article Full access A refinement to the Sharpe ratio and information ratio By modifying the denominator, both the Sharpe ratio and information ratio provide correct rankings during periods of negative excess returns. Craig Israelsen in Journal of Asset Management 01 April 2005",
+      "doi": "10.1057/palgrave.jam.2240158",
+      "title": "A refinement to the Sharpe ratio and information ratio",
+      "url": "https://link-springer-com.ub-proxy.fernuni-hagen.de/article/10.1057/palgrave.jam.2240158"
+    },
+    {
+      "context": "Article Full access Modern portfolio theory with sharia: a comparative analysis Despite Muslims comprising a quarter of the world’s population, almost none of the $100 trillion in professionally managed global assets are sharia... John A. Sandwick, Pablo Collazzo in Journal of Asset Management 10 October 2020 Open access",
+      "doi": "10.1057/s41260-020-00187-w",
+      "title": "Modern portfolio theory with sharia: a comparative analysis",
+      "url": "https://link-springer-com.ub-proxy.fernuni-hagen.de/article/10.1057/s41260-020-00187-w"
+    },
+    {
+      "context": "Article Full access ESG or E, S and G investing: a portfolio approach The study evaluates the performance of Environmental, Social and Governance (ESG)-based active portfolio strategies. It uses annual data of ESG... Samveg Patel in Journal of Asset Management 09 June 2025",
+      "doi": "10.1057/s41260-025-00409-z",
+      "title": "ESG or E, S and G investing: a portfolio approach",
+      "url": "https://link-springer-com.ub-proxy.fernuni-hagen.de/article/10.1057/s41260-025-00409-z"
+    },
+    {
+      "context": "Article Full access Derivative applications to asset allocation and multi-asset management This article provides applications of derivatives to asset allocation and multi-asset management. The four applications include using futures for... William Cazalet, Dimitri Curtil, ... Shubham Upadhyay in Journal of Asset Management 27 September 2024",
+      "doi": "10.1057/s41260-024-00364-1",
+      "title": "Derivative applications to asset allocation and multi-asset management",
+      "url": "https://link-springer-com.ub-proxy.fernuni-hagen.de/article/10.1057/s41260-024-00364-1"
+    },
+    {
+      "context": "Article Full access ESG index performance: European evidence ESG investing and its financial performance is nowadays a hot topic luring the attention of all economic agents. All developed financial markets... Hager Kossentini, Olfa Belhassine, Amel Zenaidi in Journal of Asset Management 29 May 2024",
+      "doi": "10.1057/s41260-024-00361-4",
+      "title": "ESG index performance: European evidence",
+      "url": "https://link-springer-com.ub-proxy.fernuni-hagen.de/article/10.1057/s41260-024-00361-4"
+    },
+    {
+      "context": "Article Full access Comparative analysis of long-term returns, financial considerations, and measurement challenges in future ESG investing ESG investing, targeting financial and social gains, is influenced by a company’s natural resource usage, greenhouse gas emissions, pollution, energy... Olakunle Oloruntobi, Adel Gohari, ... Siti Marsila Mhd. Ruslan in Journal of Asset Management 25 February 2025",
+      "doi": "10.1057/s41260-025-00397-0",
+      "title": "Comparative analysis of long-term returns, financial considerations, and measurement challenges in future ESG investing",
+      "url": "https://link-springer-com.ub-proxy.fernuni-hagen.de/article/10.1057/s41260-025-00397-0"
+    },
+    {
+      "context": "Article Full access Equity factors for multi-asset class portfolios: a strategic asset allocation perspective This paper highlights the long run, strategic benefits of factor premia as a complement (overlay) to an underlying exposure to equities and bonds. We... Stefano Cavaglia, Louis Scott, ... Tarun Gupta in Journal of Asset Management 10 March 2022",
+      "doi": "10.1057/s41260-022-00262-4",
+      "title": "Equity factors for multi-asset class portfolios: a strategic asset allocation perspective",
+      "url": "https://link-springer-com.ub-proxy.fernuni-hagen.de/article/10.1057/s41260-022-00262-4"
+    },
+    {
+      "context": "Article Full access The profiles of merged hedge funds, funds of hedge funds, and CTA This study examines the profiles of 412 merged hedge funds (HFs), funds of HFs (FoHFs), and commodity trading advisors (CTAs) over the January 1994... Greg N. Gregoriou, Maher Kooli in Journal of Asset Management 05 July 2016",
+      "doi": "10.1057/s41260-016-0002-y",
+      "title": "The profiles of merged hedge funds, funds of hedge funds, and CTA",
+      "url": "https://link-springer-com.ub-proxy.fernuni-hagen.de/article/10.1057/s41260-016-0002-y"
+    }
+  ],
+  "http": 200,
+  "text_excerpt": "Skip to main content Log in Menu Find a journal Publish with us Track your research Search Saved research Cart Search Search for articles, journals, books, authors, videos Search Search Advanced search Search help Want to try a new way to search? Ask a research question. Filters Showing 1-20 of 414 results Content type Article (414) Research article (396) Publishing model Open access (53) Date published Last 3 months Last 6 months Last 12 months Last 24 months Custom dates Start year (Y​Y​Y​Y) End year (Y​Y​Y​Y) Please match the four-digit year format, e.g. 2025. Please ensure the End year is greater than or equal to Start year. Languages English (414) Subjects Financial market dynamics and investor behavior (214) Quantitative finance (201) Behavioral finance (137) Capital markets (115) Investment appraisal (113) Microfinance (106) Mathematical finance (95) Statistical finance (85) Analysis (66) Risk theory (59) Financial econometrics (52) Financial economics (45) Investments and securities (39) Risk management (38) Performance assessment (37) Islamic finance (33) Disciplines Finance (414) Subdisciplines Finance, general (414) Financial services (414) Risk management (414) Sustainable Development Goals (SDGs) Learn more about Springer Nature's SDG Programme Climate action (8) Affordable and clean energy (7) Industry, innovation and infrastructure (4) Responsible consumption and production (3) Decent work and economic growth (2) Gender equality (1) Peace, justice, and strong i",
+  "title": "Search research articles and books | Springer Nature Link",
+  "total": "414",
+  "url": "https://link-springer-com.ub-proxy.fernuni-hagen.de/search?query=%28%22alpha%22+OR+%22excess+return%22+OR+%22abnormal+return%22+OR+%22risk-adjusted+return%22+OR+%22performance+evaluation%22+OR+%22performance+attribution%22+OR+%22performance+persistence%22+OR+%22benchmark%22+OR+%22tracking+error%22+OR+%22information+ratio%22+OR+%22Sharpe+ratio%22%29+AND+%28%22hedge+fund%22+OR+%22bond+fund%22+OR+%22fixed+income%22+OR+%22equity+fund%22+OR+%22alternative+investments%22+OR+%22multi-asset%22+OR+%22ESG%22+OR+%22sustainable+investing%22+OR+%22quantitative+active%22+OR+%22smart+beta%22%29&facet-journal-id=41260&search-within=Journal&sortBy=relevance",
+  "returned": 20,
+  "checked_at": "2026-11-22T11:41:12+0100",
+  "search_id": "6b10c6f886f27306"
+}

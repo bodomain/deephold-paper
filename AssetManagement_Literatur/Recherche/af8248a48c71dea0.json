@@ -1,0 +1,138 @@
+{
+  "journal": "Financial Analysts Journal",
+  "provider": "taylor",
+  "clusters": "B AND D",
+  "query": "(\"manager skill\" OR \"managerial ability\" OR \"market timing\" OR \"security selection\" OR \"stock picking\" OR \"investment skill\" OR \"superior performance\" OR \"active share\") AND (\"hedge fund\" OR \"bond fund\" OR \"fixed income\" OR \"equity fund\" OR \"alternative investments\" OR \"multi-asset\" OR \"ESG\" OR \"sustainable investing\" OR \"quantitative active\" OR \"smart beta\")",
+  "window": "All years searched; selection focus 2000-2026",
+  "page_limit": 20,
+  "articles": [
+    {
+      "context": "Hedge-Fund Benchmarks: Information Content and BiasesFull AccessWilliam Fung & David A. HsiehFinancial Analysts Journal, Volume 58, 2002 - Issue 1Research Article | Published online: 02 Jan 2019 | Views: 305 | Citations: 161AbstractSummaryFull Text",
+      "doi": "10.2469/faj.v58.n1.2507",
+      "title": "Hedge-Fund Benchmarks: Information Content and Biases",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/abs/10.2469/faj.v58.n1.2507"
+    },
+    {
+      "context": "Hedge Fund Performance: End of an Era?Full AccessNicolas P.B. Bollen, Juha Joenväärä & Mikko KauppilaFinancial Analysts Journal, Volume 77, 2021 - Issue 3Research Article | Published online: 10 Jun 2021 | Views: 5091 | Citations: 36AbstractFull Text",
+      "doi": "10.1080/0015198X.2021.1921564",
+      "title": "Hedge Fund Performance: End of an Era?",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/full/10.1080/0015198X.2021.1921564"
+    },
+    {
+      "context": "Predictability in Hedge Fund Returns (corrected)Full AccessNoël Amenc, Sina El Bied & Lionel MartelliniFinancial Analysts Journal, Volume 59, 2003 - Issue 5Research Article | Published online: 02 Jan 2019 | Views: 198 | Citations: 95AbstractSummaryFull Text",
+      "doi": "10.2469/faj.v59.n5.2562",
+      "title": "Predictability in Hedge Fund Returns (corrected)",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/abs/10.2469/faj.v59.n5.2562"
+    },
+    {
+      "context": "Global Hedge Funds: Risk, Return, and Market TimingFull AccessHung-Gay Fung, Xiaoqing Eleanor Xu & Jot YauFinancial Analysts Journal, Volume 58, 2002 - Issue 6Research Article | Published online: 02 Jan 2019 | Views: 330 | Citations: 71AbstractSummaryFull Text",
+      "doi": "10.2469/faj.v58.n6.2483",
+      "title": "Global Hedge Funds: Risk, Return, and Market Timing",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/abs/10.2469/faj.v58.n6.2483"
+    },
+    {
+      "context": "A Reassessment of Hedge Fund Returns Using Daily Return DataFull AccessChristos Antoniadis & Spyros SkourasFinancial Analysts Journal, Volume 82, 2026 - Issue 2Research Article | Published online: 10 Apr 2026 | Views: 1394AbstractFull Text",
+      "doi": "10.1080/0015198X.2026.2640981",
+      "title": "A Reassessment of Hedge Fund Returns Using Daily Return Data",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/full/10.1080/0015198X.2026.2640981"
+    },
+    {
+      "context": "Flows, Price Pressure, and Hedge Fund ReturnsFull AccessKatja Ahoniemi & Petri JylhäFinancial Analysts Journal, Volume 70, 2014 - Issue 5Research Article | Published online: 28 Dec 2018 | Views: 209 | Citations: 8AbstractSummaryFull Text",
+      "doi": "10.2469/faj.v70.n5.1",
+      "title": "Flows, Price Pressure, and Hedge Fund Returns",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/abs/10.2469/faj.v70.n5.1"
+    },
+    {
+      "context": "Identifying Hedge Fund Skill by Using Peer CohortsFull AccessDavid Forsberg, David R. Gallagher & Geoffrey J. WarrenFinancial Analysts Journal, Volume 77, 2021 - Issue 2Research Article | Published online: 02 Apr 2021 | Views: 1853 | Citations: 5AbstractFull Text",
+      "doi": "10.1080/0015198X.2021.1875716",
+      "title": "Identifying Hedge Fund Skill by Using Peer Cohorts",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/full/10.1080/0015198X.2021.1875716"
+    },
+    {
+      "context": "Hedge Fund Performance: 1990–1999Full AccessBing LiangFinancial Analysts Journal, Volume 57, 2001 - Issue 1Research Article | Published online: 02 Jan 2019 | Views: 501 | Citations: 102AbstractSummaryFull Text",
+      "doi": "10.2469/faj.v57.n1.2415",
+      "title": "Hedge Fund Performance: 1990–1999",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/abs/10.2469/faj.v57.n1.2415"
+    },
+    {
+      "context": "Hedge Fund Risk Fundamentals (a review)Full AccessMurad J. Antia CFA | Financial Analysts Journal, Volume 61, 2005 - Issue 1Book Review | Published online: 02 Jan 2019 | Views: 142AbstractFull Text",
+      "doi": "10.2469/faj.v61.n1.2688",
+      "title": "Hedge Fund Risk Fundamentals (a review)",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/full/10.2469/faj.v61.n1.2688"
+    },
+    {
+      "context": "Asset Allocation: Risk Models for Alternative InvestmentsFull AccessNiels Pedersen, Sébastien Page CFA & Fei He CFAFinancial Analysts Journal, Volume 70, 2014 - Issue 3Research Article | Published online: 28 Dec 2018 | Views: 1180 | Citations: 30AbstractSummaryFull Text",
+      "doi": "10.2469/faj.v70.n3.4",
+      "title": "Asset Allocation: Risk Models for Alternative Investments",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/abs/10.2469/faj.v70.n3.4"
+    },
+    {
+      "context": "Active Share and the Predictability of the Performance of Separate AccountsFull AccessK. J. Martijn Cremers, Jon A. Fulkerson & Timothy B. Riley CFAFinancial Analysts Journal, Volume 78, 2022 - Issue 1Research Article | Published online: 03 Feb 2022 | Views: 2765 | Citations: 11AbstractFull Text",
+      "doi": "10.1080/0015198X.2021.1984826",
+      "title": "Active Share and the Predictability of the Performance of Separate Accounts",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/full/10.1080/0015198X.2021.1984826"
+    },
+    {
+      "context": "Investing, Hedge-Fund StyleFull AccessMichael H. SteinhardtFinancial Analysts Journal, Volume 38, 1982 - Issue 6Research Article | Published online: 31 Dec 2018 | Views: 20 | Citations: 1Full Text",
+      "doi": "10.2469/faj.v38.n6.33",
+      "title": "Investing, Hedge-Fund Style",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/abs/10.2469/faj.v38.n6.33"
+    },
+    {
+      "context": "Maturity-Matched Bond Fund PerformanceFull AccessMarkus Natter, Martin Rohleder & Marco WilkensFinancial Analysts Journal, Volume 77, 2021 - Issue 2Research Article | Published online: 25 Feb 2021 | Views: 1672 | Citations: 5AbstractFull Text",
+      "doi": "10.1080/0015198X.2020.1865695",
+      "title": "Maturity-Matched Bond Fund Performance",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/full/10.1080/0015198X.2020.1865695"
+    },
+    {
+      "context": "Hedge Fund Performance Persistence: A New ApproachFull AccessNicole M. BoysonFinancial Analysts Journal, Volume 64, 2008 - Issue 6Research Article | Published online: 31 Dec 2018 | Views: 334 | Citations: 71AbstractSummaryFull Text",
+      "doi": "10.2469/faj.v64.n6.6",
+      "title": "Hedge Fund Performance Persistence: A New Approach",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/abs/10.2469/faj.v64.n6.6"
+    },
+    {
+      "context": "When Is Stock Picking Likely to Be Successful? Evidence from Mutual FundsFull AccessYing Duan, Gang Hu CFA & R. David McLean CFAFinancial Analysts Journal, Volume 65, 2009 - Issue 2Research Article | Published online: 31 Dec 2018 | Views: 271 | Citations: 35AbstractSummaryFull Text",
+      "doi": "10.2469/faj.v65.n2.3",
+      "title": "When Is Stock Picking Likely to Be Successful? Evidence from Mutual Funds",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/abs/10.2469/faj.v65.n2.3"
+    },
+    {
+      "context": "Battle for Alphas: Hedge Funds versus Long-Only PortfoliosFull AccessDuen-Li KaoFinancial Analysts Journal, Volume 58, 2002 - Issue 2Research Article | Published online: 02 Jan 2019 | Views: 152 | Citations: 36AbstractSummaryFull Text",
+      "doi": "10.2469/faj.v58.n2.2520",
+      "title": "Battle for Alphas: Hedge Funds versus Long-Only Portfolios",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/abs/10.2469/faj.v58.n2.2520"
+    },
+    {
+      "context": "Active Share and Mutual Fund PerformanceFull AccessAntti PetajistoFinancial Analysts Journal, Volume 69, 2013 - Issue 4Research Article | Published online: 28 Dec 2018 | Views: 2190 | Citations: 173AbstractSummaryFull Text",
+      "doi": "10.2469/faj.v69.n4.7",
+      "title": "Active Share and Mutual Fund Performance",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/abs/10.2469/faj.v69.n4.7"
+    },
+    {
+      "context": "Adjusting for Risk Effects in Fixed Income PortfoliosFull AccessGunther Hahn CFA, Lars Rickenberg & Desislava VladimirovaFinancial Analysts Journal, Volume 82, 2026 - Issue 1Research Article | Published online: 19 Dec 2025 | Views: 1201 | Citations: 1AbstractFull Text",
+      "doi": "10.1080/0015198X.2025.2591028",
+      "title": "Adjusting for Risk Effects in Fixed Income Portfolios",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/full/10.1080/0015198X.2025.2591028"
+    },
+    {
+      "context": "Asset-Based Style Factors for Hedge FundsFull AccessWilliam Fung & David A. HsiehFinancial Analysts Journal, Volume 58, 2002 - Issue 5Research Article | Published online: 02 Jan 2019 | Views: 398 | Citations: 180AbstractSummaryFull Text",
+      "doi": "10.2469/faj.v58.n5.2465",
+      "title": "Asset-Based Style Factors for Hedge Funds",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/abs/10.2469/faj.v58.n5.2465"
+    },
+    {
+      "context": "Grading the Performance of Market-Timing NewslettersFull AccessJohn R. Graham & Campbell R. HarveyFinancial Analysts Journal, Volume 53, 1997 - Issue 6Research Article | Published online: 02 Jan 2019 | Views: 136 | Citations: 71AbstractFull Text",
+      "doi": "10.2469/faj.v53.n6.2130",
+      "title": "Grading the Performance of Market-Timing Newsletters",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/abs/10.2469/faj.v53.n6.2130"
+    }
+  ],
+  "http": 200,
+  "text_excerpt": "Journals Close Journals Menu Browse all journals Browse all journals A-Z Open access journals Open Select (hybrid) journals Browse all books Explore Taylor & Francis eBooks Publish Find a journal Search calls for papers Journal Suggester Open access publishing Find guidance on Author Services Browse by subject Area Studies Arts Behavioral Sciences Bioscience Built Environment Communication Studies Computer Science Earth Sciences Economics, Finance, Business & Industry Education Engineering & Technology Environment & Agriculture Environment and Sustainability Food Science & Technology Geography Global Development Health and Social Care Humanities Information Science Language & Literature Law Mathematics & Statistics Medicine, Dentistry, Nursing & Allied Health Museum and Heritage Studies Physical Sciences Politics & International Relations Social Sciences Sports and Leisure Tourism, Hospitality and Events Urban Studies Search Close Search Menu Publish Why publish with us? Find a journal Search calls for papers Journal Suggester Step-by-step guide Open access publishing We're here to help Find guidance on Author Services Access provided by FernUniversitaet Login | Register Log in or Register Login Register Cart Add to Cart Search, Browse, or PublishClose Menu Search Close search Journals Browse by subject Social Sciences & Humanities Area Studies Arts Communication Studies Economics, Finance, Business & Industry Education Geography Humanities Language & Literature Law Museum an",
+  "title": "Search results | Taylor & Francis Online",
+  "total": "201",
+  "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/action/doSearch?AllField=%28%22manager+skill%22+OR+%22managerial+ability%22+OR+%22market+timing%22+OR+%22security+selection%22+OR+%22stock+picking%22+OR+%22investment+skill%22+OR+%22superior+performance%22+OR+%22active+share%22%29+AND+%28%22hedge+fund%22+OR+%22bond+fund%22+OR+%22fixed+income%22+OR+%22equity+fund%22+OR+%22alternative+investments%22+OR+%22multi-asset%22+OR+%22ESG%22+OR+%22sustainable+investing%22+OR+%22quantitative+active%22+OR+%22smart+beta%22%29&SeriesKey=ufaj20&pageSize=20",
+  "returned": 20,
+  "checked_at": "2026-11-22T11:41:37+0100",
+  "search_id": "af8248a48c71dea0"
+}

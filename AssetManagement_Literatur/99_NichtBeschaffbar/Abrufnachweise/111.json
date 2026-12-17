@@ -1,0 +1,28 @@
+{
+  "doi": "10.1016/j.jfineco.2021.09.009",
+  "rank": 111,
+  "status": "Erfolg",
+  "path": "15_ESG_ActiveOwnership/2022_Avramov_Sustainable_investing_with_ESG_rating_uncer.pdf",
+  "route": "OA",
+  "version": "Verlagsfassung auf Autorenseite",
+  "attempts": [
+    {
+      "url": "https://doi.org/10.2139/ssrn.3711218",
+      "outcome": "HTTP 403"
+    },
+    {
+      "url": "https://si-cheng.net/wp-content/uploads/2022/08/2022-jfe-aclt_esg-rating-uncertainty.pdf",
+      "discovery_source": "Autorenseite Si Cheng",
+      "outcome": "PDF geprüft"
+    }
+  ],
+  "next_step": "",
+  "resolver": "https://doi.org/10.1016/j.jfineco.2021.09.009",
+  "oa_index": "Geprüft",
+  "reason": "",
+  "url": "https://si-cheng.net/wp-content/uploads/2022/08/2022-jfe-aclt_esg-rating-uncertainty.pdf",
+  "pages": 23,
+  "sha256": "7e992af3ba25784cc8b7282237b307dc9a7b122b83d1e3f2257328e3297cfa13",
+  "followup_pdf": true,
+  "title_index_followup": "Abrufkandidaten: 0"
+}

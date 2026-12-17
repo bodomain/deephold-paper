@@ -1,0 +1,32 @@
+{
+  "doi": "10.2307/2676208",
+  "rank": 157,
+  "status": "Erfolg",
+  "path": "09_Fonds_Skill_Timing_Alpha/2000_Chen_The_Value_of_Active_Mutual_Fund_Management_An.pdf",
+  "route": "OA",
+  "version": "Verlagsfassung auf Autorenseite (Scan)",
+  "attempts": [
+    {
+      "url": "https://doi.org/10.2139/ssrn.224417",
+      "outcome": "HTTP 403"
+    },
+    {
+      "url": "https://terpconnect.umd.edu/~wermers/jeg.pdf",
+      "discovery_source": "Autorenseite University of Maryland",
+      "outcome": "PDF-Identität oder Vollständigkeit nicht bestätigt"
+    },
+    {
+      "url": "https://terpconnect.umd.edu/~wermers/jeg.pdf",
+      "outcome": "Scan visuell geprüft. Erste Seite bestätigt Titel, drei Autoren und Zeitschrift. PDF umfasst 26 Seiten."
+    }
+  ],
+  "next_step": "",
+  "resolver": "https://doi.org/10.2307/2676208",
+  "oa_index": "Geprüft",
+  "reason": "",
+  "url": "https://terpconnect.umd.edu/~wermers/jeg.pdf",
+  "pages": 26,
+  "sha256": "ddbb4eb3399e3a64d1952b8e53bf2bb49ef2d8e1b819205f1fff740d74ab4b20",
+  "followup_pdf": true,
+  "title_index_followup": "Abrufkandidaten: 0"
+}

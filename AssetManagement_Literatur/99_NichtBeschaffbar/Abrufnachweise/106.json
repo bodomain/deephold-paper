@@ -1,0 +1,32 @@
+{
+  "doi": "10.1111/0022-1082.00410",
+  "rank": 106,
+  "status": "Erfolg",
+  "path": "10_PerformanceEvaluation_Attribution/2001_Elton_A_First_Look_at_the_Accuracy_of_the_CRSP_Mutu.pdf",
+  "route": "Repositorium",
+  "version": "Verlagsfassung",
+  "attempts": [
+    {
+      "url": "https://doi.org/10.1111/0022-1082.00410",
+      "outcome": "Öffentlicher Hinweis ohne bestätigte offene Verlagslizenz"
+    },
+    {
+      "url": "https://doi.org/10.2139/ssrn.350664",
+      "outcome": "HTTP 403"
+    },
+    {
+      "url": "https://archive.nyu.edu/jspui/bitstream/2451/27428/2/S-AM-01-09.pdf",
+      "discovery_source": "Repositorium NYU",
+      "outcome": "PDF geprüft"
+    }
+  ],
+  "next_step": "",
+  "resolver": "https://doi.org/10.1111/0022-1082.00410",
+  "oa_index": "Geprüft",
+  "reason": "",
+  "url": "https://archive.nyu.edu/jspui/bitstream/2451/27428/2/S-AM-01-09.pdf",
+  "pages": 16,
+  "sha256": "760a7efa3855f5a71e479cadc65943ef297c06039697b06604cc29f68867a45c",
+  "followup_pdf": true,
+  "title_index_followup": "Abrufkandidaten: 0"
+}

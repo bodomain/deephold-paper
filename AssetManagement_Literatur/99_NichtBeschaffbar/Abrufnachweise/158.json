@@ -1,0 +1,21 @@
+{
+  "doi": "10.1080/14697688.2024.2357733",
+  "rank": 158,
+  "status": "Erfolg",
+  "path": "16_ML_AI_Portfolio/2024_Ni_Neural_network_approach_to_portfolio_optimizatio.pdf",
+  "route": "Repositorium",
+  "version": "submittedVersion",
+  "attempts": [
+    {
+      "url": "https://arxiv.org/pdf/2304.05297",
+      "outcome": "PDF geprüft"
+    }
+  ],
+  "next_step": "",
+  "resolver": "https://doi.org/10.1080/14697688.2024.2357733",
+  "oa_index": "Geprüft",
+  "url": "https://arxiv.org/pdf/2304.05297",
+  "license": "cc-by",
+  "pages": 49,
+  "sha256": "7a7639137b4558bc0fa1305c726fcddb24d301c75351079f1789ddf6a6a65dc8"
+}

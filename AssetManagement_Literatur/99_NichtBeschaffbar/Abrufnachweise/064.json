@@ -1,0 +1,26 @@
+{
+  "doi": "10.1016/j.jfineco.2011.10.004",
+  "rank": 64,
+  "status": "Erfolg",
+  "path": "14_HedgeFunds_PrivateEquity_Alternative/2012_Aragon_Hedge_funds_as_liquidity_providers_Evidence.pdf",
+  "route": "Repositorium",
+  "version": "NBER Working Paper w15336",
+  "attempts": [
+    {
+      "url": "https://doi.org/10.2139/ssrn.1462315",
+      "outcome": "HTTP 403"
+    },
+    {
+      "url": "https://www.nber.org/system/files/working_papers/w15336/w15336.pdf",
+      "discovery_source": "https://data.nber.org/nber_paper_chapter_metadata/tsv/ref.tsv",
+      "outcome": "PDF geprüft"
+    }
+  ],
+  "next_step": "",
+  "resolver": "https://doi.org/10.1016/j.jfineco.2011.10.004",
+  "oa_index": "Geprüft",
+  "reason": "",
+  "url": "https://www.nber.org/system/files/working_papers/w15336/w15336.pdf",
+  "pages": 41,
+  "sha256": "48632bc24711074fda3701ba200f51989c8ffc06de557e5d42aae308e717255e"
+}

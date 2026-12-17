@@ -1,0 +1,21 @@
+{
+  "doi": "10.1287/mnsc.2016.2644",
+  "rank": 159,
+  "status": "Erfolg",
+  "path": "16_ML_AI_Portfolio/2018_Ban_Machine_Learning_and_Portfolio_Optimization.pdf",
+  "route": "Repositorium",
+  "version": "acceptedVersion",
+  "attempts": [
+    {
+      "url": "https://lbsresearch.london.edu/id/eprint/545/1/Bahn_GY_Machine_Learning_Portfolio_Optimization_Mgt_Sci_2016.pdf",
+      "outcome": "PDF geprüft"
+    }
+  ],
+  "next_step": "",
+  "resolver": "https://doi.org/10.1287/mnsc.2016.2644",
+  "oa_index": "Geprüft",
+  "url": "https://lbsresearch.london.edu/id/eprint/545/1/Bahn_GY_Machine_Learning_Portfolio_Optimization_Mgt_Sci_2016.pdf",
+  "license": null,
+  "pages": 51,
+  "sha256": "4be2dec2ffaf67cc1e24c7f110d803cb5999f370f517bc42b8cf6b893e829ac6"
+}

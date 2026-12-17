@@ -1,0 +1,24 @@
+{
+  "doi": "10.1111/j.1540-6261.2008.01374.x",
+  "rank": 87,
+  "status": "Erfolg",
+  "path": "14_HedgeFunds_PrivateEquity_Alternative/2008_FUNG_Hedge_Funds_Performance_Risk_and_Capital_Forma.pdf",
+  "route": "OA",
+  "version": "Working Paper",
+  "attempts": [
+    {
+      "url": "https://people.duke.edu/~dah7/HedgeFunds_Jul2006.pdf",
+      "discovery_source": "Autorenseite Duke University",
+      "outcome": "PDF geprüft"
+    }
+  ],
+  "next_step": "",
+  "resolver": "https://doi.org/10.1111/j.1540-6261.2008.01374.x",
+  "oa_index": "Geprüft",
+  "reason": "",
+  "url": "https://people.duke.edu/~dah7/HedgeFunds_Jul2006.pdf",
+  "pages": 39,
+  "sha256": "baa32d88f21742d33c43798ec2d86bef9284e9251ae82faf1c1ec72e4dcd5dac",
+  "followup_pdf": true,
+  "title_index_followup": "Abrufkandidaten: 0"
+}

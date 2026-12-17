@@ -1,0 +1,24 @@
+{
+  "doi": "10.1093/rof/rfm018",
+  "rank": 20,
+  "status": "Erfolg",
+  "path": "10_PerformanceEvaluation_Attribution/2007_Mamaysky_Improved_Forecasting_of_Mutual_Fund_Alphas.pdf",
+  "route": "Repositorium",
+  "version": "Working Paper",
+  "attempts": [
+    {
+      "url": "https://business.columbia.edu/sites/default/files-efs/pubfiles/19272/Mamaysky_Spiegel_Zhang_Improved.pdf",
+      "discovery_source": "Repositorium Columbia Business School",
+      "outcome": "PDF geprüft"
+    }
+  ],
+  "next_step": "",
+  "resolver": "https://doi.org/10.1093/rof/rfm018",
+  "oa_index": "Geprüft",
+  "reason": "",
+  "url": "https://business.columbia.edu/sites/default/files-efs/pubfiles/19272/Mamaysky_Spiegel_Zhang_Improved.pdf",
+  "pages": 42,
+  "sha256": "a3ef8410f7daa7a1c059341966d34ebfc7231e8a1291bc8ca7954f9e67b6e158",
+  "followup_pdf": true,
+  "title_index_followup": "Abrufkandidaten: 0"
+}

@@ -1,0 +1,23 @@
+{
+  "doi": "10.2469/faj.v73.n3.2",
+  "rank": 53,
+  "status": "Teilweise",
+  "path": "",
+  "route": "",
+  "version": "",
+  "attempts": [
+    {
+      "url": "https://doi.org/10.2139/ssrn.2381937",
+      "outcome": "HTTP 403"
+    },
+    {
+      "url": "https://basepub.dauphine.fr/handle/123456789/20140",
+      "outcome": "HTTPSConnectionPool(host='basepub.dauphine.fr', port=443): Max retries exceeded with url: /handle/123456789/20140 (Caused by NameResolutionError(\"HTTPSConnectio"
+    }
+  ],
+  "next_step": "Manuell über FernUni prüfen",
+  "resolver": "https://doi.org/10.2469/faj.v73.n3.2",
+  "oa_index": "Geprüft",
+  "reason": "Kein geprüfter frei abrufbarer Volltext. Lizenzierte Fassung manuell prüfen.",
+  "title_index_followup": "Abrufkandidaten: 0"
+}

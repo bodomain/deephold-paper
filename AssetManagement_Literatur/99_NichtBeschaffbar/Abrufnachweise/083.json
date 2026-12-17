@@ -1,0 +1,21 @@
+{
+  "doi": "10.1111/j.1540-6261.2009.01499.x",
+  "rank": 83,
+  "status": "Erfolg",
+  "path": "14_HedgeFunds_PrivateEquity_Alternative/2009_AGARWAL_Role_of_Managerial_Incentives_and_Discretio.pdf",
+  "route": "Repositorium",
+  "version": "submittedVersion",
+  "attempts": [
+    {
+      "url": "https://www.econstor.eu/bitstream/10419/57754/1/699888158.pdf",
+      "outcome": "PDF geprüft"
+    }
+  ],
+  "next_step": "",
+  "resolver": "https://doi.org/10.1111/j.1540-6261.2009.01499.x",
+  "oa_index": "Geprüft",
+  "url": "https://www.econstor.eu/bitstream/10419/57754/1/699888158.pdf",
+  "license": null,
+  "pages": 62,
+  "sha256": "2057ddab5d32558b5bd4f8e66e94639528c1fb2548d99fbdf744b74067873272"
+}

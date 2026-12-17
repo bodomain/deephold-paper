@@ -1,0 +1,24 @@
+{
+  "doi": "10.1016/j.jfineco.2005.12.009",
+  "rank": 19,
+  "status": "Teilweise",
+  "path": "",
+  "route": "",
+  "version": "",
+  "attempts": [
+    {
+      "url": "https://doi.org/10.2139/ssrn.829025",
+      "outcome": "HTTP 403"
+    },
+    {
+      "url": "https://www.ucd.ie/t4cms/s60420.pdf",
+      "discovery_source": "University College Dublin",
+      "outcome": "403 Client Error: Forbidden for url: https://www.ucd.ie/t4cms/s60420.pdf"
+    }
+  ],
+  "next_step": "Manuell über FernUni prüfen",
+  "resolver": "https://doi.org/10.1016/j.jfineco.2005.12.009",
+  "oa_index": "Geprüft",
+  "reason": "Kein geprüfter frei abrufbarer Volltext. Lizenzierte Fassung manuell prüfen.",
+  "title_index_followup": "Abrufkandidaten: 0"
+}

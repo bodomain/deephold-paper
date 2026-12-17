@@ -1,0 +1,33 @@
+{
+  "doi": "10.1111/jofi.13096",
+  "rank": 4,
+  "status": "Erfolg",
+  "path": "09_Fonds_Skill_Timing_Alpha/2022_BARRAS_Skill_Scale_and_Value_Creation_in_the_Mutual.pdf",
+  "route": "Repositorium",
+  "version": "submittedVersion",
+  "attempts": [
+    {
+      "url": "https://doi.org/10.2139/ssrn.3269995",
+      "outcome": "HTTP 403"
+    },
+    {
+      "url": "https://orbilu.uni.lu/bitstream/10993/54514/1/SSRN-id3269995.pdf",
+      "outcome": "HTTPSConnectionPool(host='orbilu.uni.lu', port=443): Max retries exceeded with url: /bitstream/10993/54514/1/SSRN-id3269995.pdf (Caused by SSLError(SSLCertVerif"
+    },
+    {
+      "url": "https://orbilu.uni.lu/handle/10993/54514",
+      "outcome": "HTTPSConnectionPool(host='orbilu.uni.lu', port=443): Max retries exceeded with url: /handle/10993/54514 (Caused by SSLError(SSLCertVerificationError(1, '[SSL: C"
+    },
+    {
+      "url": "https://access.archive-ouverte.unige.ch/access/metadata/2e645ba7-e084-4f83-879f-fb80c6066ceb/download",
+      "outcome": "PDF geprüft"
+    }
+  ],
+  "next_step": "",
+  "resolver": "https://doi.org/10.1111/jofi.13096",
+  "oa_index": "Geprüft",
+  "url": "https://access.archive-ouverte.unige.ch/access/metadata/2e645ba7-e084-4f83-879f-fb80c6066ceb/download",
+  "license": "cc-by",
+  "pages": 123,
+  "sha256": "80a94440ec90c548c976d96c3e78ed1f04b89cd0abd40da8d68f6e4cbc367630"
+}

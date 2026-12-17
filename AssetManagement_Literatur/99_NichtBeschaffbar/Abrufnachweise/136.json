@@ -1,0 +1,29 @@
+{
+  "doi": "10.1017/s0022109021000211",
+  "rank": 136,
+  "status": "Erfolg",
+  "path": "12_Behavioral_Biases_Sentiment/2022_Agarwal_Why_Do_Mutual_Funds_Hold_Lottery_Stocks.pdf",
+  "route": "OA",
+  "version": "Working Paper",
+  "attempts": [
+    {
+      "url": "https://www.cfr-cologne.de/download/workingpaper/cfr-20-08.pdf",
+      "discovery_source": "Repositorium Centre for Financial Research Köln",
+      "outcome": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+    },
+    {
+      "url": "https://cpb-us-w2.wpmucdn.com/sites.baylor.edu/dist/a/171/files/2020/03/Quan-Wen-Mutual-funds.pdf",
+      "discovery_source": "Baylor University Finance Seminar",
+      "outcome": "PDF geprüft"
+    }
+  ],
+  "next_step": "",
+  "resolver": "https://doi.org/10.1017/s0022109021000211",
+  "oa_index": "Geprüft",
+  "reason": "",
+  "url": "https://cpb-us-w2.wpmucdn.com/sites.baylor.edu/dist/a/171/files/2020/03/Quan-Wen-Mutual-funds.pdf",
+  "pages": 59,
+  "sha256": "6bee07b4a64b8c43f5b08c6ef8bbe40be86dee6134e17d8782440dd8df7c2576",
+  "followup_pdf": true,
+  "title_index_followup": "OpenAlex HTTP 429 trotz erneutem Versuch"
+}

@@ -1,0 +1,37 @@
+{
+  "doi": "10.1093/rof/rfad015",
+  "rank": 32,
+  "status": "Erfolg",
+  "path": "15_ESG_ActiveOwnership/2024_Ceccarelli_Low_Carbon_Mutual_Funds.pdf",
+  "route": "Repositorium",
+  "version": "submittedVersion",
+  "attempts": [
+    {
+      "url": "https://doi.org/10.2139/ssrn.3353239",
+      "outcome": "HTTP 403"
+    },
+    {
+      "url": "https://cris.maastrichtuniversity.nl/en/publications/ec141431-fe27-4b3e-88a3-f6e51d90abfd",
+      "outcome": "Kein anhand von Titel, Autor und PDF-Struktur bestätigter Volltext"
+    },
+    {
+      "url": "https://research.vu.nl/en/publications/4c05adf6-5de1-4dbd-b075-62d746d529eb",
+      "outcome": "Kein anhand von Titel, Autor und PDF-Struktur bestätigter Volltext"
+    },
+    {
+      "url": "https://www.ecgi.global/sites/default/files/2026-09/ssrn_id4392726_code328326.pdf",
+      "outcome": "Kein anhand von Titel, Autor und PDF-Struktur bestätigter Volltext"
+    },
+    {
+      "url": "https://www.alexandria.unisg.ch/handle/20.500.14171/116264",
+      "outcome": "PDF geprüft"
+    }
+  ],
+  "next_step": "",
+  "resolver": "https://doi.org/10.1093/rof/rfad015",
+  "oa_index": "Geprüft",
+  "url": "https://alexandria.unisg.ch/server/api/core/bitstreams/29a03b34-53cd-41bd-955c-bfa2acc06155/content",
+  "license": "other-oa",
+  "pages": 76,
+  "sha256": "5c20f0ab6304c3cd4b313f97795f596bb6864225146102e57d3fe7d754683254"
+}

@@ -1,0 +1,138 @@
+{
+  "journal": "Journal of Asset Management",
+  "provider": "springer",
+  "clusters": "B AND D",
+  "query": "(\"manager skill\" OR \"managerial ability\" OR \"market timing\" OR \"security selection\" OR \"stock picking\" OR \"investment skill\" OR \"superior performance\" OR \"active share\") AND (\"hedge fund\" OR \"bond fund\" OR \"fixed income\" OR \"equity fund\" OR \"alternative investments\" OR \"multi-asset\" OR \"ESG\" OR \"sustainable investing\" OR \"quantitative active\" OR \"smart beta\")",
+  "window": "All years searched; selection focus 2000-2026",
+  "page_limit": 20,
+  "articles": [
+    {
+      "context": "Article Full access American hedge funds industry, market timing and COVID-19 crisis This paper addresses two key issues relating to the interactions among the North American hedge funds industry, the equity and treasury bond markets... Soumaya Ben Khelife, Christian Urom, ... Ramzi Benkraiem in Journal of Asset Management 09 May 2022",
+      "doi": "10.1057/s41260-022-00266-0",
+      "title": "American hedge funds industry, market timing and COVID-19 crisis",
+      "url": "https://link-springer-com.ub-proxy.fernuni-hagen.de/article/10.1057/s41260-022-00266-0"
+    },
+    {
+      "context": "Article Full access Information content of hedge fund actions The trading activities of hedge funds, as reflected in their reported fund returns and equity holdings returns, contain valuable information about... Ziye Zoe Nie, Xiaohui Yang, Yumeng Yang in Journal of Asset Management 12 September 2026",
+      "doi": "10.1057/s41260-026-00469-9",
+      "title": "Information content of hedge fund actions",
+      "url": "https://link-springer-com.ub-proxy.fernuni-hagen.de/article/10.1057/s41260-026-00469-9"
+    },
+    {
+      "context": "Article Full access Stock picking in the US market and the effect of passive investments In this paper, we strove to provide evidence about the alleged structural changes in the US equity markets that have dramatically reduced the... Carmine De Franco in Journal of Asset Management 03 November 2020",
+      "doi": "10.1057/s41260-020-00189-8",
+      "title": "Stock picking in the US market and the effect of passive investments",
+      "url": "https://link-springer-com.ub-proxy.fernuni-hagen.de/article/10.1057/s41260-020-00189-8"
+    },
+    {
+      "context": "Article Full access The market timing ability of bond mutual funds We apply the nonparametric methodology of Jiang (Journal of Empirical Finance 10:399–425, 2003) to examine whether bond mutual funds can time the... Zhengnan Yin, Niall O’Sullivan, Meadhbh Sherman in Journal of Asset Management 17 September 2024 Open access",
+      "doi": "10.1057/s41260-024-00371-2",
+      "title": "The market timing ability of bond mutual funds",
+      "url": "https://link-springer-com.ub-proxy.fernuni-hagen.de/article/10.1057/s41260-024-00371-2"
+    },
+    {
+      "context": "Article Full access Socially responsible investing in hedge funds Socially responsible investing (SRI) has gained popularity in recent years, but the evidence is mixed as to whether SRI affects investor returns. We... Greg Filbeck, Timothy A. Krause, Lauren Reis in Journal of Asset Management 12 August 2016",
+      "doi": "10.1057/s41260-016-0022-7",
+      "title": "Socially responsible investing in hedge funds",
+      "url": "https://link-springer-com.ub-proxy.fernuni-hagen.de/article/10.1057/s41260-016-0022-7"
+    },
+    {
+      "context": "Article Full access The profiles of merged hedge funds, funds of hedge funds, and CTA This study examines the profiles of 412 merged hedge funds (HFs), funds of HFs (FoHFs), and commodity trading advisors (CTAs) over the January 1994... Greg N. Gregoriou, Maher Kooli in Journal of Asset Management 05 July 2016",
+      "doi": "10.1057/s41260-016-0002-y",
+      "title": "The profiles of merged hedge funds, funds of hedge funds, and CTA",
+      "url": "https://link-springer-com.ub-proxy.fernuni-hagen.de/article/10.1057/s41260-016-0002-y"
+    },
+    {
+      "context": "Article Full access Selection ability, timing ability, and performance persistence of Indian fixed income mutual funds In this study, we evaluate performance of the Indian fixed income mutual funds using a comprehensive sample of funds over a period from April 2015 to... Mayank Patel, Vinodh Madhavan, Supratim Das Gupta in Journal of Asset Management 20 January 2022",
+      "doi": "10.1057/s41260-021-00253-x",
+      "title": "Selection ability, timing ability, and performance persistence of Indian fixed income mutual funds",
+      "url": "https://link-springer-com.ub-proxy.fernuni-hagen.de/article/10.1057/s41260-021-00253-x"
+    },
+    {
+      "context": "Article Full access Modern portfolio theory with sharia: a comparative analysis Despite Muslims comprising a quarter of the world’s population, almost none of the $100 trillion in professionally managed global assets are sharia... John A. Sandwick, Pablo Collazzo in Journal of Asset Management 10 October 2020 Open access",
+      "doi": "10.1057/s41260-020-00187-w",
+      "title": "Modern portfolio theory with sharia: a comparative analysis",
+      "url": "https://link-springer-com.ub-proxy.fernuni-hagen.de/article/10.1057/s41260-020-00187-w"
+    },
+    {
+      "context": "Article Full access Monetary policy after the crisis: A threat to hedge funds' alphas? We examine the effects of US monetary policy announcements during and after the Great Financial Crisis on the average abnormal returns (the “alpha”)... Alexander Berglund, Massimo Guidolin, Manuela Pedio in Journal of Asset Management 30 April 2020",
+      "doi": "10.1057/s41260-020-00160-7",
+      "title": "Monetary policy after the crisis: A threat to hedge funds' alphas?",
+      "url": "https://link-springer-com.ub-proxy.fernuni-hagen.de/article/10.1057/s41260-020-00160-7"
+    },
+    {
+      "context": "Article Full access Comparative analysis of long-term returns, financial considerations, and measurement challenges in future ESG investing ESG investing, targeting financial and social gains, is influenced by a company’s natural resource usage, greenhouse gas emissions, pollution, energy... Olakunle Oloruntobi, Adel Gohari, ... Siti Marsila Mhd. Ruslan in Journal of Asset Management 25 February 2025",
+      "doi": "10.1057/s41260-025-00397-0",
+      "title": "Comparative analysis of long-term returns, financial considerations, and measurement challenges in future ESG investing",
+      "url": "https://link-springer-com.ub-proxy.fernuni-hagen.de/article/10.1057/s41260-025-00397-0"
+    },
+    {
+      "context": "Article Full access Market-timing skills of socially responsible investment fund managers: The case of North America versus Europe This study analyzes the market-timing skills of Socially Responsible Investment (SRI) fund managers based in North America (US & Canada) and Europe.... Wei Rong Ang, Greg N Gregoriou, Hooi Hooi Lean in Journal of Asset Management 02 October 2014",
+      "doi": "10.1057/jam.2014.34",
+      "title": "Market-timing skills of socially responsible investment fund managers: The case of North America versus Europe",
+      "url": "https://link-springer-com.ub-proxy.fernuni-hagen.de/article/10.1057/jam.2014.34"
+    },
+    {
+      "context": "Article Full access Sector-based portfolio changes of private equity funds during economic shocks Private equity investments are highly sensitive to economic shocks due to their assets' high leverage and illiquidity. Allocations to PE have... Moritz Wehking, Tim Alexander Herberger in Journal of Asset Management 20 September 2025 Open access",
+      "doi": "10.1057/s41260-025-00406-2",
+      "title": "Sector-based portfolio changes of private equity funds during economic shocks",
+      "url": "https://link-springer-com.ub-proxy.fernuni-hagen.de/article/10.1057/s41260-025-00406-2"
+    },
+    {
+      "context": "Article Full access Hedge funds risk and connectedness This paper focused on measuring the volatility spillovers and parametric Value-at-Risk (VaR) models for hedge fund strategies. In reference to the... Christian Manicaro, Joseph Falzon in Journal of Asset Management 02 September 2016",
+      "doi": "10.1057/s41260-016-0025-4",
+      "title": "Hedge funds risk and connectedness",
+      "url": "https://link-springer-com.ub-proxy.fernuni-hagen.de/article/10.1057/s41260-016-0025-4"
+    },
+    {
+      "context": "Article Full access Do European hedge fund managers time market liquidity? We propose two approaches to examine whether European hedge fund managers can time market liquidity. Using a sample of 1616 European hedge funds, we... Soumaya Ben Khelifa, Dorra Mezzez Hmaied in Journal of Asset Management 01 October 2016",
+      "doi": "10.1057/jam.2016.21",
+      "title": "Do European hedge fund managers time market liquidity?",
+      "url": "https://link-springer-com.ub-proxy.fernuni-hagen.de/article/10.1057/jam.2016.21"
+    },
+    {
+      "context": "Article Full access Puzzle solved? A comprehensive analysis of hedge fund-like mutual funds according to the value-added paradigm Mutual funds that claim hedge fund strategies (HMFs) have experienced large increases in assets under management, yet academic studies are nearly... Nathaniel Light, Ivan Stetsyuk in Journal of Asset Management 11 March 2022",
+      "doi": "10.1057/s41260-022-00261-5",
+      "title": "Puzzle solved? A comprehensive analysis of hedge fund-like mutual funds according to the value-added paradigm",
+      "url": "https://link-springer-com.ub-proxy.fernuni-hagen.de/article/10.1057/s41260-022-00261-5"
+    },
+    {
+      "context": "Article Full access Investment choice and performance potential in the mutual fund industry This article investigates the performance potential of a set of three investment choices: multi-asset, multi-management and multi-instrument. These... Zeno Adams, Roland Füss, Volker Wohlschieß in Journal of Asset Management 09 February 2012",
+      "doi": "10.1057/jam.2012.1",
+      "title": "Investment choice and performance potential in the mutual fund industry",
+      "url": "https://link-springer-com.ub-proxy.fernuni-hagen.de/article/10.1057/jam.2012.1"
+    },
+    {
+      "context": "Article Full access Mutual fund managers’ market timing abilities: Indian evidence In this paper, apart from traditional return timing, we examine the timing abilities of Indian mutual fund managers from two new perspectives, i.e.,... Mahfooz Alam, Valeed Ahmad Ansari in Journal of Asset Management 24 May 2020",
+      "doi": "10.1057/s41260-020-00166-1",
+      "title": "Mutual fund managers’ market timing abilities: Indian evidence",
+      "url": "https://link-springer-com.ub-proxy.fernuni-hagen.de/article/10.1057/s41260-020-00166-1"
+    },
+    {
+      "context": "Article Full access Should private equity funds be further regulated? This paper examines the current concerns over the systemic risk posed by the fast-expanding private equity funds. Such worries appear to emerge as a... Peter Yeoh in Journal of Asset Management 01 September 2007",
+      "doi": "10.1057/palgrave.jam.2250070",
+      "title": "Should private equity funds be further regulated?",
+      "url": "https://link-springer-com.ub-proxy.fernuni-hagen.de/article/10.1057/palgrave.jam.2250070"
+    },
+    {
+      "context": "Article Full access The ABC’s of the ARP: understanding alternative risk premium Alternative risk premium (ARP) has experienced significant growth as an investment category in recent years. While considerable educational efforts... Stephen A. Gorman, Frank J. Fabozzi in Journal of Asset Management 20 July 2021",
+      "doi": "10.1057/s41260-021-00231-3",
+      "title": "The ABC’s of the ARP: understanding alternative risk premium",
+      "url": "https://link-springer-com.ub-proxy.fernuni-hagen.de/article/10.1057/s41260-021-00231-3"
+    },
+    {
+      "context": "Article Full access Benefits and risks of alternative investment strategies As a result of the complex trading strategies they implement, and the full flexibility they have with respect to their ability to use derivatives and... Noël Amenc, Lionel Martellini, Mathieu Vaissié in Journal of Asset Management 01 August 2003",
+      "doi": "10.1057/palgrave.jam.2240097",
+      "title": "Benefits and risks of alternative investment strategies",
+      "url": "https://link-springer-com.ub-proxy.fernuni-hagen.de/article/10.1057/palgrave.jam.2240097"
+    }
+  ],
+  "http": 200,
+  "text_excerpt": "Skip to main content Log in Menu Find a journal Publish with us Track your research Search Saved research Cart Search Search for articles, journals, books, authors, videos Search Search Advanced search Search help Want to try a new way to search? Ask a research question. Filters Showing 1-20 of 187 results Content type Article (187) Research article (182) Publishing model Open access (24) Date published Last 3 months Last 6 months Last 12 months Last 24 months Custom dates Start year (Y​Y​Y​Y) End year (Y​Y​Y​Y) Please match the four-digit year format, e.g. 2025. Please ensure the End year is greater than or equal to Start year. Languages English (187) Subjects Financial market dynamics and investor behavior (115) Quantitative finance (90) Behavioral finance (74) Investment appraisal (67) Microfinance (57) Capital markets (50) Mathematical finance (37) Analysis (30) Statistical finance (30) Investments and securities (22) Financial econometrics (21) Financial economics (20) Performance assessment (20) Risk theory (20) Market psychology (19) Islamic finance (15) Disciplines Finance (187) Subdisciplines Finance, general (187) Financial services (187) Risk management (187) Sustainable Development Goals (SDGs) Learn more about Springer Nature's SDG Programme Climate action (4) Affordable and clean energy (2) Industry, innovation and infrastructure (2) Gender equality (1) Peace, justice, and strong institutions (1) Responsible consumption and production (1) Accessibility Clear sel",
+  "title": "Search research articles and books | Springer Nature Link",
+  "total": "187",
+  "url": "https://link-springer-com.ub-proxy.fernuni-hagen.de/search?query=%28%22manager+skill%22+OR+%22managerial+ability%22+OR+%22market+timing%22+OR+%22security+selection%22+OR+%22stock+picking%22+OR+%22investment+skill%22+OR+%22superior+performance%22+OR+%22active+share%22%29+AND+%28%22hedge+fund%22+OR+%22bond+fund%22+OR+%22fixed+income%22+OR+%22equity+fund%22+OR+%22alternative+investments%22+OR+%22multi-asset%22+OR+%22ESG%22+OR+%22sustainable+investing%22+OR+%22quantitative+active%22+OR+%22smart+beta%22%29&facet-journal-id=41260&search-within=Journal&sortBy=relevance",
+  "returned": 20,
+  "checked_at": "2026-11-22T11:41:16+0100",
+  "search_id": "c5f6bb70a543b410"
+}

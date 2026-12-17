@@ -1,0 +1,138 @@
+{
+  "journal": "Journal of Sustainable Finance & Investment",
+  "provider": "taylor",
+  "clusters": "C AND E",
+  "query": "(\"mutual fund\" OR \"active management\" OR \"active investing\" OR \"fund performance\" OR \"fund flows\" OR \"flow-performance\" OR \"redemption risk\" OR \"investor behavior\" OR \"institutional investors\" OR \"fund governance\" OR \"managerial incentives\") AND (\"behavioral finance\" OR \"overconfidence\" OR \"sentiment\" OR \"herding\" OR \"reaching for yield\" OR \"machine learning\" OR \"artificial intelligence\" OR \"big data\" OR \"text analysis\" OR \"portfolio optimization\")",
+  "window": "All years searched; selection focus 2000-2026",
+  "page_limit": 20,
+  "articles": [
+    {
+      "context": "The role of artificial intelligence in sustainable financeFull AccessAbdalmuttaleb M. A. Musleh Al-Sartawi, Khaled Hussainey & Anjum RazzaqueJournal of Sustainable Finance & InvestmentEditorial | Published online: 07 Apr 2022 | Views: 39487 | Citations: 282AbstractFull Text",
+      "doi": "10.1080/20430795.2022.2057405",
+      "title": "The role of artificial intelligence in sustainable finance",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/full/10.1080/20430795.2022.2057405"
+    },
+    {
+      "context": "Weathering AI: artificial intelligence, climate change, and the Paris agreementFull AccessPattanaporn Chatjuthamard , Pornsit Jiraporn & Sang Mook Lee Journal of Sustainable Finance & InvestmentResearch Article | Published online: 05 Nov 2026 | Views: 37AbstractFull Text",
+      "doi": "10.1080/20430795.2026.2756310",
+      "title": "Weathering AI: artificial intelligence, climate change, and the Paris agreement",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/full/10.1080/20430795.2026.2756310"
+    },
+    {
+      "context": "Social and asocial learning about climate change among institutional investors: lessons for stranded assetsFull AccessElizabeth S. HarnettJournal of Sustainable Finance & Investment, Volume 7, 2017 - Issue 1Research Article | Published online: 13 Nov 2016 | Views: 955 | Citations: 9AbstractFull Text",
+      "doi": "10.1080/20430795.2016.1249095",
+      "title": "Social and asocial learning about climate change among institutional investors: lessons for stranded assets",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/full/10.1080/20430795.2016.1249095"
+    },
+    {
+      "context": "The pertinence of incorporating ESG ratings to make investment decisions: a quantitative analysis using machine learningFull AccessUtkarsh Sharma, Akshat Gupta & Sandeep Kumar GuptaJournal of Sustainable Finance & Investment, Volume 14, 2024 - Issue 1Research Article | Published online: 25 Mar 2022 | Views: 3802 | Citations: 65AbstractFull Text",
+      "doi": "10.1080/20430795.2021.2013151",
+      "title": "The pertinence of incorporating ESG ratings to make investment decisions: a quantitative analysis using machine learning",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/full/10.1080/20430795.2021.2013151"
+    },
+    {
+      "context": "Investing for long-term value creationOpen AccessDirk Schoenmaker & Willem SchramadeJournal of Sustainable Finance & Investment, Volume 9, 2019 - Issue 4Research Article | Published online: 12 Jun 2019 | Views: 33269 | Citations: 130AbstractFull Text",
+      "doi": "10.1080/20430795.2019.1625012",
+      "title": "Investing for long-term value creation",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/full/10.1080/20430795.2019.1625012"
+    },
+    {
+      "context": "Reinventing climate investing: building equity portfolios for climate risk mitigation and adaptationFull AccessJennifer Bender, Todd Arthur Bridges & Kushal ShahJournal of Sustainable Finance & Investment, Volume 9, 2019 - Issue 3Research Article | Published online: 12 Feb 2019 | Views: 3170 | Citations: 44Full Text",
+      "doi": "10.1080/20430795.2019.1579512",
+      "title": "Reinventing climate investing: building equity portfolios for climate risk mitigation and adaptation",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/full/10.1080/20430795.2019.1579512"
+    },
+    {
+      "context": "Psychological characteristics of potential SRI investors and its motivation in Japan: an experimental approachFull AccessMiwa Nakai, Tomonori Honda, Nariaki Nishino & Kenji TakeuchiJournal of Sustainable Finance & Investment, Volume 8, 2018 - Issue 4Published online: 27 Jun 2018 | Views: 684 | Citations: 15AbstractFull Text",
+      "doi": "10.1080/20430795.2018.1490556",
+      "title": "Psychological characteristics of potential SRI investors and its motivation in Japan: an experimental approach",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/full/10.1080/20430795.2018.1490556"
+    },
+    {
+      "context": "Value matters or values matter? An analysis of heterogeneity in preferences for sustainable investmentsOpen AccessLei Delsen & Alex LehrJournal of Sustainable Finance & Investment, Volume 9, 2019 - Issue 3Published online: 02 May 2019 | Views: 9814 | Citations: 31AbstractFull Text",
+      "doi": "10.1080/20430795.2019.1608709",
+      "title": "Value matters or values matter? An analysis of heterogeneity in preferences for sustainable investments",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/full/10.1080/20430795.2019.1608709"
+    },
+    {
+      "context": "Modern portfolio theory and risk management: assumptions and unintended consequencesFull Access Mehdi Beyhaghi & James P. Hawley Journal of Sustainable Finance & Investment, Volume 3, 2013 - Issue 1Research Article | Published online: 21 Dec 2012 | Views: 4226 | Citations: 23AbstractFull Text",
+      "doi": "10.1080/20430795.2012.738600",
+      "title": "Modern portfolio theory and risk management: assumptions and unintended consequences",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/full/10.1080/20430795.2012.738600"
+    },
+    {
+      "context": "Climate change, managerial ownership, and agency conflicts: insights from the Paris AgreementOpen AccessViput Ongsakul, Pattanaporn Chatjuthamard, Pandej Chintrakarn, Pornsit Jiraporn & Sang Mook LeeJournal of Sustainable Finance & Investment, Volume 15, 2025 - Issue 2Research Article | Published online: 17 Mar 2025 | Views: 2276 | Citations: 9AbstractFull Text",
+      "doi": "10.1080/20430795.2025.2479554",
+      "title": "Climate change, managerial ownership, and agency conflicts: insights from the Paris Agreement",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/full/10.1080/20430795.2025.2479554"
+    },
+    {
+      "context": "Influences for using sustainability information in the investment decision-making of non-professional investorsFull AccessAndrea Hafenstein & Alexander BassenJournal of Sustainable Finance & Investment, Volume 6, 2016 - Issue 3Research Article | Published online: 14 Jul 2016 | Views: 2350 | Citations: 40AbstractFull Text",
+      "doi": "10.1080/20430795.2016.1203598",
+      "title": "Influences for using sustainability information in the investment decision-making of non-professional investors",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/full/10.1080/20430795.2016.1203598"
+    },
+    {
+      "context": "Climate change, ethical accounting, and the Paris agreement: does financial statement divergence influence shareholder value?Open AccessViput Ongsakul, Pattanaporn Chatjuthamard, Pornsit Jiraporn & Sang Mook LeeJournal of Sustainable Finance & Investment, Volume 15, 2025 - Issue 4Research Article | Published online: 09 Jul 2025 | Views: 2242 | Citations: 4AbstractFull Text",
+      "doi": "10.1080/20430795.2025.2526409",
+      "title": "Climate change, ethical accounting, and the Paris agreement: does financial statement divergence influence shareholder value?",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/full/10.1080/20430795.2025.2526409"
+    },
+    {
+      "context": "UK pension sustainability and fund manager governance: agent duties to the principalFull AccessKira Shevchenko, Richard McManus & Janet Haddock-FraserJournal of Sustainable Finance & Investment, Volume 5, 2015 - Issue 4Research Article | Published online: 02 Nov 2015 | Views: 513 | Citations: 3AbstractFull Text",
+      "doi": "10.1080/20430795.2015.1106209",
+      "title": "UK pension sustainability and fund manager governance: agent duties to the principal",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/full/10.1080/20430795.2015.1106209"
+    },
+    {
+      "context": "Unraveling the Crypto Conundrum: how climate policy uncertainty shapes the cryptocurrency marketOpen AccessMutaju Isaack Marobhe & Jonathan Mukiza KanshebaJournal of Sustainable Finance & InvestmentResearch Article | Published online: 02 Jul 2026 | Views: 692AbstractFull Text",
+      "doi": "10.1080/20430795.2026.2683375",
+      "title": "Unraveling the Crypto Conundrum: how climate policy uncertainty shapes the cryptocurrency market",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/full/10.1080/20430795.2026.2683375"
+    },
+    {
+      "context": "The risk of social responsibility – is it systematic?Full AccessGregor Dorfleitner, Gerhard Halbritter & Mai NguyenJournal of Sustainable Finance & Investment, Volume 6, 2016 - Issue 1Research Article | Published online: 08 Jan 2016 | Views: 876 | Citations: 16AbstractFull Text",
+      "doi": "10.1080/20430795.2015.1123993",
+      "title": "The risk of social responsibility – is it systematic?",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/full/10.1080/20430795.2015.1123993"
+    },
+    {
+      "context": "Sustainable investing: do ESG risks shift market dynamics?Full AccessNoah Farhadi & Joseph F. HairJournal of Sustainable Finance & Investment, Volume 15, 2025 - Issue 4Research Article | Published online: 09 Jun 2025 | Views: 398 | Citations: 4AbstractFull Text",
+      "doi": "10.1080/20430795.2025.2513250",
+      "title": "Sustainable investing: do ESG risks shift market dynamics?",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/full/10.1080/20430795.2025.2513250"
+    },
+    {
+      "context": "Sustainable and responsible investment in emerging markets: integrating environmental risks in the South African investment industryFull Access Stéphanie Giamporcaro Journal of Sustainable Finance & Investment, Volume 1, 2011 - Issue 2Research Article | Published online: 09 Aug 2011 | Views: 877 | Citations: 3AbstractFull Text",
+      "doi": "10.1080/20430795.2011.582324",
+      "title": "Sustainable and responsible investment in emerging markets: integrating environmental risks in the South African investment industry",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/full/10.1080/20430795.2011.582324"
+    },
+    {
+      "context": "A comprehensive empirical and theoretical literature survey of Islamic bonds (sukuk)Full AccessBurhan UluyolJournal of Sustainable Finance & Investment, Volume 13, 2023 - Issue 3Published online: 30 Apr 2021 | Views: 973 | Citations: 22AbstractFull Text",
+      "doi": "10.1080/20430795.2021.1917224",
+      "title": "A comprehensive empirical and theoretical literature survey of Islamic bonds (sukuk)",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/full/10.1080/20430795.2021.1917224"
+    },
+    {
+      "context": "The impact of carbon risk on stock returns: evidence from the European electric utilitiesFull AccessEnrico Bernardini, Johnny Di Giampaolo, Ivan Faiella & Riccardo PoliJournal of Sustainable Finance & Investment, Volume 11, 2021 - Issue 1Research Article | Published online: 14 Feb 2019 | Views: 2834 | Citations: 62AbstractFull Text",
+      "doi": "10.1080/20430795.2019.1569445",
+      "title": "The impact of carbon risk on stock returns: evidence from the European electric utilities",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/full/10.1080/20430795.2019.1569445"
+    },
+    {
+      "context": "How can we know if investors are coherently linking sustainability concepts?Full Access Dane P. Rook Journal of Sustainable Finance & Investment, Volume 2, 2012 - Issue 3-4Research Article | Published online: 26 Nov 2012 | Views: 292 | Citations: 3AbstractFull Text",
+      "doi": "10.1080/20430795.2012.742634",
+      "title": "How can we know if investors are coherently linking sustainability concepts?",
+      "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/doi/full/10.1080/20430795.2012.742634"
+    }
+  ],
+  "http": 200,
+  "text_excerpt": "Journals Close Journals Menu Browse all journals Browse all journals A-Z Open access journals Open Select (hybrid) journals Browse all books Explore Taylor & Francis eBooks Publish Find a journal Search calls for papers Journal Suggester Open access publishing Find guidance on Author Services Browse by subject Area Studies Arts Behavioral Sciences Bioscience Built Environment Communication Studies Computer Science Earth Sciences Economics, Finance, Business & Industry Education Engineering & Technology Environment & Agriculture Environment and Sustainability Food Science & Technology Geography Global Development Health and Social Care Humanities Information Science Language & Literature Law Mathematics & Statistics Medicine, Dentistry, Nursing & Allied Health Museum and Heritage Studies Physical Sciences Politics & International Relations Social Sciences Sports and Leisure Tourism, Hospitality and Events Urban Studies Search Close Search Menu Publish Why publish with us? Find a journal Search calls for papers Journal Suggester Step-by-step guide Open access publishing We're here to help Find guidance on Author Services Access provided by FernUniversitaet Login | Register Log in or Register Login Register Cart Add to Cart Search, Browse, or PublishClose Menu Search Close search Journals Browse by subject Social Sciences & Humanities Area Studies Arts Communication Studies Economics, Finance, Business & Industry Education Geography Humanities Language & Literature Law Museum an",
+  "title": "Search results | Taylor & Francis Online",
+  "total": "81",
+  "url": "https://www-tandfonline-com.ub-proxy.fernuni-hagen.de/action/doSearch?AllField=%28%22mutual+fund%22+OR+%22active+management%22+OR+%22active+investing%22+OR+%22fund+performance%22+OR+%22fund+flows%22+OR+%22flow-performance%22+OR+%22redemption+risk%22+OR+%22investor+behavior%22+OR+%22institutional+investors%22+OR+%22fund+governance%22+OR+%22managerial+incentives%22%29+AND+%28%22behavioral+finance%22+OR+%22overconfidence%22+OR+%22sentiment%22+OR+%22herding%22+OR+%22reaching+for+yield%22+OR+%22machine+learning%22+OR+%22artificial+intelligence%22+OR+%22big+data%22+OR+%22text+analysis%22+OR+%22portfolio+optimization%22%29&SeriesKey=tsfi20&pageSize=20",
+  "returned": 20,
+  "checked_at": "2026-11-22T11:42:39+0100",
+  "search_id": "b112092deba6aaeb"
+}

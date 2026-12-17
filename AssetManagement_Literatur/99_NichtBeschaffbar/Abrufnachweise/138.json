@@ -1,0 +1,28 @@
+{
+  "doi": "10.1017/s0022109020000460",
+  "rank": 138,
+  "status": "Erfolg",
+  "path": "13_FixedIncome_Fonds_Liquiditaet/2021_Jiang_Dynamic_Liquidity_Management_by_Corporate_Bon.pdf",
+  "route": "OA",
+  "version": "Working Paper",
+  "attempts": [
+    {
+      "url": "https://doi.org/10.2139/ssrn.2776829",
+      "outcome": "HTTP 403"
+    },
+    {
+      "url": "https://www.efmaefm.org/0EFMAMEETINGS/EFMA%20ANNUAL%20MEETINGS/2018-Milan/papers/EFMA2018_0132_fullpaper.pdf",
+      "discovery_source": "European Financial Management Association",
+      "outcome": "PDF geprüft"
+    }
+  ],
+  "next_step": "",
+  "resolver": "https://doi.org/10.1017/s0022109020000460",
+  "oa_index": "Geprüft",
+  "reason": "",
+  "url": "https://www.efmaefm.org/0EFMAMEETINGS/EFMA%20ANNUAL%20MEETINGS/2018-Milan/papers/EFMA2018_0132_fullpaper.pdf",
+  "pages": 42,
+  "sha256": "a2108c02c0d9eb7ebf6b6147b7c469d36c03da9ba77decdca3c66854bae6b91d",
+  "followup_pdf": true,
+  "title_index_followup": "Abrufkandidaten: 0"
+}

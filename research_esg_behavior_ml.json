@@ -1,0 +1,908 @@
+[
+  {
+    "doi": "10.1093/rfs/hhv044",
+    "title": "Active Ownership",
+    "authors": [
+      "Elroy Dimson",
+      "Oğuzhan Karakaş",
+      "Xi Li"
+    ],
+    "year": 2015,
+    "journal": "Review of Financial Studies",
+    "volume": "28",
+    "issue": "12",
+    "pages": "3225-3268",
+    "primary_cluster": "08_ESG_ActiveOwnership",
+    "themes": [
+      "Active Ownership",
+      "Engagement",
+      "Alpha"
+    ],
+    "asset_classes": [
+      "Aktien"
+    ],
+    "abstract_de": "Die Studie untersucht ESG-Engagements eines institutionellen Investors und deren Zusammenhang mit abnormalen Aktienrenditen. Erfolgreiche Engagements gehen mit positiven Renditen und Verbesserungen bei den Zielunternehmen einher.",
+    "source_url": "https://api.crossref.org/works/10.1093/rfs/hhv044",
+    "publisher_url": "https://academic.oup.com/rfs/article-lookup/doi/10.1093/rfs/hhv044",
+    "legal_OA_pdf_url": null,
+    "candidate_only": false,
+    "verification": "Crossref-Verlagsmetadaten; Inhaltszusammenfassung aus Abstract oder vorsichtiger thematischer Einordnung; Volltextzugriff separat zu prüfen."
+  },
+  {
+    "doi": "10.1111/jofi.12841",
+    "title": "Do Investors Value Sustainability? A Natural Experiment Examining Ranking and Fund Flows",
+    "authors": [
+      "SAMUEL M. HARTZMARK",
+      "ABIGAIL B. SUSSMAN"
+    ],
+    "year": 2019,
+    "journal": "The Journal of Finance",
+    "volume": "74",
+    "issue": "6",
+    "pages": "2789-2837",
+    "primary_cluster": "08_ESG_ActiveOwnership",
+    "themes": [
+      "Nachhaltigkeitsratings",
+      "Fondsflüsse",
+      "Anlegerpräferenzen"
+    ],
+    "asset_classes": [
+      "Aktienfonds"
+    ],
+    "abstract_de": "Eine Änderung der Sichtbarkeit von Nachhaltigkeitsratings dient als natürliches Experiment für die Mittelzuflüsse zu US-Investmentfonds. Die Ergebnisse verbinden Nachhaltigkeitspräferenzen mit Fondsflüssen und Erwartungen über die spätere Performance.",
+    "source_url": "https://api.crossref.org/works/10.1111/jofi.12841",
+    "publisher_url": "https://onlinelibrary.wiley.com/doi/10.1111/jofi.12841",
+    "legal_OA_pdf_url": null,
+    "candidate_only": false,
+    "verification": "Crossref-Verlagsmetadaten; Inhaltszusammenfassung aus Abstract oder vorsichtiger thematischer Einordnung; Volltextzugriff separat zu prüfen."
+  },
+  {
+    "doi": "10.1016/j.jfineco.2021.09.009",
+    "title": "Sustainable investing with ESG rating uncertainty",
+    "authors": [
+      "Doron Avramov",
+      "Si Cheng",
+      "Abraham Lioui",
+      "Andrea Tarelli"
+    ],
+    "year": 2022,
+    "journal": "Journal of Financial Economics",
+    "volume": "145",
+    "issue": "2",
+    "pages": "642-664",
+    "primary_cluster": "08_ESG_ActiveOwnership",
+    "themes": [
+      "ESG-Ratingunsicherheit",
+      "Portfoliokonstruktion"
+    ],
+    "asset_classes": [
+      "Aktien"
+    ],
+    "abstract_de": "Die Arbeit modelliert nachhaltige Portfolioentscheidungen bei unsicheren ESG-Ratings. Sie untersucht, wie sich unterschiedliche Einschätzungen der Nachhaltigkeit auf optimale Portfolios und die Bewertung von ESG-Anlagen auswirken.",
+    "source_url": "https://api.crossref.org/works/10.1016/j.jfineco.2021.09.009",
+    "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0304405X21003974",
+    "legal_OA_pdf_url": null,
+    "candidate_only": false,
+    "verification": "Crossref-Verlagsmetadaten; Inhaltszusammenfassung aus Abstract oder vorsichtiger thematischer Einordnung; Volltextzugriff separat zu prüfen."
+  },
+  {
+    "doi": "10.1007/s10551-006-9099-0",
+    "title": "The Ethical Mutual Fund Performance Debate: New Evidence from Canada",
+    "authors": [
+      "Rob Bauer",
+      "Jeroen Derwall",
+      "Rogér Otten"
+    ],
+    "year": 2007,
+    "journal": "Journal of Business Ethics",
+    "volume": "70",
+    "issue": "2",
+    "pages": "111-124",
+    "primary_cluster": "08_ESG_ActiveOwnership",
+    "themes": [
+      "SRI-Fonds",
+      "Performanceevaluation",
+      "Kanada"
+    ],
+    "asset_classes": [
+      "Aktienfonds"
+    ],
+    "abstract_de": "Die Untersuchung vergleicht kanadische ethische Investmentfonds mit konventionellen Fonds und berücksichtigt Unterschiede im Anlagestil und zeitvariable Risiken. Sie liefert Evidenz zum risikobereinigten Performancevergleich nachhaltiger und konventioneller Fonds.",
+    "source_url": "https://api.crossref.org/works/10.1007/s10551-006-9099-0",
+    "publisher_url": "https://link.springer.com/10.1007/s10551-006-9099-0",
+    "legal_OA_pdf_url": null,
+    "candidate_only": false,
+    "verification": "Crossref-Verlagsmetadaten; Inhaltszusammenfassung aus Abstract oder vorsichtiger thematischer Einordnung; Volltextzugriff separat zu prüfen."
+  },
+  {
+    "doi": "10.1016/j.jbankfin.2008.06.002",
+    "title": "The stocks at stake: Return and risk in socially responsible investment",
+    "authors": [
+      "Rients Galema",
+      "Auke Plantinga",
+      "Bert Scholtens"
+    ],
+    "year": 2008,
+    "journal": "Journal of Banking & Finance",
+    "volume": "32",
+    "issue": "12",
+    "pages": "2646-2654",
+    "primary_cluster": "08_ESG_ActiveOwnership",
+    "themes": [
+      "SRI",
+      "Risiko",
+      "Performanceevaluation"
+    ],
+    "asset_classes": [
+      "Aktien"
+    ],
+    "abstract_de": "Die Studie untersucht Rendite und Risiko sozial verantwortlicher Aktienanlagen. Der Vergleich unterschiedlicher Auswahlkriterien ist für die Gestaltung nachhaltiger aktiver Portfolios relevant.",
+    "source_url": "https://api.crossref.org/works/10.1016/j.jbankfin.2008.06.002",
+    "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0378426608001325",
+    "legal_OA_pdf_url": null,
+    "candidate_only": false,
+    "verification": "Crossref-Verlagsmetadaten; Inhaltszusammenfassung aus Abstract oder vorsichtiger thematischer Einordnung; Volltextzugriff separat zu prüfen."
+  },
+  {
+    "doi": "10.1016/j.jfineco.2020.11.001",
+    "title": "Responsible investing: The ESG-efficient frontier",
+    "authors": [
+      "Lasse Heje Pedersen",
+      "Shaun Fitzgibbons",
+      "Lukasz Pomorski"
+    ],
+    "year": 2021,
+    "journal": "Journal of Financial Economics",
+    "volume": "142",
+    "issue": "2",
+    "pages": "572-597",
+    "primary_cluster": "08_ESG_ActiveOwnership",
+    "themes": [
+      "ESG-effiziente Grenze",
+      "Portfoliokonstruktion",
+      "Renditeprognose"
+    ],
+    "asset_classes": [
+      "Aktien"
+    ],
+    "abstract_de": "Die Studie entwickelt eine ESG-effiziente Portfoliogrenze zur gemeinsamen Betrachtung von Nachhaltigkeit und risikobereinigter Rendite. Sie untersucht, wann ESG-Informationen neben nichtfinanziellen Präferenzen auch die finanzielle Portfolioeffizienz verbessern können.",
+    "source_url": "https://api.crossref.org/works/10.1016/j.jfineco.2020.11.001",
+    "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0304405X20302853",
+    "legal_OA_pdf_url": null,
+    "candidate_only": false,
+    "verification": "Crossref-Verlagsmetadaten; Inhaltszusammenfassung aus Abstract oder vorsichtiger thematischer Einordnung; Volltextzugriff separat zu prüfen."
+  },
+  {
+    "doi": "10.1111/jofi.12547",
+    "title": "Why Do Investors Hold Socially Responsible Mutual Funds?",
+    "authors": [
+      "ARNO RIEDL",
+      "PAUL SMEETS"
+    ],
+    "year": 2017,
+    "journal": "The Journal of Finance",
+    "volume": "72",
+    "issue": "6",
+    "pages": "2505-2550",
+    "primary_cluster": "08_ESG_ActiveOwnership",
+    "themes": [
+      "SRI-Fonds",
+      "Anlegerpräferenzen",
+      "Gebühren"
+    ],
+    "asset_classes": [
+      "Aktienfonds"
+    ],
+    "abstract_de": "Administrative Fondsdaten werden mit Befragungen und Experimenten verknüpft, um die Motive nachhaltiger Fondsanleger zu bestimmen. Soziale Präferenzen und soziale Signale erklären die Auswahl nachhaltiger Fonds auch bei erwarteten Renditenachteilen.",
+    "source_url": "https://api.crossref.org/works/10.1111/jofi.12547",
+    "publisher_url": "https://onlinelibrary.wiley.com/doi/10.1111/jofi.12547",
+    "legal_OA_pdf_url": null,
+    "candidate_only": false,
+    "verification": "Crossref-Verlagsmetadaten; Inhaltszusammenfassung aus Abstract oder vorsichtiger thematischer Einordnung; Volltextzugriff separat zu prüfen."
+  },
+  {
+    "doi": "10.1093/rof/rfac064",
+    "title": "Do Responsible Investors Invest Responsibly?",
+    "authors": [
+      "Rajna Gibson Brandon",
+      "Simon Glossner",
+      "Philipp Krueger",
+      "Pedro Matos",
+      "Tom Steffen"
+    ],
+    "year": 2022,
+    "journal": "Review of Finance",
+    "volume": "26",
+    "issue": "6",
+    "pages": "1389-1432",
+    "primary_cluster": "08_ESG_ActiveOwnership",
+    "themes": [
+      "PRI",
+      "Institutionelle Anleger",
+      "ESG-Portfolios"
+    ],
+    "asset_classes": [
+      "Aktien"
+    ],
+    "abstract_de": "Die Studie prüft, ob institutionelle PRI-Unterzeichner bessere ESG-Portfolios halten und Unternehmen nach dem Einstieg nachhaltiger werden. Die Ergebnisse unterscheiden sich nach Sitzland und den geschäftlichen Anreizen der Vermögensverwalter.",
+    "source_url": "https://api.crossref.org/works/10.1093/rof/rfac064",
+    "publisher_url": "https://academic.oup.com/rof/article/26/6/1389/6711405",
+    "legal_OA_pdf_url": null,
+    "candidate_only": false,
+    "verification": "Crossref-Verlagsmetadaten; Inhaltszusammenfassung aus Abstract oder vorsichtiger thematischer Einordnung; Volltextzugriff separat zu prüfen."
+  },
+  {
+    "doi": "10.1016/j.jbankfin.2004.06.035",
+    "title": "International evidence on ethical mutual fund performance and investment style",
+    "authors": [
+      "Rob Bauer",
+      "Kees Koedijk",
+      "Rogér Otten"
+    ],
+    "year": 2005,
+    "journal": "Journal of Banking & Finance",
+    "volume": "29",
+    "issue": "7",
+    "pages": "1751-1767",
+    "primary_cluster": "08_ESG_ActiveOwnership",
+    "themes": [
+      "Ethische Fonds",
+      "Performanceevaluation",
+      "Anlagestil"
+    ],
+    "asset_classes": [
+      "Aktienfonds"
+    ],
+    "abstract_de": "Eine internationale Stichprobe ethischer Fonds aus Deutschland, Großbritannien und den USA wird mit Mehrfaktormodellen untersucht. Nach Kontrolle des Anlagestils zeigen sich keine eindeutigen risikobereinigten Performanceunterschiede gegenüber konventionellen Fonds.",
+    "source_url": "https://api.crossref.org/works/10.1016/j.jbankfin.2004.06.035",
+    "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0378426604001372",
+    "legal_OA_pdf_url": null,
+    "candidate_only": false,
+    "verification": "Crossref-Verlagsmetadaten; Inhaltszusammenfassung aus Abstract oder vorsichtiger thematischer Einordnung; Volltextzugriff separat zu prüfen."
+  },
+  {
+    "doi": "10.1016/j.jfineco.2011.05.002",
+    "title": "Behavioral biases of mutual fund investors",
+    "authors": [
+      "Warren Bailey",
+      "Alok Kumar",
+      "David Ng"
+    ],
+    "year": 2011,
+    "journal": "Journal of Financial Economics",
+    "volume": "102",
+    "issue": "1",
+    "pages": "1-27",
+    "primary_cluster": "07_Behavioral_Biases",
+    "themes": [
+      "Anlegerbiases",
+      "Fondsauswahl",
+      "Performance Chasing"
+    ],
+    "asset_classes": [
+      "Aktienfonds",
+      "Investmentfonds"
+    ],
+    "abstract_de": "Die Studie verknüpft Verhaltensverzerrungen individueller Anleger mit deren konkreten Fondsentscheidungen. Verzerrungen hängen mit ungünstiger Fondsauswahl, höheren Kosten und schlechterem Handelstiming zusammen.",
+    "source_url": "https://api.crossref.org/works/10.1016/j.jfineco.2011.05.002",
+    "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0304405X11001140",
+    "legal_OA_pdf_url": null,
+    "candidate_only": false,
+    "verification": "Crossref-Verlagsmetadaten; Inhaltszusammenfassung aus Abstract oder vorsichtiger thematischer Einordnung; Volltextzugriff separat zu prüfen."
+  },
+  {
+    "doi": "10.1016/j.jfineco.2024.103831",
+    "title": "Sustainability or performance? Ratings and fund managers’ incentives",
+    "authors": [
+      "Nickolay Gantchev",
+      "Mariassunta Giannetti",
+      "Rachel Li"
+    ],
+    "year": 2024,
+    "journal": "Journal of Financial Economics",
+    "volume": "155",
+    "issue": "",
+    "pages": "103831",
+    "primary_cluster": "08_ESG_ActiveOwnership",
+    "themes": [
+      "Nachhaltigkeitsratings",
+      "Manageranreize",
+      "Performance"
+    ],
+    "asset_classes": [
+      "Aktienfonds"
+    ],
+    "abstract_de": "Die Arbeit untersucht, wie Fondsmanager ihre nachhaltigen Aktienbestände nach Einführung von Morningstar-Ratings verändern. Nachhaltigkeitsbezogene Käufe zur Gewinnung von Zuflüssen können einen Zielkonflikt zwischen Nachhaltigkeit und finanzieller Performance sichtbar machen.",
+    "source_url": "https://api.crossref.org/works/10.1016/j.jfineco.2024.103831",
+    "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0304405X24000540",
+    "legal_OA_pdf_url": null,
+    "candidate_only": false,
+    "verification": "Crossref-Verlagsmetadaten; Inhaltszusammenfassung aus Abstract oder vorsichtiger thematischer Einordnung; Volltextzugriff separat zu prüfen."
+  },
+  {
+    "doi": "10.1016/j.jbankfin.2016.01.010",
+    "title": "The effect of social screening on bond mutual fund performance",
+    "authors": [
+      "Hans-Martin Henke"
+    ],
+    "year": 2016,
+    "journal": "Journal of Banking & Finance",
+    "volume": "67",
+    "issue": "",
+    "pages": "69-84",
+    "primary_cluster": "08_ESG_ActiveOwnership",
+    "themes": [
+      "ESG-Screening",
+      "Anleihefonds",
+      "Alpha"
+    ],
+    "asset_classes": [
+      "Unternehmensanleihen",
+      "Anleihefonds"
+    ],
+    "abstract_de": "Die Studie vergleicht sozial verantwortliche Anleihefonds mit passenden konventionellen Fonds in den USA und im Euroraum. Eine Analyse der Portfoliobestände und Renditebeiträge verbindet Performanceunterschiede mit dem Ausschluss von Emittenten mit hohen ESG-Risiken.",
+    "source_url": "https://api.crossref.org/works/10.1016/j.jbankfin.2016.01.010",
+    "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0378426616000352",
+    "legal_OA_pdf_url": null,
+    "candidate_only": false,
+    "verification": "Crossref-Verlagsmetadaten; Inhaltszusammenfassung aus Abstract oder vorsichtiger thematischer Einordnung; Volltextzugriff separat zu prüfen."
+  },
+  {
+    "doi": "10.2469/faj.v56.n3.2358",
+    "title": "Socially Responsible Mutual Funds (corrected)",
+    "authors": [
+      "Meir Statman"
+    ],
+    "year": 2000,
+    "journal": "Financial Analysts Journal",
+    "volume": "56",
+    "issue": "3",
+    "pages": "30-39",
+    "primary_cluster": "08_ESG_ActiveOwnership",
+    "themes": [
+      "SRI-Fonds",
+      "Performanceevaluation"
+    ],
+    "asset_classes": [
+      "Aktienfonds"
+    ],
+    "abstract_de": "Die Studie vergleicht die finanzielle Performance sozial verantwortlicher Investmentfonds mit konventionellen Fonds. Sie behandelt die praktische Frage, ob soziale Auswahlkriterien den Fondsanlegern systematische Renditenachteile verursachen.",
+    "source_url": "https://api.crossref.org/works/10.2469/faj.v56.n3.2358",
+    "publisher_url": "https://www.tandfonline.com/doi/full/10.2469/faj.v56.n3.2358",
+    "legal_OA_pdf_url": null,
+    "candidate_only": false,
+    "verification": "Crossref-Verlagsmetadaten; Inhaltszusammenfassung aus Abstract oder vorsichtiger thematischer Einordnung; Volltextzugriff separat zu prüfen."
+  },
+  {
+    "doi": "10.1093/rof/rfac028",
+    "title": "Responsible Hedge Funds",
+    "authors": [
+      "Hao Liang",
+      "Lin Sun",
+      "Melvyn Teo"
+    ],
+    "year": 2022,
+    "journal": "Review of Finance",
+    "volume": "26",
+    "issue": "6",
+    "pages": "1585-1633",
+    "primary_cluster": "08_ESG_ActiveOwnership",
+    "themes": [
+      "PRI",
+      "Hedgefonds",
+      "Fondsflüsse",
+      "Manageranreize"
+    ],
+    "asset_classes": [
+      "Hedgefonds",
+      "Alternative Anlagen"
+    ],
+    "abstract_de": "Die Untersuchung vergleicht Hedgefonds mit und ohne Unterstützung der UN-Prinzipien für verantwortliches Investieren. Sie verbindet Unterschiede in risikobereinigter Performance, Zuflüssen und Gebühren mit der Anreizstruktur und tatsächlichen ESG-Ausrichtung der Manager.",
+    "source_url": "https://api.crossref.org/works/10.1093/rof/rfac028",
+    "publisher_url": "https://academic.oup.com/rof/article/26/6/1585/6582599",
+    "legal_OA_pdf_url": null,
+    "candidate_only": false,
+    "verification": "Crossref-Verlagsmetadaten; Inhaltszusammenfassung aus Abstract oder vorsichtiger thematischer Einordnung; Volltextzugriff separat zu prüfen."
+  },
+  {
+    "doi": "10.2469/faj.v73.n3.2",
+    "title": "Do Social Responsibility Screens Matter When Assessing Mutual Fund      Performance?",
+    "authors": [
+      "Marie Brière",
+      "Jonathan Peillex",
+      "Loredana Ureche-Rangau"
+    ],
+    "year": 2017,
+    "journal": "Financial Analysts Journal",
+    "volume": "73",
+    "issue": "3",
+    "pages": "53-66",
+    "primary_cluster": "08_ESG_ActiveOwnership",
+    "themes": [
+      "SRI-Screening",
+      "Performanceattribution",
+      "Aktive Portfoliowahl"
+    ],
+    "asset_classes": [
+      "Aktienfonds"
+    ],
+    "abstract_de": "Eine Renditezerlegung isoliert den Beitrag sozial verantwortlicher Auswahlkriterien zur Schwankung von Fondsrenditen. Dieser Beitrag wird mit traditionellen Quellen wie Asset Allocation und aktiven Portfolioentscheidungen verglichen.",
+    "source_url": "https://api.crossref.org/works/10.2469/faj.v73.n3.2",
+    "publisher_url": "https://www.tandfonline.com/doi/full/10.2469/faj.v73.n3.2",
+    "legal_OA_pdf_url": null,
+    "candidate_only": false,
+    "verification": "Crossref-Verlagsmetadaten; Inhaltszusammenfassung aus Abstract oder vorsichtiger thematischer Einordnung; Volltextzugriff separat zu prüfen."
+  },
+  {
+    "doi": "10.1007/s10551-013-1893-x",
+    "title": "Environmental Mutual Funds: Financial Performance and Managerial Abilities",
+    "authors": [
+      "Fernando Muñoz",
+      "Maria Vargas",
+      "Isabel Marco"
+    ],
+    "year": 2014,
+    "journal": "Journal of Business Ethics",
+    "volume": "124",
+    "issue": "4",
+    "pages": "551-569",
+    "primary_cluster": "08_ESG_ActiveOwnership",
+    "themes": [
+      "Umweltfonds",
+      "Manager Skill",
+      "Timing",
+      "Krisen"
+    ],
+    "asset_classes": [
+      "Aktienfonds"
+    ],
+    "abstract_de": "Die Studie untersucht Performance und Managementfähigkeiten grüner Fonds in den USA und Europa. Vergleiche mit konventionellen und anderen nachhaltigen Fonds berücksichtigen Anlageregionen und unterschiedliche Marktphasen.",
+    "source_url": "https://api.crossref.org/works/10.1007/s10551-013-1893-x",
+    "publisher_url": "http://link.springer.com/10.1007/s10551-013-1893-x",
+    "legal_OA_pdf_url": null,
+    "candidate_only": false,
+    "verification": "Crossref-Verlagsmetadaten; Inhaltszusammenfassung aus Abstract oder vorsichtiger thematischer Einordnung; Volltextzugriff separat zu prüfen."
+  },
+  {
+    "doi": "10.1016/j.jbankfin.2007.12.013",
+    "title": "Socially responsible investment funds: Investor reaction to current and past returns",
+    "authors": [
+      "Karen L. Benson",
+      "Jacquelyn E. Humphrey"
+    ],
+    "year": 2008,
+    "journal": "Journal of Banking & Finance",
+    "volume": "32",
+    "issue": "9",
+    "pages": "1850-1859",
+    "primary_cluster": "08_ESG_ActiveOwnership",
+    "themes": [
+      "SRI-Fonds",
+      "Fondsflüsse",
+      "Vergangene Performance"
+    ],
+    "asset_classes": [
+      "Aktienfonds"
+    ],
+    "abstract_de": "Die Arbeit untersucht die Reaktion von Anlegern nachhaltiger Fonds auf aktuelle und vergangene Renditen. Damit verknüpft sie nichtfinanzielle Anlageziele mit der für Fondsmanager wichtigen Beziehung zwischen Performance und Mittelzuflüssen.",
+    "source_url": "https://api.crossref.org/works/10.1016/j.jbankfin.2007.12.013",
+    "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0378426607004025",
+    "legal_OA_pdf_url": null,
+    "candidate_only": false,
+    "verification": "Crossref-Verlagsmetadaten; Inhaltszusammenfassung aus Abstract oder vorsichtiger thematischer Einordnung; Volltextzugriff separat zu prüfen."
+  },
+  {
+    "doi": "10.1093/rfs/hhg035",
+    "title": "Institutional Herding",
+    "authors": [
+      "Richard W. Sias"
+    ],
+    "year": 2004,
+    "journal": "Review of Financial Studies",
+    "volume": "17",
+    "issue": "1",
+    "pages": "165-206",
+    "primary_cluster": "07_Behavioral_Biases",
+    "themes": [
+      "Institutionelles Herdenverhalten",
+      "Informationslernen",
+      "Trading"
+    ],
+    "asset_classes": [
+      "Aktien"
+    ],
+    "abstract_de": "Die Studie zerlegt die zeitliche Persistenz institutioneller Nachfrage in eigene Folgetransaktionen und das Folgen anderer Anleger. Die Ergebnisse sprechen dafür, dass institutionelle Anleger Informationen aus den Transaktionen anderer ableiten.",
+    "source_url": "https://api.crossref.org/works/10.1093/rfs/hhg035",
+    "publisher_url": "https://academic.oup.com/rfs/article-lookup/doi/10.1093/rfs/hhg035",
+    "legal_OA_pdf_url": null,
+    "candidate_only": false,
+    "verification": "Crossref-Verlagsmetadaten; Inhaltszusammenfassung aus Abstract oder vorsichtiger thematischer Einordnung; Volltextzugriff separat zu prüfen."
+  },
+  {
+    "doi": "10.1016/j.jfineco.2007.07.001",
+    "title": "Dumb money: Mutual fund flows and the cross-section of stock returns",
+    "authors": [
+      "Andrea Frazzini",
+      "Owen A. Lamont"
+    ],
+    "year": 2008,
+    "journal": "Journal of Financial Economics",
+    "volume": "88",
+    "issue": "2",
+    "pages": "299-322",
+    "primary_cluster": "07_Behavioral_Biases",
+    "themes": [
+      "Fondsflüsse",
+      "Sentiment",
+      "Dumb Money"
+    ],
+    "asset_classes": [
+      "Aktienfonds",
+      "Aktien"
+    ],
+    "abstract_de": "Fondsflüsse werden als Indikator für die Stimmung privater Anleger verwendet. Die Studie untersucht, ob Umschichtungen zwischen Fonds in Aktien mit niedrigen späteren Renditen führen und dadurch Anlegervermögen vermindern.",
+    "source_url": "https://api.crossref.org/works/10.1016/j.jfineco.2007.07.001",
+    "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0304405X08000184",
+    "legal_OA_pdf_url": null,
+    "candidate_only": false,
+    "verification": "Crossref-Verlagsmetadaten; Inhaltszusammenfassung aus Abstract oder vorsichtiger thematischer Einordnung; Volltextzugriff separat zu prüfen."
+  },
+  {
+    "doi": "10.1016/j.jfineco.2015.07.003",
+    "title": "Smart money, dumb money, and capital market anomalies",
+    "authors": [
+      "Ferhat Akbas",
+      "Will J. Armstrong",
+      "Sorin Sorescu",
+      "Avanidhar Subrahmanyam"
+    ],
+    "year": 2015,
+    "journal": "Journal of Financial Economics",
+    "volume": "118",
+    "issue": "2",
+    "pages": "355-382",
+    "primary_cluster": "07_Behavioral_Biases",
+    "themes": [
+      "Fondsflüsse",
+      "Fehlbewertung",
+      "Smart Money"
+    ],
+    "asset_classes": [
+      "Aktienfonds",
+      "Hedgefonds",
+      "Aktien"
+    ],
+    "abstract_de": "Die Arbeit vergleicht die Wirkung aggregierter Zuflüsse zu Investmentfonds und Hedgefonds auf Aktienfehlbewertungen. Sie findet gegenläufige Beziehungen zwischen den beiden Anlegergruppen und bekannten Renditeanomalien.",
+    "source_url": "https://api.crossref.org/works/10.1016/j.jfineco.2015.07.003",
+    "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0304405X15001385",
+    "legal_OA_pdf_url": null,
+    "candidate_only": false,
+    "verification": "Crossref-Verlagsmetadaten; Inhaltszusammenfassung aus Abstract oder vorsichtiger thematischer Einordnung; Volltextzugriff separat zu prüfen."
+  },
+  {
+    "doi": "10.1111/j.1468-5957.2010.02237.x",
+    "title": "Overconfidence Among Professional Investors: Evidence from Mutual Fund Managers",
+    "authors": [
+      "Alexander Puetz",
+      "Stefan Ruenzi"
+    ],
+    "year": 2011,
+    "journal": "Journal of Business Finance & Accounting",
+    "volume": "38",
+    "issue": "5-6",
+    "pages": "684-712",
+    "primary_cluster": "07_Behavioral_Biases",
+    "themes": [
+      "Overconfidence",
+      "Portfolioumschlag",
+      "Managerverhalten"
+    ],
+    "asset_classes": [
+      "Aktienfonds"
+    ],
+    "abstract_de": "Die Untersuchung prüft Selbstüberschätzung bei professionellen Aktienfondsmanagern anhand ihrer Handelsaktivität nach guter Performance. Sie untersucht alternative Erklärungen wie Zuflüsse, Turnieranreize und rationales Lernen über eigene Fähigkeiten.",
+    "source_url": "https://api.crossref.org/works/10.1111/j.1468-5957.2010.02237.x",
+    "publisher_url": "https://onlinelibrary.wiley.com/doi/10.1111/j.1468-5957.2010.02237.x",
+    "legal_OA_pdf_url": null,
+    "candidate_only": false,
+    "verification": "Crossref-Verlagsmetadaten; Inhaltszusammenfassung aus Abstract oder vorsichtiger thematischer Einordnung; Volltextzugriff separat zu prüfen."
+  },
+  {
+    "doi": "10.1017/s0022109012000348",
+    "title": "The Prevalence of the Disposition Effect in Mutual Funds’ Trades",
+    "authors": [
+      "Gjergji Cici"
+    ],
+    "year": 2012,
+    "journal": "Journal of Financial and Quantitative Analysis",
+    "volume": "47",
+    "issue": "4",
+    "pages": "795-820",
+    "primary_cluster": "07_Behavioral_Biases",
+    "themes": [
+      "Dispositionseffekt",
+      "Fondsverkäufe",
+      "Anlagestil"
+    ],
+    "asset_classes": [
+      "Aktienfonds"
+    ],
+    "abstract_de": "Die Arbeit untersucht, welche US-Aktienfonds Gewinne eher realisieren als Verluste. Sie verbindet den Dispositionseffekt mit Mittelabflüssen, Teammanagement und Anlagestilen und prüft Auswirkungen auf die Fondsperformance.",
+    "source_url": "https://api.crossref.org/works/10.1017/s0022109012000348",
+    "publisher_url": "https://www.cambridge.org/core/product/identifier/S0022109012000348/type/journal_article",
+    "legal_OA_pdf_url": null,
+    "candidate_only": false,
+    "verification": "Crossref-Verlagsmetadaten; Inhaltszusammenfassung aus Abstract oder vorsichtiger thematischer Einordnung; Volltextzugriff separat zu prüfen."
+  },
+  {
+    "doi": "10.1111/jofi.12723",
+    "title": "Sensation Seeking and Hedge Funds",
+    "authors": [
+      "STEPHEN BROWN",
+      "YAN LU",
+      "SUGATA RAY",
+      "MELVYN TEO"
+    ],
+    "year": 2018,
+    "journal": "The Journal of Finance",
+    "volume": "73",
+    "issue": "6",
+    "pages": "2871-2914",
+    "primary_cluster": "07_Behavioral_Biases",
+    "themes": [
+      "Sensation Seeking",
+      "Managerpersönlichkeit",
+      "Risiko",
+      "Alpha"
+    ],
+    "asset_classes": [
+      "Hedgefonds",
+      "Alternative Anlagen"
+    ],
+    "abstract_de": "Die Studie verwendet den Besitz leistungsstarker Sportwagen als Indikator für Sensationssuche bei Hedgefondsmanagern. Sie vergleicht deren Risiken, Handelsverhalten und risikobereinigte Renditen mit denen zurückhaltenderer Manager.",
+    "source_url": "https://api.crossref.org/works/10.1111/jofi.12723",
+    "publisher_url": "https://onlinelibrary.wiley.com/doi/10.1111/jofi.12723",
+    "legal_OA_pdf_url": null,
+    "candidate_only": false,
+    "verification": "Crossref-Verlagsmetadaten; Inhaltszusammenfassung aus Abstract oder vorsichtiger thematischer Einordnung; Volltextzugriff separat zu prüfen."
+  },
+  {
+    "doi": "10.1111/j.1540-6261.2010.01644.x",
+    "title": "Institutional Trade Persistence and Long‐Term Equity Returns",
+    "authors": [
+      "AMIL DASGUPTA",
+      "ANDREA PRAT",
+      "MICHELA VERARDO"
+    ],
+    "year": 2011,
+    "journal": "The Journal of Finance",
+    "volume": "66",
+    "issue": "2",
+    "pages": "635-653",
+    "primary_cluster": "07_Behavioral_Biases",
+    "themes": [
+      "Herdenverhalten",
+      "Handelspersistenz",
+      "Renditeprognose"
+    ],
+    "asset_classes": [
+      "Aktien"
+    ],
+    "abstract_de": "Die Studie untersucht institutionelle Käufe und Verkäufe über mehrere Quartale statt nur innerhalb eines Quartals. Persistentes Handeln wird mit späteren langfristigen Aktienrenditen verknüpft und als mögliche Folge von Herdenverhalten interpretiert.",
+    "source_url": "https://api.crossref.org/works/10.1111/j.1540-6261.2010.01644.x",
+    "publisher_url": "https://onlinelibrary.wiley.com/doi/10.1111/j.1540-6261.2010.01644.x",
+    "legal_OA_pdf_url": null,
+    "candidate_only": false,
+    "verification": "Crossref-Verlagsmetadaten; Inhaltszusammenfassung aus Abstract oder vorsichtiger thematischer Einordnung; Volltextzugriff separat zu prüfen."
+  },
+  {
+    "doi": "10.1016/j.jfineco.2025.104221",
+    "title": "Prospect theory in the field: Revealed preferences from mutual fund flows",
+    "authors": [
+      "Bing Han",
+      "Pengfei Sui",
+      "Wenhao Yang"
+    ],
+    "year": 2026,
+    "journal": "Journal of Financial Economics",
+    "volume": "176",
+    "issue": "",
+    "pages": "104221",
+    "primary_cluster": "07_Behavioral_Biases",
+    "themes": [
+      "Prospect Theory",
+      "Fondsflüsse",
+      "Anlegerpräferenzen"
+    ],
+    "asset_classes": [
+      "Aktienfonds"
+    ],
+    "abstract_de": "Die Untersuchung verwendet Fondsflüsse und Kontodaten, um Vorhersagen der Prospect Theory außerhalb des Labors zu prüfen. Fonds mit entsprechend attraktiven historischen Renditeverteilungen erhalten höhere spätere Zuflüsse.",
+    "source_url": "https://api.crossref.org/works/10.1016/j.jfineco.2025.104221",
+    "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0304405X25002296",
+    "legal_OA_pdf_url": null,
+    "candidate_only": false,
+    "verification": "Crossref-Verlagsmetadaten; Inhaltszusammenfassung aus Abstract oder vorsichtiger thematischer Einordnung; Volltextzugriff separat zu prüfen."
+  },
+  {
+    "doi": "10.1017/s0022109021000211",
+    "title": "Why Do Mutual Funds Hold Lottery Stocks?",
+    "authors": [
+      "Vikas Agarwal",
+      "Lei Jiang",
+      "Quan Wen"
+    ],
+    "year": 2022,
+    "journal": "Journal of Financial and Quantitative Analysis",
+    "volume": "57",
+    "issue": "3",
+    "pages": "825-856",
+    "primary_cluster": "07_Behavioral_Biases",
+    "themes": [
+      "Lotteriepräferenzen",
+      "Manageranreize",
+      "Risikoverschiebung"
+    ],
+    "asset_classes": [
+      "Aktienfonds",
+      "Aktien"
+    ],
+    "abstract_de": "Die Studie prüft, warum Fonds Aktien mit lotterieähnlichen Auszahlungen halten. Die Ergebnisse verbinden solche Bestände mit Anlegerpräferenzen, zusätzlichen Zuflüssen und Risikoverschiebung durch schwach abschneidende Manager.",
+    "source_url": "https://api.crossref.org/works/10.1017/s0022109021000211",
+    "publisher_url": "https://www.cambridge.org/core/product/identifier/S0022109021000211/type/journal_article",
+    "legal_OA_pdf_url": null,
+    "candidate_only": false,
+    "verification": "Crossref-Verlagsmetadaten; Inhaltszusammenfassung aus Abstract oder vorsichtiger thematischer Einordnung; Volltextzugriff separat zu prüfen."
+  },
+  {
+    "doi": "10.1016/j.jfineco.2018.07.012",
+    "title": "Institutional herding and its price impact: Evidence from the corporate bond market",
+    "authors": [
+      "Fang Cai",
+      "Song Han",
+      "Dan Li",
+      "Yi Li"
+    ],
+    "year": 2019,
+    "journal": "Journal of Financial Economics",
+    "volume": "131",
+    "issue": "1",
+    "pages": "139-167",
+    "primary_cluster": "07_Behavioral_Biases",
+    "themes": [
+      "Herdenverhalten",
+      "Preiseffekte",
+      "Liquidität"
+    ],
+    "asset_classes": [
+      "Unternehmensanleihen",
+      "Anleihefonds"
+    ],
+    "abstract_de": "Die Arbeit untersucht institutionelles Herdenverhalten am US-Markt für Unternehmensanleihen. Sie unterscheidet die Folgen gemeinsamer Käufe und Verkäufe für Preisfindung und vorübergehende Preisverzerrungen.",
+    "source_url": "https://api.crossref.org/works/10.1016/j.jfineco.2018.07.012",
+    "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0304405X18301995",
+    "legal_OA_pdf_url": null,
+    "candidate_only": false,
+    "verification": "Crossref-Verlagsmetadaten; Inhaltszusammenfassung aus Abstract oder vorsichtiger thematischer Einordnung; Volltextzugriff separat zu prüfen."
+  },
+  {
+    "doi": "10.1111/fire.12201",
+    "title": "Sentimental mutual fund flows",
+    "authors": [
+      "George J. Jiang",
+      "H. Zafer Yüksel"
+    ],
+    "year": 2019,
+    "journal": "Financial Review",
+    "volume": "54",
+    "issue": "4",
+    "pages": "709-738",
+    "primary_cluster": "07_Behavioral_Biases",
+    "themes": [
+      "Sentiment",
+      "Performance Chasing",
+      "Kosten",
+      "Fondsflüsse"
+    ],
+    "asset_classes": [
+      "Aktienfonds"
+    ],
+    "abstract_de": "Die Studie untersucht, wie Anlegerstimmung die Beziehung zwischen Fondsperformance und Zuflüssen verändert. Bei hoher Stimmung spielen vergangene Renditen und Sichtbarkeit eine stärkere und Gebühren eine geringere Rolle für Anlageentscheidungen.",
+    "source_url": "https://api.crossref.org/works/10.1111/fire.12201",
+    "publisher_url": "https://onlinelibrary.wiley.com/doi/10.1111/fire.12201",
+    "legal_OA_pdf_url": null,
+    "candidate_only": false,
+    "verification": "Crossref-Verlagsmetadaten; Inhaltszusammenfassung aus Abstract oder vorsichtiger thematischer Einordnung; Volltextzugriff separat zu prüfen."
+  },
+  {
+    "doi": "10.1111/eufm.12554",
+    "title": "Bond Fund Herding and Corporate Bond Issuance",
+    "authors": [
+      "Gi H. Kim",
+      "Xu Li"
+    ],
+    "year": 2025,
+    "journal": "European Financial Management",
+    "volume": "31",
+    "issue": "5",
+    "pages": "1610-1632",
+    "primary_cluster": "07_Behavioral_Biases",
+    "themes": [
+      "Herdenverhalten",
+      "Fondsbestände",
+      "Informationsgewinnung"
+    ],
+    "asset_classes": [
+      "Unternehmensanleihen",
+      "Anleihefonds"
+    ],
+    "abstract_de": "Anhand der Bestände von Anleihefonds wird untersucht, wie gemeinsames Kaufen und Verkaufen mit der Emission von Unternehmensanleihen zusammenhängt. Die Analyse unterscheidet Informationskanäle und nachfragegetriebene Preiseffekte.",
+    "source_url": "https://api.crossref.org/works/10.1111/eufm.12554",
+    "publisher_url": "https://onlinelibrary.wiley.com/doi/10.1111/eufm.12554",
+    "legal_OA_pdf_url": null,
+    "candidate_only": false,
+    "verification": "Crossref-Verlagsmetadaten; Inhaltszusammenfassung aus Abstract oder vorsichtiger thematischer Einordnung; Volltextzugriff separat zu prüfen."
+  },
+  {
+    "doi": "10.1016/j.jfineco.2023.07.004",
+    "title": "Machine-learning the skill of mutual fund managers",
+    "authors": [
+      "Ron Kaniel",
+      "Zihan Lin",
+      "Markus Pelger",
+      "Stijn Van Nieuwerburgh"
+    ],
+    "year": 2023,
+    "journal": "Journal of Financial Economics",
+    "volume": "150",
+    "issue": "1",
+    "pages": "94-138",
+    "primary_cluster": "09_ML_AI_Fondsmanagement",
+    "themes": [
+      "Neuronale Netze",
+      "Fondsauswahl",
+      "Manager Skill",
+      "Sentiment"
+    ],
+    "asset_classes": [
+      "Aktienfonds"
+    ],
+    "abstract_de": "Maschinelles Lernen wird eingesetzt, um gute und schlechte Aktienfondsmanager vor und nach Gebühren zu unterscheiden. Fondsflüsse, Renditemomentum und deren Wechselwirkung mit Anlegerstimmung sind besonders wichtige Prognoseinformationen.",
+    "source_url": "https://api.crossref.org/works/10.1016/j.jfineco.2023.07.004",
+    "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0304405X23001253",
+    "legal_OA_pdf_url": null,
+    "candidate_only": false,
+    "verification": "Crossref-Verlagsmetadaten; Inhaltszusammenfassung aus Abstract oder vorsichtiger thematischer Einordnung; Volltextzugriff separat zu prüfen."
+  },
+  {
+    "doi": "10.1016/j.jfineco.2023.103737",
+    "title": "Machine learning and fund characteristics help to select mutual funds with positive alpha",
+    "authors": [
+      "Victor DeMiguel",
+      "Javier Gil-Bazo",
+      "Francisco J. Nogales",
+      "André A.P. Santos"
+    ],
+    "year": 2023,
+    "journal": "Journal of Financial Economics",
+    "volume": "150",
+    "issue": "3",
+    "pages": "103737",
+    "primary_cluster": "09_ML_AI_Fondsmanagement",
+    "themes": [
+      "Maschinelles Lernen",
+      "Fondsauswahl",
+      "Alpha",
+      "Handelbare Strategien"
+    ],
+    "asset_classes": [
+      "Aktienfonds"
+    ],
+    "abstract_de": "Die Studie verwendet Fondsmerkmale und flexible Prognosemethoden zur Auswahl handelbarer Portfolios aktiver Fonds. Sie prüft, ob diese Portfolios außerhalb der Schätzstichprobe nach sämtlichen Kosten positive risikobereinigte Renditen erzielen.",
+    "source_url": "https://api.crossref.org/works/10.1016/j.jfineco.2023.103737",
+    "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0304405X23001770",
+    "legal_OA_pdf_url": null,
+    "candidate_only": false,
+    "verification": "Crossref-Verlagsmetadaten; Inhaltszusammenfassung aus Abstract oder vorsichtiger thematischer Einordnung; Volltextzugriff separat zu prüfen."
+  }
+]

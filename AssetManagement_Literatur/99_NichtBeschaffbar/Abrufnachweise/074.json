@@ -1,0 +1,24 @@
+{
+  "doi": "10.1111/j.1540-6261.2010.01644.x",
+  "rank": 74,
+  "status": "Erfolg",
+  "path": "12_Behavioral_Biases_Sentiment/2011_DASGUPTA_Institutional_Trade_Persistence_and_LongTe.pdf",
+  "route": "Repositorium",
+  "version": "Eingereichtes Manuskript",
+  "attempts": [
+    {
+      "url": "https://researchonline.lse.ac.uk/id/eprint/119080/1/DP661.pdf",
+      "discovery_source": "Repositorium London School of Economics and Political Science Theses Online (London School of Economics and Political Science) | https://openalex.org/W3124198348",
+      "outcome": "PDF geprüft"
+    }
+  ],
+  "next_step": "",
+  "resolver": "https://doi.org/10.1111/j.1540-6261.2010.01644.x",
+  "oa_index": "Technisch offen (ValueError, HTTP –)",
+  "reason": "",
+  "url": "https://researchonline.lse.ac.uk/id/eprint/119080/1/DP661.pdf",
+  "pages": 47,
+  "sha256": "37168b0a50188f3faf818634c6b7a4ea197dbcf6768826ea3c7c9f4f8ae55841",
+  "followup_pdf": true,
+  "title_index_followup": "Abrufkandidaten: 1"
+}

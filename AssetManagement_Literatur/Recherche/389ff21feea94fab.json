@@ -1,0 +1,41 @@
+{
+  "journal": "Journal of Financial Economics",
+  "provider": "Crossref (Verlagsmetadaten)",
+  "clusters": "B AND C",
+  "query": "(\"manager skill\" OR \"managerial ability\" OR \"market timing\" OR \"security selection\" OR \"stock picking\" OR \"investment skill\" OR \"superior performance\" OR \"active share\") AND (\"mutual fund\" OR \"active management\" OR \"active investing\" OR \"fund performance\" OR \"fund flows\" OR \"flow-performance\" OR \"redemption risk\" OR \"investor behavior\" OR \"institutional investors\" OR \"fund governance\" OR \"managerial incentives\") [Crossref: kompakte Relevanzabfrage und lokaler Boolescher Filter]",
+  "submitted_query": "manager skill mutual fund",
+  "exact_filter": "(\"manager skill\" OR \"managerial ability\" OR \"market timing\" OR \"security selection\" OR \"stock picking\" OR \"investment skill\" OR \"superior performance\" OR \"active share\") AND (\"mutual fund\" OR \"active management\" OR \"active investing\" OR \"fund performance\" OR \"fund flows\" OR \"flow-performance\" OR \"redemption risk\" OR \"investor behavior\" OR \"institutional investors\" OR \"fund governance\" OR \"managerial incentives\")",
+  "page_limit": 35,
+  "window": "2000–2026",
+  "articles": [
+    {
+      "title": "Volatility and mutual fund manager skill",
+      "doi": "10.1016/j.jfineco.2015.06.012",
+      "url": "https://doi.org/10.1016/j.jfineco.2015.06.012",
+      "year": 2015,
+      "matched_terms": [
+        "manager skill",
+        "mutual fund"
+      ],
+      "container": "Journal of Financial Economics"
+    },
+    {
+      "title": "Fund manager skill in an era of globalization: Offshore concentration and fund performance",
+      "doi": "10.1016/j.jfineco.2021.07.012",
+      "url": "https://doi.org/10.1016/j.jfineco.2021.07.012",
+      "year": 2022,
+      "matched_terms": [
+        "manager skill",
+        "fund performance"
+      ],
+      "container": "Journal of Financial Economics"
+    }
+  ],
+  "url": "https://api.crossref.org/journals/0304-405X/works?filter=from-pub-date%3A2000-01-01%2Cuntil-pub-date%3A2026-11-22%2Ctype%3Ajournal-article&rows=35&select=DOI%2Ctitle%2Cauthor%2Cpublished%2Ccontainer-title%2Cabstract%2CURL%2CISSN%2Ctype&query.bibliographic=manager+skill+mutual+fund",
+  "http": 200,
+  "index_total": 123,
+  "examined": 35,
+  "returned": 2,
+  "checked_at": "2026-11-22T16:53:23+0100",
+  "search_id": "389ff21feea94fab"
+}

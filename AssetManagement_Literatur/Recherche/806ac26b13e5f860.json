@@ -1,0 +1,133 @@
+{
+  "journal": "Management Science",
+  "provider": "Crossref (Verlagsmetadaten)",
+  "clusters": "A AND D",
+  "query": "(\"alpha\" OR \"excess return\" OR \"abnormal return\" OR \"risk-adjusted return\" OR \"performance evaluation\" OR \"performance attribution\" OR \"performance persistence\" OR \"benchmark\" OR \"tracking error\" OR \"information ratio\" OR \"Sharpe ratio\") AND (\"hedge fund\" OR \"bond fund\" OR \"fixed income\" OR \"equity fund\" OR \"alternative investments\" OR \"multi-asset\" OR \"ESG\" OR \"sustainable investing\" OR \"quantitative active\" OR \"smart beta\") [Crossref: kompakte Relevanzabfrage und lokaler Boolescher Filter]",
+  "submitted_query": "performance hedge fund bond fund",
+  "exact_filter": "(\"alpha\" OR \"excess return\" OR \"abnormal return\" OR \"risk-adjusted return\" OR \"performance evaluation\" OR \"performance attribution\" OR \"performance persistence\" OR \"benchmark\" OR \"tracking error\" OR \"information ratio\" OR \"Sharpe ratio\") AND (\"hedge fund\" OR \"bond fund\" OR \"fixed income\" OR \"equity fund\" OR \"alternative investments\" OR \"multi-asset\" OR \"ESG\" OR \"sustainable investing\" OR \"quantitative active\" OR \"smart beta\")",
+  "page_limit": 35,
+  "window": "2000–2026",
+  "articles": [
+    {
+      "title": "Inferring Reporting-Related Biases in Hedge Fund Databases from Hedge Fund Equity Holdings",
+      "doi": "10.1287/mnsc.1120.1647",
+      "url": "https://doi.org/10.1287/mnsc.1120.1647",
+      "year": 2013,
+      "matched_terms": [
+        "abnormal return",
+        "benchmark",
+        "hedge fund"
+      ],
+      "container": "Management Science"
+    },
+    {
+      "title": "Hedge Fund Flows and Performance Streaks: How Investors Weigh Information",
+      "doi": "10.1287/mnsc.2021.4067",
+      "url": "https://doi.org/10.1287/mnsc.2021.4067",
+      "year": 2022,
+      "matched_terms": [
+        "benchmark",
+        "hedge fund"
+      ],
+      "container": "Management Science"
+    },
+    {
+      "title": "Liquidity Provision and the Cross Section of Hedge Fund Returns",
+      "doi": "10.1287/mnsc.2016.2687",
+      "url": "https://doi.org/10.1287/mnsc.2016.2687",
+      "year": 2018,
+      "matched_terms": [
+        "excess return",
+        "Sharpe ratio",
+        "hedge fund"
+      ],
+      "container": "Management Science"
+    },
+    {
+      "title": "Hedge Fund Crowds and Mispricing",
+      "doi": "10.1287/mnsc.2014.2131",
+      "url": "https://doi.org/10.1287/mnsc.2014.2131",
+      "year": 2016,
+      "matched_terms": [
+        "risk-adjusted return",
+        "hedge fund"
+      ],
+      "container": "Management Science"
+    },
+    {
+      "title": "The Information in Hedge Fund Option Holdings",
+      "doi": "10.1287/mnsc.2023.4785",
+      "url": "https://doi.org/10.1287/mnsc.2023.4785",
+      "year": 2024,
+      "matched_terms": [
+        "abnormal return",
+        "hedge fund"
+      ],
+      "container": "Management Science"
+    },
+    {
+      "title": "Hedge Fund Manager Skill and Style-Shifting",
+      "doi": "10.1287/mnsc.2020.3945",
+      "url": "https://doi.org/10.1287/mnsc.2020.3945",
+      "year": 2022,
+      "matched_terms": [
+        "abnormal return",
+        "benchmark",
+        "hedge fund"
+      ],
+      "container": "Management Science"
+    },
+    {
+      "title": "On the Other Side of Hedge Fund Equity Trades",
+      "doi": "10.1287/mnsc.2023.4877",
+      "url": "https://doi.org/10.1287/mnsc.2023.4877",
+      "year": 2024,
+      "matched_terms": [
+        "abnormal return",
+        "hedge fund"
+      ],
+      "container": "Management Science"
+    },
+    {
+      "title": "Birds of a Feather: Do Hedge Fund Managers Flock Together?",
+      "doi": "10.1287/mnsc.2023.4843",
+      "url": "https://doi.org/10.1287/mnsc.2023.4843",
+      "year": 2024,
+      "matched_terms": [
+        "alpha",
+        "Sharpe ratio",
+        "hedge fund"
+      ],
+      "container": "Management Science"
+    },
+    {
+      "title": "A Cross-Sectional Machine Learning Approach for Hedge Fund Return Prediction and Selection",
+      "doi": "10.1287/mnsc.2020.3696",
+      "url": "https://doi.org/10.1287/mnsc.2020.3696",
+      "year": 2021,
+      "matched_terms": [
+        "benchmark",
+        "hedge fund"
+      ],
+      "container": "Management Science"
+    },
+    {
+      "title": "When Paid Work Gives in to Unpaid Care Work: Evidence from the Hedge Fund Industry Under COVID-19",
+      "doi": "10.1287/mnsc.2022.4402",
+      "url": "https://doi.org/10.1287/mnsc.2022.4402",
+      "year": 2022,
+      "matched_terms": [
+        "abnormal return",
+        "hedge fund"
+      ],
+      "container": "Management Science"
+    }
+  ],
+  "url": "https://api.crossref.org/journals/0025-1909/works?filter=from-pub-date%3A2000-01-01%2Cuntil-pub-date%3A2026-11-22%2Ctype%3Ajournal-article&rows=35&select=DOI%2Ctitle%2Cauthor%2Cpublished%2Ccontainer-title%2Cabstract%2CURL%2CISSN%2Ctype&query.bibliographic=performance+hedge+fund+bond+fund",
+  "http": 200,
+  "index_total": 387,
+  "examined": 35,
+  "returned": 10,
+  "checked_at": "2026-11-22T16:53:38+0100",
+  "search_id": "806ac26b13e5f860"
+}

@@ -1,0 +1,149 @@
+{
+  "journal": "Journal of Financial and Quantitative Analysis",
+  "provider": "Crossref (Verlagsmetadaten)",
+  "clusters": "A AND C",
+  "query": "(\"alpha\" OR \"excess return\" OR \"abnormal return\" OR \"risk-adjusted return\" OR \"performance evaluation\" OR \"performance attribution\" OR \"performance persistence\" OR \"benchmark\" OR \"tracking error\" OR \"information ratio\" OR \"Sharpe ratio\") AND (\"mutual fund\" OR \"active management\" OR \"active investing\" OR \"fund performance\" OR \"fund flows\" OR \"flow-performance\" OR \"redemption risk\" OR \"investor behavior\" OR \"institutional investors\" OR \"fund governance\" OR \"managerial incentives\") [Crossref: kompakte Relevanzabfrage und lokaler Boolescher Filter]",
+  "submitted_query": "alpha mutual fund",
+  "exact_filter": "(\"alpha\" OR \"excess return\" OR \"abnormal return\" OR \"risk-adjusted return\" OR \"performance evaluation\" OR \"performance attribution\" OR \"performance persistence\" OR \"benchmark\" OR \"tracking error\" OR \"information ratio\" OR \"Sharpe ratio\") AND (\"mutual fund\" OR \"active management\" OR \"active investing\" OR \"fund performance\" OR \"fund flows\" OR \"flow-performance\" OR \"redemption risk\" OR \"investor behavior\" OR \"institutional investors\" OR \"fund governance\" OR \"managerial incentives\")",
+  "page_limit": 35,
+  "window": "2000–2026",
+  "articles": [
+    {
+      "title": "Mutual Fund Performance Evaluation and Best Clienteles",
+      "doi": "10.1017/s002210901700045x",
+      "url": "https://doi.org/10.1017/s002210901700045x",
+      "year": 2017,
+      "matched_terms": [
+        "alpha",
+        "performance evaluation",
+        "mutual fund",
+        "fund performance"
+      ],
+      "container": "Journal of Financial and Quantitative Analysis"
+    },
+    {
+      "title": "Rational Cross-Sectional Differences in Market Efficiency: Evidence from Mutual Fund Returns",
+      "doi": "10.1017/s0022109010000359",
+      "url": "https://doi.org/10.1017/s0022109010000359",
+      "year": 2010,
+      "matched_terms": [
+        "abnormal return",
+        "mutual fund"
+      ],
+      "container": "Journal of Financial and Quantitative Analysis"
+    },
+    {
+      "title": "Mutual Fund Strategy: Swing for the Fences or Bat for Average",
+      "doi": "10.1017/s0022109026102865",
+      "url": "https://doi.org/10.1017/s0022109026102865",
+      "year": 2026,
+      "matched_terms": [
+        "risk-adjusted return",
+        "mutual fund",
+        "active management"
+      ],
+      "container": "Journal of Financial and Quantitative Analysis"
+    },
+    {
+      "title": "Active Technological Similarity and Mutual Fund Performance",
+      "doi": "10.1017/s0022109021000685",
+      "url": "https://doi.org/10.1017/s0022109021000685",
+      "year": 2021,
+      "matched_terms": [
+        "alpha",
+        "abnormal return",
+        "mutual fund",
+        "fund performance"
+      ],
+      "container": "Journal of Financial and Quantitative Analysis"
+    },
+    {
+      "title": "Active Mutual Fund Common Owners’ Returns and Proxy Voting Behavior",
+      "doi": "10.1017/s0022109025102214",
+      "url": "https://doi.org/10.1017/s0022109025102214",
+      "year": 2025,
+      "matched_terms": [
+        "risk-adjusted return",
+        "mutual fund"
+      ],
+      "container": "Journal of Financial and Quantitative Analysis"
+    },
+    {
+      "title": "Investing in the “New Economy”: Mutual Fund Performance and the Nature of the Firm",
+      "doi": "10.1017/s0022109014000179",
+      "url": "https://doi.org/10.1017/s0022109014000179",
+      "year": 2014,
+      "matched_terms": [
+        "risk-adjusted return",
+        "mutual fund",
+        "fund performance"
+      ],
+      "container": "Journal of Financial and Quantitative Analysis"
+    },
+    {
+      "title": "Benchmark Discrepancies and Mutual Fund Performance Evaluation",
+      "doi": "10.1017/s0022109021000119",
+      "url": "https://doi.org/10.1017/s0022109021000119",
+      "year": 2021,
+      "matched_terms": [
+        "performance evaluation",
+        "benchmark",
+        "mutual fund",
+        "fund performance"
+      ],
+      "container": "Journal of Financial and Quantitative Analysis"
+    },
+    {
+      "title": "Capital Commitment and Performance: The Role of Mutual Fund Charges",
+      "doi": "10.1017/s0022109022001235",
+      "url": "https://doi.org/10.1017/s0022109022001235",
+      "year": 2022,
+      "matched_terms": [
+        "alpha",
+        "excess return",
+        "mutual fund"
+      ],
+      "container": "Journal of Financial and Quantitative Analysis"
+    },
+    {
+      "title": "On the Style-Based Feedback Trading of Mutual Fund Managers",
+      "doi": "10.1017/s0022109016000454",
+      "url": "https://doi.org/10.1017/s0022109016000454",
+      "year": 2016,
+      "matched_terms": [
+        "alpha",
+        "mutual fund"
+      ],
+      "container": "Journal of Financial and Quantitative Analysis"
+    },
+    {
+      "title": "The Impact of Mutual Fund Family Membership on Investor Risk",
+      "doi": "10.1017/s0022109000003276",
+      "url": "https://doi.org/10.1017/s0022109000003276",
+      "year": 2007,
+      "matched_terms": [
+        "Sharpe ratio",
+        "mutual fund"
+      ],
+      "container": "Journal of Financial and Quantitative Analysis"
+    },
+    {
+      "title": "Peer Versus Pure Benchmarks in the Compensation of Mutual Fund Managers",
+      "doi": "10.1017/s0022109023001230",
+      "url": "https://doi.org/10.1017/s0022109023001230",
+      "year": 2023,
+      "matched_terms": [
+        "benchmark",
+        "mutual fund"
+      ],
+      "container": "Journal of Financial and Quantitative Analysis"
+    }
+  ],
+  "url": "https://api.crossref.org/journals/0022-1090/works?filter=from-pub-date%3A2000-01-01%2Cuntil-pub-date%3A2026-11-22%2Ctype%3Ajournal-article&rows=35&select=DOI%2Ctitle%2Cauthor%2Cpublished%2Ccontainer-title%2Cabstract%2CURL%2CISSN%2Ctype&query.bibliographic=alpha+mutual+fund",
+  "http": 200,
+  "index_total": 106,
+  "examined": 35,
+  "returned": 11,
+  "checked_at": "2026-11-22T16:53:30+0100",
+  "search_id": "c94d105f53ef8732"
+}

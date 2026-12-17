@@ -1,0 +1,11 @@
+﻿Journal,Quelle,Thema,Muster,Treffer_nur_Titel,Treffer_Titel_oder_Abstract,Gepruefte_DOIs,Mit_auswertbarem_Abstract,Von,Bis
+The Journal of Finance,Crossref-Wiley-Metadaten,Returns (Vergleich),returns,146,565,2905,2083,2000,2026-11-22
+The Journal of Finance,Crossref-Wiley-Metadaten,Excess Returns (Vergleich),excess returns?,0,33,2905,2083,2000,2026-11-22
+The Journal of Finance,Crossref-Wiley-Metadaten,Asset Pricing,asset pricing|factor models?|cross section of (?:asset|stock|expected) returns,66,188,2905,2083,2000,2026-11-22
+The Journal of Finance,Crossref-Wiley-Metadaten,Anomalien,anomal(?:y|ies)|post earnings announcement drift|low volatility anomaly,15,39,2905,2083,2000,2026-11-22
+The Journal of Finance,Crossref-Wiley-Metadaten,Momentum und Reversal,momentum|return reversals?|short term reversals?,21,62,2905,2083,2000,2026-11-22
+The Journal of Finance,Crossref-Wiley-Metadaten,Value und Carry,value premium|value strateg(?:y|ies)|value and momentum|carry trad(?:e|es|ing)|currency carry,6,24,2905,2083,2000,2026-11-22
+The Journal of Finance,Crossref-Wiley-Metadaten,Marktverhalten,investor sentiment|investor attention|market efficiency|limits (?:of|to) arbitrage|(?:market |investor )?(?:underreaction|overreaction)|price discovery,28,77,2905,2083,2000,2026-11-22
+The Journal of Finance,Crossref-Wiley-Metadaten,Risikoprämien und Renditeprognose,risk premi(?:um|a)|equity premium|return predictability|predictable returns,32,147,2905,2083,2000,2026-11-22
+The Journal of Finance,Crossref-Wiley-Metadaten,Assetklassen,currency returns?|bond returns?|commodity futures|cryptocurrency|corporate bonds?|mortgage backed securities,26,66,2905,2083,2000,2026-11-22
+The Journal of Finance,Crossref-Wiley-Metadaten,Handelbarkeit und Methoden,transaction costs?|volatility managed|factor investing|trading costs?|machine learning|market liquidity|illiquidity,32,109,2905,2083,2000,2026-11-22

@@ -1,0 +1,33 @@
+{
+  "doi": "10.1016/j.jbankfin.2022.106424",
+  "rank": 118,
+  "status": "Erfolg",
+  "path": "09_Fonds_Skill_Timing_Alpha/2022_Jenkinson_Buy_low_sell_high_Do_private_equity_fund.pdf",
+  "route": "Repositorium",
+  "version": "publishedVersion",
+  "attempts": [
+    {
+      "url": "https://www.sciencedirect.com/science/article/pii/S0378426622000243/pdf",
+      "outcome": "HTTP 403"
+    },
+    {
+      "url": "https://papers.ssrn.com/sol3/Delivery.cfm?abstractid=3152734",
+      "outcome": "HTTP 403"
+    },
+    {
+      "url": "https://doi.org/10.2139/ssrn.3152734",
+      "outcome": "HTTP 403"
+    },
+    {
+      "url": "https://ora.ox.ac.uk/objects/uuid:801b0fad-5085-4836-98b1-ab300d984156/files/rv692t678h",
+      "outcome": "PDF geprüft"
+    }
+  ],
+  "next_step": "",
+  "resolver": "https://doi.org/10.1016/j.jbankfin.2022.106424",
+  "oa_index": "Geprüft",
+  "url": "https://ora.ox.ac.uk/objects/uuid:801b0fad-5085-4836-98b1-ab300d984156/files/rv692t678h",
+  "license": "cc-by",
+  "pages": 14,
+  "sha256": "b27768b559720c511a6774cf37a0ed5657ef7a780ff8db0cdd540095ed77f984"
+}
